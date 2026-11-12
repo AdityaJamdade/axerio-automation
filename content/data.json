@@ -1,0 +1,205 @@
+{
+  "_readme": "Everything on the site comes from this file. Edit it, run `python tools/build.py`, commit, push. Accounts with status 'draft' are not published.",
+
+  "site": {
+    "name": "Axerio Automation",
+    "url": "https://axerioautomation.com",
+    "domain": "axerioautomation.com",
+    "legal_name": "Axerio Automation",
+    "email": "hello@axerioautomation.com",
+    "whatsapp": "",
+    "phone": "",
+    "address": "",
+    "city": "Pune, Maharashtra, India",
+    "hours": "Monday to Saturday, 10 am to 7 pm IST",
+    "grievance_officer": "",
+    "policies_updated": "12 November 2026",
+    "year": "2026"
+  },
+
+  "accounts": [
+    {
+      "id": "mobplot",
+      "status": "live",
+      "name": "MOB PLOT",
+      "handle": "@mobplot",
+      "kind": "Vote-driven story series",
+      "tagline": "You write the story.",
+      "summary": "A 9-part animated story on Instagram and YouTube. A new part goes up every day and ends in a vote in the comments. The majority decides what happens next.",
+      "started": "7 November 2026",
+      "pipeline": "vote-story",
+      "logo": "/assets/img/mobplot/logo.webp",
+      "wordmark": "/assets/img/mobplot/wordmark.webp",
+      "hero": "/assets/img/mobplot/hero.webp",
+      "dm": "https://ig.me/m/mobplot",
+      "platforms": [
+        { "name": "Instagram", "url": "https://www.instagram.com/mobplot/" },
+        { "name": "YouTube", "url": "https://www.youtube.com/channel/UCg9kta_7QLnl1r-QG31CAew" }
+      ],
+      "stats_date": "12 November 2026",
+      "stats": [
+        { "value": "6 in 6 days", "label": "parts posted, one a day" },
+        { "value": "9,080", "label": "Instagram views on Part 4 in its first 17 hours" },
+        { "value": "Every part", "label": "decided by viewers in the comments" }
+      ],
+      "cast": [
+        { "name": "Dev", "line": "You. $100, 30 days, and one rule from Uncle Leo.", "img": "/assets/img/mobplot/hero.webp" },
+        { "name": "Vik", "line": "Your cousin. Got the $100 million. Wants you to quit.", "img": "/assets/img/mobplot/vik.webp" },
+        { "name": "Uncle Leo", "line": "Gone. Left a will, a ledger and a note: don't trust him.", "img": "/assets/img/mobplot/leo.webp" },
+        { "name": "Rico", "line": "Can't count. Can sell. Hired by 75% of you.", "img": "/assets/img/mobplot/rico.webp" }
+      ],
+      "story": {
+        "title": "The Hundred Heir",
+        "hook": "Your cousin got $100,000,000. You got $100.",
+        "premise": "Turn it into $1 million in 30 days, or he gets everything. Day 30 is the will reading.",
+        "parts_total": 9,
+        "parts": [
+          {
+            "n": 1, "title": "The Will", "posted": "7 Nov", "img": "/assets/img/mobplot/part1.webp",
+            "question": "Vik offers you $10,000 tonight. Take it, or go it alone?",
+            "type": "vote", "options": ["TAKE", "ALONE"], "pct": { "ALONE": 92, "TAKE": 8 }, "winner": "ALONE",
+            "instagram": "https://www.instagram.com/reel/Dfa_tPoIDv7/", "youtube": "https://youtube.com/shorts/gnhEUsqaUeM"
+          },
+          {
+            "n": 2, "title": "Rent Day", "posted": "8 Nov", "img": "/assets/img/mobplot/part2.webp",
+            "question": "Take Mom's $600 and break the rule, or hold the line?",
+            "type": "vote", "options": ["CHEAT", "HOLD"], "pct": { "HOLD": 100, "CHEAT": 0 }, "winner": "HOLD",
+            "instagram": "https://www.instagram.com/reel/DfeayuCN610/", "youtube": "https://youtube.com/shorts/jyZspKR_0MA"
+          },
+          {
+            "n": 3, "title": "The Fake", "posted": "9 Nov", "img": "/assets/img/mobplot/part3.webp",
+            "question": "Sell fakes for a fast fortune, or keep it real and slow?",
+            "type": "vote", "options": ["FAKE", "REAL"], "pct": { "REAL": 100, "FAKE": 0 }, "winner": "REAL",
+            "instagram": "https://www.instagram.com/reel/DfgDBqyCArs/", "youtube": "https://youtube.com/shorts/3onWBa1nyho"
+          },
+          {
+            "n": 4, "title": "Unit 44", "posted": "10 Nov", "img": "/assets/img/mobplot/part4.webp",
+            "question": "Name Dev's brand. The most-liked comment goes on his sign.",
+            "type": "open", "result": "Air Puhs", "result_note": "top comment, 60 likes",
+            "instagram": "https://www.instagram.com/p/Dfip2U3CTm1/", "youtube": "https://youtube.com/shorts/IS33S3I38hY"
+          },
+          {
+            "n": 5, "title": "Air Puhs", "posted": "11 Nov", "img": "/assets/img/mobplot/part5.webp",
+            "question": "Who works Dev's table for the rest of the story: Maya or Rico?",
+            "type": "vote", "options": ["MAYA", "RICO"], "pct": { "RICO": 75, "MAYA": 25 }, "winner": "RICO",
+            "instagram": "https://www.instagram.com/reel/DflMoFLCFjn/", "youtube": "https://youtube.com/shorts/uqauGvt_cVc"
+          },
+          {
+            "n": 6, "title": "Who is H.?", "posted": "12 Nov", "img": "/assets/img/mobplot/part6.webp",
+            "question": "A man in a suit walked into Uncle Leo's storage unit. Who is H.? If 30 of you get it right, Part 7 unlocks a secret option.",
+            "type": "open", "open": true,
+            "instagram": "", "youtube": "https://youtube.com/shorts/Tshsuzwhsz0"
+          }
+        ]
+      },
+      "offers": ["shareholders", "cameo", "prompt", "kit"]
+    },
+    {
+      "id": "example-next-account",
+      "status": "draft",
+      "_note": "Copy this block to add an account. Set status to 'live' to publish it. Drop 'story' if it isn't a story account.",
+      "name": "Next account",
+      "handle": "@handle",
+      "kind": "What kind of account it is",
+      "tagline": "One line",
+      "summary": "Two sentences on what it posts and who for.",
+      "started": "",
+      "pipeline": "custom",
+      "logo": "",
+      "hero": "",
+      "platforms": [],
+      "stats_date": "",
+      "stats": [],
+      "offers": []
+    }
+  ],
+
+  "pipelines": [
+    {
+      "id": "vote-story",
+      "name": "Vote-driven story series",
+      "proof": "mobplot",
+      "for": "Brands, apps and creators who want a series people comment on every day.",
+      "makes": "A 9-part vertical series. Each part is 75 to 90 seconds and ends in a two-option vote. The majority decides the next part, so your audience keeps coming back to see what they caused.",
+      "includes": [
+        "Story bible: premise, cast, the finale and every vote planned in advance",
+        "AI character art that stays on-model from part to part",
+        "Voiceover, burned-in captions and sound, cut for Reels and Shorts",
+        "Nine covers that join into one poster on your grid",
+        "Daily vote count, result card and the next part, posted on schedule",
+        "Captions, pinned comments and posting times for every part"
+      ],
+      "you_give": "Account access (or we set up a new one), a premise or a brief, and your brand rules.",
+      "price": "Quoted per series"
+    },
+    {
+      "id": "custom",
+      "name": "Something else",
+      "proof": "",
+      "for": "You have an account idea that isn't listed here.",
+      "makes": "Tell us what you want to post and where. We'll tell you whether we can build the pipeline for it, what it costs and how long it takes.",
+      "includes": [],
+      "you_give": "A short description and two or three accounts you like.",
+      "price": "Quoted after a short call"
+    }
+  ],
+
+  "items": [
+    {
+      "id": "prompt",
+      "account": "mobplot",
+      "name": "The MOB PLOT master prompt",
+      "desc": "The prompt we use to write each part of MOB PLOT. Paste it into Claude or ChatGPT and it interviews you, writes your series bible and Part 1, then the next part after every vote.",
+      "status": "free",
+      "price_in": "Free",
+      "price_intl": "Free",
+      "action_label": "Get it on Instagram",
+      "action_url": "/prompt/"
+    },
+    {
+      "id": "shareholders",
+      "account": "mobplot",
+      "name": "Shareholders pass",
+      "desc": "Your Instagram @ goes on Dev's cap table in the next part, and you keep a shareholder number for the rest of The Hundred Heir. Names lock 3 hours before each part goes up.",
+      "status": "soon",
+      "price_in": "₹299",
+      "price_intl": "$7",
+      "razorpay": "",
+      "gumroad": ""
+    },
+    {
+      "id": "cameo",
+      "account": "mobplot",
+      "name": "Business cameo in MOB PLOT",
+      "desc": "Put your business inside the story. Apply first and pay only if we accept. Cameos are marked as ads. We don't take gambling, crypto, adult or weapons businesses.",
+      "status": "apply",
+      "tiers": [
+        { "name": "Your sign or logo in the background, at least 1.5 seconds", "price": "$40" },
+        { "name": "A scene set at your business", "price": "$120" },
+        { "name": "A story beat: the narrator says your name, plus a pinned comment", "price": "$300" },
+        { "name": "Sponsor a whole story", "price": "Quoted" }
+      ]
+    },
+    {
+      "id": "kit",
+      "account": "mobplot",
+      "name": "The Story Kit",
+      "desc": "Everything behind MOB PLOT: the master prompt, how we keep characters consistent, voice settings, caption and vote templates, and a walkthrough of one full part. Opens after Part 9, with the real numbers.",
+      "status": "soon",
+      "price_in": "₹299",
+      "price_intl": "$7",
+      "razorpay": "",
+      "gumroad": ""
+    }
+  ],
+
+  "redirects": {
+    "_note": "Old URLs from the previous site, so old links keep working.",
+    "legal/privacy-policy.html": "/privacy/",
+    "legal/terms-of-service.html": "/terms/",
+    "legal/refund-policy.html": "/refunds/",
+    "legal/cookie-policy.html": "/privacy/",
+    "presets.html": "/",
+    "onboarding.html": "/contact/"
+  }
+}
