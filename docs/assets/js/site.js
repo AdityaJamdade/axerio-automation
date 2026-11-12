@@ -46,6 +46,50 @@
     tallies.forEach(function (t) { t.classList.add("in"); });
   }
 
+  // Reels: each segment of the video opens a part with what viewers voted; the card follows along.
+  document.querySelectorAll("[data-reel]").forEach(function (box) {
+    var v = box.querySelector("video");
+    var card = box.querySelector(".reel__card");
+    var bars = box.querySelectorAll(".phone__bars b");
+    var tpls = box.querySelectorAll("template");
+    var cues = JSON.parse(box.querySelector(".reel__cues").textContent);
+    var cur = 0, raf = 0;
+    function at(t) { for (var i = cues.length - 2; i > 0; i--) { if (t >= cues[i]) return i; } return 0; }
+    function show(i) {
+      if (i === cur) return;
+      cur = i;
+      card.classList.remove("is-in");
+      card.innerHTML = tpls[i].innerHTML;
+      void card.offsetWidth;
+      card.classList.add("is-in");
+      var t = card.querySelector(".tally");
+      if (t) setTimeout(function () { t.classList.add("in"); }, 80);
+    }
+    function frame() {
+      var t = v.currentTime, i = at(t);
+      show(i);
+      bars.forEach(function (b, j) {
+        var f = j < i ? 1 : j > i ? 0 : (t - cues[j]) / (cues[j + 1] - cues[j]);
+        b.style.transform = "scaleX(" + Math.max(0, Math.min(1, f)) + ")";
+      });
+      if (!v.paused) raf = requestAnimationFrame(frame);
+    }
+    v.addEventListener("play", function () { cancelAnimationFrame(raf); raf = requestAnimationFrame(frame); });
+    v.addEventListener("seeked", frame);
+    var first = card.querySelector(".tally");
+    if (first) first.classList.add("in");
+  });
+
+  // Autoplaying videos: still for people who ask for less motion, paused when off screen.
+  document.querySelectorAll("video[autoplay]").forEach(function (v) {
+    if (still) { v.removeAttribute("autoplay"); v.pause(); v.controls = true; return; }
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (es) {
+        es.forEach(function (en) { if (en.isIntersecting) { v.play().catch(function () {}); } else { v.pause(); } });
+      }, { threshold: 0.2 }).observe(v);
+    }
+  });
+
   // Enquiry form: builds an email or WhatsApp message. Nothing is sent to this site.
   var form = document.getElementById("enq");
   if (form) {

@@ -30,6 +30,8 @@ Create a Razorpay Payment Page or Payment Link (India) and/or a Gumroad product 
 ### Daily MOB PLOT update
 In `accounts → mobplot → story → parts`: set the finished part's `pct` and `winner` (or `result` for open votes), remove its `"open": true`, and add the new part with `"open": true`. Update `stats` and `stats_date` when the numbers change.
 
+To put the new part in the homepage reel: add a segment to `reel.segments` (the first few seconds of the new part's video, where it shows what people voted; `shows` = the part whose result appears), point `reel.clip` at the open part, then run `python tools/make_reel.py mobplot` (needs ffmpeg) before the build.
+
 ## Go live (one time, about 10 minutes)
 
 The domain already points at GitHub Pages through the `AdityaJamdade/axerio-automation` repo (the old site, in `business 1.0/axerio-deploy`). Safest switch, with an instant rollback:

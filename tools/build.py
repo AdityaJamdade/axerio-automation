@@ -158,11 +158,63 @@ def button(label, href, kind="a", extra=""):
     return f'<a class="btn btn--{kind}" href="{e(href)}"{extra}>{e(label)}</a>'
 
 
+def reel_card(acct, shows):
+    st = acct["story"]
+    if shows == 0:
+        return (f'<p class="reel__k">{e(st["title"])}</p><p class="reel__hook">{e(st["hook"])}</p>'
+                f'<p class="reel__s">{st["parts_total"]} parts. You vote on every one.</p>')
+    p = next(x for x in st["parts"] if x["n"] == shows)
+    return f'<p class="reel__k">Part {p["n"]}: {e(p["title"])}</p>{vote_result(p)}'
+
+
+def reel_html(acct):
+    reel = acct.get("reel")
+    base = f'/assets/video/{acct["id"]}/'
+    if not reel or not (SRC / "assets" / "video" / acct["id"] / "reel.mp4").exists():
+        return ""
+    cues, t = [0.0], 0.0
+    for sgm in reel["segments"]:
+        t += sgm["end"] - sgm["start"]
+        cues.append(round(t, 3))
+    cards = [reel_card(acct, sgm["shows"]) for sgm in reel["segments"]]
+    bars = "".join("<i><b></b></i>" for _ in cards)
+    tpls = "".join(f"<template>{c}</template>" for c in cards)
+    return (f'<div class="reel" data-reel><div class="phone"><div class="phone__bars" aria-hidden="true">{bars}</div>'
+            f'<video src="{base}reel.mp4" poster="{base}reel.jpg" autoplay muted loop playsinline preload="auto" '
+            f'aria-label="Clips from {e(acct["name"])}: each part opens with what viewers voted"></video></div>'
+            f'<div class="reel__card is-in" aria-live="polite">{cards[0]}</div>{tpls}'
+            f'<script type="application/json" class="reel__cues">{json.dumps(cues)}</script></div>')
+
+
+def ticker_html(acct):
+    parts = acct.get("story", {}).get("parts", [])
+    if not parts:
+        return ""
+    items = []
+    for p in parts:
+        if p.get("open"):
+            items.append(f'<li><span class="tk__n">Part {p["n"]}</span><b class="tk__w">{e(p["title"])}</b>'
+                         f'<span class="tk__live">voting now</span></li>')
+        elif p["type"] == "open":
+            items.append(f'<li><span class="tk__n">Part {p["n"]}</span><b class="tk__w">{e(p["result"])}</b>'
+                         f'<span class="tk__up">top comment</span></li>')
+        else:
+            items.append(f'<li><span class="tk__n">Part {p["n"]}</span><b class="tk__w">{e(title_case(p["winner"]))}</b>'
+                         f'<span class="tk__up">▲ {p["pct"][p["winner"]]}%</span></li>')
+    ul = "".join(items)
+    return (f'<section class="ticker" aria-label="{e(acct["name"])} vote results">'
+            f'<a class="ticker__tab" href="/{acct["id"]}/">{e(acct["name"])} votes</a>'
+            f'<div class="ticker__view"><div class="ticker__track"><ul>{ul}</ul>'
+            f'<ul aria-hidden="true">{ul}</ul></div></div></section>')
+
+
 # ---------- page bodies ----------
 
 def home_body():
     lead = ACCOUNTS[0] if ACCOUNTS else None
     lv = latest_vote(lead) if lead else ""
+    reel = reel_html(lead) if lead else ""
+    ticker = ticker_html(lead) if lead else ""
     note = (f'<p class="vote__note">Every {e(lead["name"])} part ends with a choice like this one. '
             f'The last result: <strong>{lv}</strong>.</p>') if lv else ""
 
@@ -215,8 +267,13 @@ def home_body():
     return f"""
 <section class="hero">
   <div class="wrap">
-    <h1 class="hero__h">We run accounts. You can buy the engine behind any of them.</h1>
-    <p class="hero__p">Axerio Automation builds content accounts on AI pipelines: story, art, voice, captions, posting and the numbers. See what we run, then pick a pipeline or one thing you want.</p>
+    <div class="hero__top">
+      <div class="hero__copy">
+        <h1 class="hero__h">We run accounts. You can buy the engine behind any of them.</h1>
+        <p class="hero__p">Axerio Automation builds content accounts on AI pipelines: story, art, voice, captions, posting and the numbers. See what we run, then pick a pipeline or one thing you want.</p>
+      </div>
+      {reel}
+    </div>
     <div class="vote" role="group" aria-label="Where do you want to go?">
       <a class="vote__opt vote__opt--a" href="#work"><span class="vote__key" aria-hidden="true">A</span><span class="vote__label">Show me the accounts</span><span class="vote__sub">What we run, with real numbers</span></a>
       <span class="vote__or" aria-hidden="true"><b>or</b></span>
@@ -225,6 +282,7 @@ def home_body():
     {note}
   </div>
 </section>
+{ticker}
 <section class="sec" id="work">
   <div class="wrap">
     <h2 class="sec__h">Accounts we run</h2>
@@ -297,7 +355,13 @@ def account_body(a):
                                                                 ("Watch on YouTube", "youtube")) if p.get(k)]))
             if not p.get("instagram") and a.get("platforms"):
                 links += button("Open @" + a["handle"].lstrip("@"), a["platforms"][0]["url"], "ghost", ' rel="noopener"')
-            now = (f'<div class="now"><img src="{e(p["img"])}" alt="" width="540" height="960">'
+            clip = a.get("reel", {}).get("clip")
+            vbase = f'/assets/video/{a["id"]}/'
+            media = (f'<video src="{vbase}clip.mp4" poster="{vbase}clip.jpg" autoplay muted loop playsinline '
+                     f'preload="metadata" aria-label="Opening of Part {p["n"]}"></video>'
+                     if clip and clip.get("part") == p["n"] and (SRC / "assets" / "video" / a["id"] / "clip.mp4").exists()
+                     else f'<img src="{e(p["img"])}" alt="" width="540" height="960">')
+            now = (f'<div class="now">{media}'
                    f'<div><p class="live"><span class="live__dot" aria-hidden="true"></span>Voting now</p>'
                    f'<h3>Part {p["n"]}: {e(p["title"])}</h3><p>{e(p["question"])}</p>'
                    f'<div class="btns">{links}</div><p class="muted small">New here? Start with Part 1 below.</p></div></div>')
