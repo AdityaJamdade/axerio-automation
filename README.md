@@ -11,6 +11,15 @@ tools/build.py      ← turns content + src into docs/ (Python 3, no installs)
 docs/               ← the built site. GitHub Pages serves this folder. Don't edit by hand.
 ```
 
+## Edit on github.com (from your phone too)
+
+Once Settings -> Pages -> Source is set to "GitHub Actions", every change pushed to the `site-v3` branch rebuilds and publishes the site in about a minute (`.github/workflows/pages.yml`).
+
+Edit the content directly: https://github.com/AdityaJamdade/axerio-automation/edit/site-v3/content/data.json
+Press "Commit changes". Check progress under the repo's Actions tab. If the JSON has a mistake (a missing comma or quote), the run fails and the live site stays on the last good version; the red run shows the line.
+
+If you edit on github.com and then work on this folder, run `git pull` first.
+
 ## Change something
 
 1. Edit `content/data.json` (or a file in `src/`).

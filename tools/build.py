@@ -22,7 +22,7 @@ ACCOUNTS = [a for a in DATA["accounts"] if a.get("status") == "live"]
 ACC = {a["id"]: a for a in ACCOUNTS}
 PIPES = DATA["pipelines"]
 PIPE = {p["id"]: p for p in PIPES}
-ITEMS = DATA["items"]
+ITEMS = [i for i in DATA["items"] if i.get("status") != "hidden"]
 ITEM = {i["id"]: i for i in ITEMS}
 LAYOUT = (SRC / "layout.html").read_text(encoding="utf-8")
 WARN = []
@@ -98,6 +98,8 @@ def latest_vote(acct):
 
 
 def vote_result(p):
+    if p["type"] == "finale":
+        return '<p class="won">The end of Season 1</p>'
     if p.get("open"):
         return ('<p class="live"><span class="live__dot" aria-hidden="true"></span>'
                 'Voting now</p>')
@@ -195,6 +197,9 @@ def ticker_html(acct):
         if p.get("open"):
             items.append(f'<li><span class="tk__n">Part {p["n"]}</span><b class="tk__w">{e(p["title"])}</b>'
                          f'<span class="tk__live">voting now</span></li>')
+        elif p["type"] == "finale":
+            items.append(f'<li><span class="tk__n">Part {p["n"]}</span><b class="tk__w">{e(p["title"])}</b>'
+                         f'<span class="tk__up">season ends</span></li>')
         elif p["type"] == "open":
             items.append(f'<li><span class="tk__n">Part {p["n"]}</span><b class="tk__w">{e(p["result"])}</b>'
                          f'<span class="tk__up">top comment</span></li>')
@@ -215,7 +220,7 @@ def home_body():
     lv = latest_vote(lead) if lead else ""
     reel = reel_html(lead) if lead else ""
     ticker = ticker_html(lead) if lead else ""
-    note = (f'<p class="vote__note">Every {e(lead["name"])} part ends with a choice like this one. '
+    note = (f'<p class="vote__note">Every {e(lead["name"])} part ended with a choice like this one. '
             f'The last result: <strong>{lv}</strong>.</p>') if lv else ""
 
     cards = []
@@ -366,17 +371,22 @@ def account_body(a):
                    f'<h3>Part {p["n"]}: {e(p["title"])}</h3><p>{e(p["question"])}</p>'
                    f'<div class="btns">{links}</div><p class="muted small">New here? Start with Part 1 below.</p></div></div>')
         cards += "".join(locked_card(n, "") for n in range(len(parts) + 1, st["parts_total"] + 1))
+        done = len(parts) >= st["parts_total"]
+        kicker = (f'{e(st["title"])}: all {st["parts_total"]} parts, finished' if done
+                  else f'Now playing: {e(st["title"])}, {len(parts)} of {st["parts_total"]} parts out')
+        how = ('<ol class="how"><li><span>One part went up <strong>every morning</strong>.</span></li>'
+               '<li><span>Viewers <strong>commented</strong> their pick within about 23 hours.</span></li>'
+               '<li><span><strong>The majority</strong> wrote the next part.</span></li></ol>' if done else
+               '<ol class="how"><li><span><strong>Watch</strong> today\'s part.</span></li>'
+               '<li><span><strong>Comment</strong> your pick before the vote closes, about 23 hours later.</span></li>'
+               '<li><span><strong>The majority</strong> writes the next part.</span></li></ol>')
         out.append(f"""
 <section class="sec" id="story">
   <div class="wrap">
-    <p class="kicker">Now playing: {e(st["title"])}, {len(parts)} of {st["parts_total"]} parts out</p>
+    <p class="kicker">{kicker}</p>
     <h2 class="story__hook">{e(st["hook"])}</h2>
     <p class="sec__lede">{e(st["premise"])}</p>
-    <ol class="how">
-      <li><span><strong>Watch</strong> today's part.</span></li>
-      <li><span><strong>Comment</strong> your pick before the vote closes, about 23 hours later.</span></li>
-      <li><span><strong>The majority</strong> writes the next part.</span></li>
-    </ol>
+    {how}
     {now}<ol class="parts">{cards}</ol>
   </div>
 </section>""")
@@ -496,7 +506,7 @@ def prose(name):
     raw = (SRC / "pages" / f"{name}.html").read_text(encoding="utf-8")
     ctx = dict(S)
     ctx.update(contact_lines=contact_lines(), grievance=grievance(),
-               mobplot_dm=e(ACC["mobplot"]["dm"]) if "mobplot" in ACC else "#")
+               master_prompt=e((ROOT / "content" / "master_prompt.txt").read_text(encoding="utf-8").strip()))
     return fill(raw, {k: (v if k in ("contact_lines", "grievance") else v) for k, v in ctx.items()}, name)
 
 

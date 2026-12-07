@@ -90,6 +90,19 @@
     }
   });
 
+  // Copy buttons: copy the text of the element they point at.
+  document.querySelectorAll("[data-copy]").forEach(function (btn) {
+    var label = btn.textContent;
+    btn.addEventListener("click", function () {
+      var src = document.getElementById(btn.getAttribute("data-copy"));
+      if (!src || !navigator.clipboard) return;
+      navigator.clipboard.writeText(src.textContent).then(function () {
+        btn.textContent = "Copied";
+        setTimeout(function () { btn.textContent = label; }, 2000);
+      });
+    });
+  });
+
   // Enquiry form: builds an email or WhatsApp message. Nothing is sent to this site.
   var form = document.getElementById("enq");
   if (form) {
