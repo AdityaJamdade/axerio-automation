@@ -1,6 +1,5 @@
 {
   "_readme": "Everything on the site comes from this file. Edit it, run `python tools/build.py`, commit, push. Accounts with status 'draft' are not published.",
-
   "site": {
     "name": "Axerio Automation",
     "url": "https://axerioautomation.com",
@@ -16,7 +15,6 @@
     "policies_updated": "12 November 2026",
     "year": "2026"
   },
-
   "accounts": [
     {
       "id": "mobplot",
@@ -25,28 +23,54 @@
       "handle": "@mobplot",
       "kind": "Vote-driven story series",
       "tagline": "You write the story.",
-      "summary": "A 9-part animated story on Instagram and YouTube. A new part goes up every day and ends in a vote in the comments. The majority decides what happens next.",
+      "summary": "A 9-part animated story where every part ended in a vote in the comments, and the majority decided what happened next. One part a day, 7 to 15 November 2026.",
       "started": "7 November 2026",
       "pipeline": "vote-story",
       "logo": "/assets/img/mobplot/logo.webp",
       "wordmark": "/assets/img/mobplot/wordmark.webp",
       "hero": "/assets/img/mobplot/hero.webp",
-      "dm": "https://ig.me/m/mobplot",
       "platforms": [
-        { "name": "Instagram", "url": "https://www.instagram.com/mobplot/" },
-        { "name": "YouTube", "url": "https://www.youtube.com/channel/UCg9kta_7QLnl1r-QG31CAew" }
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/channel/UCg9kta_7QLnl1r-QG31CAew"
+        }
       ],
-      "stats_date": "12 November 2026",
+      "stats_date": "15 November 2026",
       "stats": [
-        { "value": "6 in 6 days", "label": "parts posted, one a day" },
-        { "value": "9,080", "label": "Instagram views on Part 4 in its first 17 hours" },
-        { "value": "Every part", "label": "decided by viewers in the comments" }
+        {
+          "value": "9 in 9 days",
+          "label": "parts posted, one a day"
+        },
+        {
+          "value": "23,369",
+          "label": "Instagram views on Part 4, the most-watched part (counted 13 Nov)"
+        },
+        {
+          "value": "8 votes",
+          "label": "every part's next step decided by viewers"
+        }
       ],
       "cast": [
-        { "name": "Dev", "line": "You. $100, 30 days, and one rule from Uncle Leo.", "img": "/assets/img/mobplot/hero.webp" },
-        { "name": "Vik", "line": "Your cousin. Got the $100 million. Wants you to quit.", "img": "/assets/img/mobplot/vik.webp" },
-        { "name": "Uncle Leo", "line": "Gone. Left a will, a ledger and a note: don't trust him.", "img": "/assets/img/mobplot/leo.webp" },
-        { "name": "Rico", "line": "Can't count. Can sell. Hired by 75% of you.", "img": "/assets/img/mobplot/rico.webp" }
+        {
+          "name": "Dev",
+          "line": "You. $100, 30 days, and one rule from Uncle Leo.",
+          "img": "/assets/img/mobplot/hero.webp"
+        },
+        {
+          "name": "Vik",
+          "line": "Your cousin. Got the $100 million. Wants you to quit.",
+          "img": "/assets/img/mobplot/vik.webp"
+        },
+        {
+          "name": "Uncle Leo",
+          "line": "Gone. Left a will, a ledger and a note: don't trust him.",
+          "img": "/assets/img/mobplot/leo.webp"
+        },
+        {
+          "name": "Rico",
+          "line": "Can't count. Can sell. Hired by 75% of you.",
+          "img": "/assets/img/mobplot/rico.webp"
+        }
       ],
       "story": {
         "title": "The Hundred Heir",
@@ -55,40 +79,142 @@
         "parts_total": 9,
         "parts": [
           {
-            "n": 1, "title": "The Will", "posted": "7 Nov", "img": "/assets/img/mobplot/part1.webp",
+            "n": 1,
+            "title": "The Will",
+            "posted": "7 Nov",
+            "img": "/assets/img/mobplot/part1.webp",
             "question": "Vik offers you $10,000 tonight. Take it, or go it alone?",
-            "type": "vote", "options": ["TAKE", "ALONE"], "pct": { "ALONE": 92, "TAKE": 8 }, "winner": "ALONE",
-            "instagram": "https://www.instagram.com/reel/Dfa_tPoIDv7/", "youtube": "https://youtube.com/shorts/gnhEUsqaUeM"
+            "type": "vote",
+            "options": [
+              "TAKE",
+              "ALONE"
+            ],
+            "pct": {
+              "ALONE": 92,
+              "TAKE": 8
+            },
+            "winner": "ALONE",
+            "youtube": "https://youtube.com/shorts/gnhEUsqaUeM"
           },
           {
-            "n": 2, "title": "Rent Day", "posted": "8 Nov", "img": "/assets/img/mobplot/part2.webp",
+            "n": 2,
+            "title": "Rent Day",
+            "posted": "8 Nov",
+            "img": "/assets/img/mobplot/part2.webp",
             "question": "Take Mom's $600 and break the rule, or hold the line?",
-            "type": "vote", "options": ["CHEAT", "HOLD"], "pct": { "HOLD": 100, "CHEAT": 0 }, "winner": "HOLD",
-            "instagram": "https://www.instagram.com/reel/DfeayuCN610/", "youtube": "https://youtube.com/shorts/jyZspKR_0MA"
+            "type": "vote",
+            "options": [
+              "CHEAT",
+              "HOLD"
+            ],
+            "pct": {
+              "HOLD": 100,
+              "CHEAT": 0
+            },
+            "winner": "HOLD",
+            "youtube": "https://youtube.com/shorts/jyZspKR_0MA"
           },
           {
-            "n": 3, "title": "The Fake", "posted": "9 Nov", "img": "/assets/img/mobplot/part3.webp",
+            "n": 3,
+            "title": "The Fake",
+            "posted": "9 Nov",
+            "img": "/assets/img/mobplot/part3.webp",
             "question": "Sell fakes for a fast fortune, or keep it real and slow?",
-            "type": "vote", "options": ["FAKE", "REAL"], "pct": { "REAL": 100, "FAKE": 0 }, "winner": "REAL",
-            "instagram": "https://www.instagram.com/reel/DfgDBqyCArs/", "youtube": "https://youtube.com/shorts/3onWBa1nyho"
+            "type": "vote",
+            "options": [
+              "FAKE",
+              "REAL"
+            ],
+            "pct": {
+              "REAL": 100,
+              "FAKE": 0
+            },
+            "winner": "REAL",
+            "youtube": "https://youtube.com/shorts/3onWBa1nyho"
           },
           {
-            "n": 4, "title": "Unit 44", "posted": "10 Nov", "img": "/assets/img/mobplot/part4.webp",
+            "n": 4,
+            "title": "Unit 44",
+            "posted": "10 Nov",
+            "img": "/assets/img/mobplot/part4.webp",
             "question": "Name Dev's brand. The most-liked comment goes on his sign.",
-            "type": "open", "result": "Air Puhs", "result_note": "top comment, 60 likes",
-            "instagram": "https://www.instagram.com/p/Dfip2U3CTm1/", "youtube": "https://youtube.com/shorts/IS33S3I38hY"
+            "type": "open",
+            "result": "Air Puhs",
+            "result_note": "top comment, 60 likes",
+            "youtube": "https://youtube.com/shorts/IS33S3I38hY"
           },
           {
-            "n": 5, "title": "Air Puhs", "posted": "11 Nov", "img": "/assets/img/mobplot/part5.webp",
+            "n": 5,
+            "title": "Air Puhs",
+            "posted": "11 Nov",
+            "img": "/assets/img/mobplot/part5.webp",
             "question": "Who works Dev's table for the rest of the story: Maya or Rico?",
-            "type": "vote", "options": ["MAYA", "RICO"], "pct": { "RICO": 75, "MAYA": 25 }, "winner": "RICO",
-            "instagram": "https://www.instagram.com/reel/DflMoFLCFjn/", "youtube": "https://youtube.com/shorts/uqauGvt_cVc"
+            "type": "vote",
+            "options": [
+              "MAYA",
+              "RICO"
+            ],
+            "pct": {
+              "RICO": 75,
+              "MAYA": 25
+            },
+            "winner": "RICO",
+            "youtube": "https://youtube.com/shorts/uqauGvt_cVc"
           },
           {
-            "n": 6, "title": "Who is H.?", "posted": "12 Nov", "img": "/assets/img/mobplot/part6.webp",
-            "question": "A man in a suit walked into Uncle Leo's storage unit. Who is H.? If 30 of you get it right, Part 7 unlocks a secret option.",
-            "type": "open", "open": true,
-            "instagram": "", "youtube": "https://youtube.com/shorts/Tshsuzwhsz0"
+            "n": 6,
+            "title": "Who is H.?",
+            "posted": "12 Nov",
+            "img": "/assets/img/mobplot/part6.webp",
+            "question": "A man in a suit walked into Uncle Leo's storage unit. Who is H.? If 30 viewers got it right, Part 7 would unlock a secret option.",
+            "type": "open",
+            "youtube": "https://youtube.com/shorts/Tshsuzwhsz0",
+            "result": "Hale",
+            "result_note": "26 right, 30 needed, so the secret option stayed locked"
+          },
+          {
+            "n": 7,
+            "title": "The Other Will",
+            "posted": "13 Nov",
+            "img": "/assets/img/mobplot/part7.webp",
+            "question": "Open Unit 44 the legal way with almost every dollar Dev has, or call a locksmith tonight?",
+            "type": "vote",
+            "options": [
+              "LAWYER",
+              "LOCKSMITH"
+            ],
+            "pct": {
+              "LOCKSMITH": 75,
+              "LAWYER": 25
+            },
+            "winner": "LOCKSMITH",
+            "youtube": "https://youtube.com/shorts/XKryt4D4mrc"
+          },
+          {
+            "n": 8,
+            "title": "The Rest of the Will",
+            "posted": "14 Nov",
+            "img": "/assets/img/mobplot/part8.webp",
+            "question": "Who does Dev show the second will to: Hale, the lawyer who hid it, or Vik, the cousin Leo said not to trust?",
+            "type": "vote",
+            "options": [
+              "HALE",
+              "VIK"
+            ],
+            "pct": {
+              "HALE": 87,
+              "VIK": 13
+            },
+            "winner": "HALE",
+            "youtube": "https://youtube.com/shorts/eHkKl4iJxWY"
+          },
+          {
+            "n": 9,
+            "title": "The Finale",
+            "posted": "15 Nov",
+            "img": "/assets/img/mobplot/part9.webp",
+            "question": "A lawyer read a $500 million will. He's the one who hid it. Season 2 starts with $500 million.",
+            "type": "finale"
           }
         ]
       },
@@ -96,17 +222,60 @@
         "_note": "Homepage reel. Each segment is cut from a part's video; 'shows' is the part whose vote result the card shows (0 = the hook). Rebuild with: python tools/make_reel.py mobplot",
         "source_dir": "../youtube/viral-content-strategies/story-engine/UPLOAD",
         "segments": [
-          { "file": "2_PART1_POST/Part1_video.mp4", "start": 0.0, "end": 3.4, "shows": 0 },
-          { "file": "5_PART2_POST/Part2_video.mp4", "start": 0.4, "end": 3.4, "shows": 1 },
-          { "file": "6_PART3_POST/Part3_video.mp4", "start": 0.4, "end": 3.4, "shows": 2 },
-          { "file": "7_PART4_POST/Part4_video.mp4", "start": 1.0, "end": 4.8, "shows": 3 },
-          { "file": "8_PART5_POST/Part5_video.mp4", "start": 0.3, "end": 4.2, "shows": 4 },
-          { "file": "9_PART6_POST/Part6_video.mp4", "start": 0.4, "end": 3.4, "shows": 5 },
-          { "file": "9_PART6_POST/Part6_video.mp4", "start": 3.6, "end": 6.8, "shows": 6 }
+          {
+            "file": "2_PART1_POST/Part1_video.mp4",
+            "start": 0.0,
+            "end": 3.4,
+            "shows": 0
+          },
+          {
+            "file": "5_PART2_POST/Part2_video.mp4",
+            "start": 0.4,
+            "end": 3.4,
+            "shows": 1
+          },
+          {
+            "file": "6_PART3_POST/Part3_video.mp4",
+            "start": 0.4,
+            "end": 3.4,
+            "shows": 2
+          },
+          {
+            "file": "7_PART4_POST/Part4_video.mp4",
+            "start": 1.0,
+            "end": 4.8,
+            "shows": 3
+          },
+          {
+            "file": "8_PART5_POST/Part5_video.mp4",
+            "start": 0.3,
+            "end": 4.2,
+            "shows": 4
+          },
+          {
+            "file": "9_PART6_POST/Part6_video.mp4",
+            "start": 0.4,
+            "end": 3.4,
+            "shows": 5
+          },
+          {
+            "file": "9_PART6_POST/Part6_video.mp4",
+            "start": 3.6,
+            "end": 6.8,
+            "shows": 6
+          }
         ],
-        "clip": { "part": 6, "file": "9_PART6_POST/Part6_video.mp4", "start": 0.4, "end": 7.0 }
+        "clip": {
+          "part": 6,
+          "file": "9_PART6_POST/Part6_video.mp4",
+          "start": 0.4,
+          "end": 7.0
+        }
       },
-      "offers": ["shareholders", "cameo", "prompt", "kit"]
+      "offers": [
+        "prompt",
+        "kit"
+      ]
     },
     {
       "id": "example-next-account",
@@ -127,7 +296,6 @@
       "offers": []
     }
   ],
-
   "pipelines": [
     {
       "id": "vote-story",
@@ -157,17 +325,16 @@
       "price": "Quoted after a short call"
     }
   ],
-
   "items": [
     {
       "id": "prompt",
       "account": "mobplot",
       "name": "The MOB PLOT master prompt",
-      "desc": "The prompt we use to write each part of MOB PLOT. Paste it into Claude or ChatGPT and it interviews you, writes your series bible and Part 1, then the next part after every vote.",
+      "desc": "The prompt we used to write every part of MOB PLOT. Paste it into Claude or ChatGPT and it interviews you, writes your series bible and Part 1, then the next part after every vote.",
       "status": "free",
       "price_in": "Free",
       "price_intl": "Free",
-      "action_label": "Get it on Instagram",
+      "action_label": "Copy the prompt",
       "action_url": "/prompt/"
     },
     {
@@ -175,24 +342,38 @@
       "account": "mobplot",
       "name": "Shareholders pass",
       "desc": "Your Instagram @ goes on Dev's cap table in the next part, and you keep a shareholder number for the rest of The Hundred Heir. Names lock 3 hours before each part goes up.",
-      "status": "soon",
+      "status": "hidden",
       "price_in": "₹299",
       "price_intl": "$7",
       "razorpay": "",
-      "gumroad": ""
+      "gumroad": "",
+      "_note": "Hidden: needs a live story with an audience. Set status back to 'soon' or 'apply' to show it."
     },
     {
       "id": "cameo",
       "account": "mobplot",
       "name": "Business cameo in MOB PLOT",
       "desc": "Put your business inside the story. Apply first and pay only if we accept. Cameos are marked as ads. We don't take gambling, crypto, adult or weapons businesses.",
-      "status": "apply",
+      "status": "hidden",
       "tiers": [
-        { "name": "Your sign or logo in the background, at least 1.5 seconds", "price": "$40" },
-        { "name": "A scene set at your business", "price": "$120" },
-        { "name": "A story beat: the narrator says your name, plus a pinned comment", "price": "$300" },
-        { "name": "Sponsor a whole story", "price": "Quoted" }
-      ]
+        {
+          "name": "Your sign or logo in the background, at least 1.5 seconds",
+          "price": "$40"
+        },
+        {
+          "name": "A scene set at your business",
+          "price": "$120"
+        },
+        {
+          "name": "A story beat: the narrator says your name, plus a pinned comment",
+          "price": "$300"
+        },
+        {
+          "name": "Sponsor a whole story",
+          "price": "Quoted"
+        }
+      ],
+      "_note": "Hidden: needs a live story with an audience. Set status back to 'soon' or 'apply' to show it."
     },
     {
       "id": "kit",
@@ -206,7 +387,6 @@
       "gumroad": ""
     }
   ],
-
   "redirects": {
     "_note": "Old URLs from the previous site, so old links keep working.",
     "legal/privacy-policy.html": "/privacy/",
