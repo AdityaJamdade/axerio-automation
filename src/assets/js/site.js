@@ -131,3 +131,57 @@
     });
   }
 })();
+
+// Live channel numbers: the page is built with the latest numbers; this re-reads /data/stats.json
+// (refreshed every 3 hours by .github/workflows/stats.yml) so a cached page still shows fresh numbers.
+(function () {
+  function compact(n) {
+    if (n === null || n === undefined) return "Hidden";
+    var units = [[1e9, "B"], [1e6, "M"], [1e3, "K"]];
+    for (var i = 0; i < units.length; i++) {
+      if (n >= units[i][0]) {
+        var v = n / units[i][0];
+        return (v < 100 ? v.toFixed(1) : v.toFixed(0)).replace(/\.0$/, "") + units[i][1];
+      }
+    }
+    return String(n);
+  }
+  function ago(iso) {
+    var mins = Math.round((Date.now() - new Date(iso).getTime()) / 60000);
+    if (!(mins >= 0)) return "";
+    if (mins < 2) return "Updated just now";
+    if (mins < 60) return "Updated " + mins + " minutes ago";
+    var h = Math.round(mins / 60);
+    if (h < 48) return "Updated " + h + (h === 1 ? " hour ago" : " hours ago");
+    return "Updated " + Math.round(h / 24) + " days ago";
+  }
+  function paintAgo() {
+    document.querySelectorAll("[data-updated]").forEach(function (el) {
+      var t = ago(el.getAttribute("data-updated"));
+      if (t) el.textContent = t;
+    });
+  }
+  paintAgo();
+  setInterval(paintAgo, 60000);
+
+  var nodes = document.querySelectorAll("[data-ch][data-k]");
+  if (!nodes.length || !window.fetch) return;
+  fetch("/data/stats.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (s) {
+    if (!s || !s.channels) return;
+    var chans = Object.keys(s.channels).map(function (k) { return s.channels[k]; });
+    nodes.forEach(function (el) {
+      var k = el.getAttribute("data-k"), id = el.getAttribute("data-ch"), v;
+      if (id === "*") {
+        if (!chans.length) return;
+        v = chans.reduce(function (sum, c) { return sum + (c[k] || 0); }, 0);
+      } else {
+        if (!s.channels[id] || !(k in s.channels[id])) return;
+        v = s.channels[id][k];
+      }
+      el.textContent = compact(v);
+      el.title = v === null ? "hidden by the channel" : Number(v).toLocaleString("en-US");
+    });
+    document.querySelectorAll("[data-updated]").forEach(function (el) { el.setAttribute("data-updated", s.updated); });
+    paintAgo();
+  }).catch(function () {});
+})();

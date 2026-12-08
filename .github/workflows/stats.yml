@@ -1,0 +1,69 @@
+# Pulls live numbers for every channel in content/data.json from the YouTube Data API,
+# rebuilds the site and publishes it. Runs every 3 hours, and on demand from the Actions tab.
+#
+# One-time setup:
+#   1. Repo Settings -> Secrets and variables -> Actions -> New repository secret:
+#      name YOUTUBE_API_KEY, value: your YouTube Data API v3 key.
+#   2. Repo Settings -> General -> Default branch: site-v3
+#      (GitHub only runs scheduled workflows from the default branch).
+name: Update channel numbers
+on:
+  schedule:
+    - cron: "23 */3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: stats
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: site-v3
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch numbers from YouTube
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python tools/fetch_stats.py
+      - name: Build the site
+        run: python tools/build.py
+      - name: Commit the new numbers
+        id: commit
+        run: |
+          git config user.name "axerio-stats-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/stats.json content/history.json docs
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No change in the numbers."
+          else
+            git commit -m "Update channel numbers"
+            git pull --rebase origin site-v3
+            git push origin HEAD:site-v3
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+  deploy:
+    # Publishes when Pages is set to "GitHub Actions". If Pages serves the site-v3 branch's /docs folder
+    # instead, the commit above already publishes it and this job's failure can be ignored.
+    needs: update
+    if: needs.update.outputs.changed == 'true'
+    continue-on-error: true
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

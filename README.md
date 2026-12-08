@@ -1,15 +1,34 @@
 # axerioautomation.com
 
-The Axerio Automation site: a portfolio of the accounts we run, the pipelines behind them, and a shop.
+The Axerio Automation site: our YouTube channels with live numbers, and the blueprint behind each one.
 
 ```
-content/data.json   ← everything on the site: business details, accounts, pipelines, shop items
-src/layout.html     ← header and footer shared by every page
-src/pages/*.html    ← prose pages (about, policies, prompt, 404)
-src/assets/         ← css, js, fonts (self-hosted), images
-tools/build.py      ← turns content + src into docs/ (Python 3, no installs)
-docs/               ← the built site. GitHub Pages serves this folder. Don't edit by hand.
+content/data.json     <- the channels, their blueprints and business details (edit this)
+content/stats.json    <- live YouTube numbers, written by tools/fetch_stats.py (don't edit)
+content/history.json  <- one snapshot a day per channel, for the growth charts (don't edit)
+src/layout.html       <- header and footer shared by every page
+src/pages/*.html      <- prose pages (about, policies, 404)
+src/assets/           <- css, js, fonts (self-hosted), images
+tools/build.py        <- turns content + src into docs/ (Python 3, no installs)
+tools/fetch_stats.py  <- pulls the numbers from the YouTube Data API (needs YOUTUBE_API_KEY)
+docs/                 <- the built site. GitHub Pages serves this folder. Don't edit by hand.
 ```
+
+## Live numbers
+
+`.github/workflows/stats.yml` runs every 3 hours: it fetches every live channel's numbers, rebuilds the site and commits `content/stats.json`, `content/history.json` and `docs/`. The pages also re-read `/data/stats.json` in the browser, so a cached page still shows the latest numbers.
+
+One-time setup:
+1. Get a YouTube Data API v3 key (Google Cloud console -> APIs & Services -> enable "YouTube Data API v3" -> Credentials -> Create API key; restrict it to that API).
+2. Repo Settings -> Secrets and variables -> Actions -> New repository secret: `YOUTUBE_API_KEY`.
+3. Repo Settings -> General -> Default branch: `site-v3` (scheduled workflows only run from the default branch).
+4. Actions tab -> "Update channel numbers" -> Run workflow, to fill the numbers right away.
+
+### Add a channel
+Copy the `example-next-channel` block in `accounts`, give it a new `id` (this becomes the URL, e.g. `/my-channel/`), set its `youtube.handle` (or `channel_id`), language, niche, colours (`accent`, `accent_2`) and blueprint, then set `"status": "live"`. Its numbers appear on the next update.
+
+### Open a blueprint for payment
+Paste a Razorpay Payment Link and/or Gumroad link into the channel's `blueprint.razorpay` / `blueprint.gumroad`, and set `price_in` / `price_intl`. Rebuild. "Opens soon" becomes a buy button by itself.
 
 ## Edit on github.com (from your phone too)
 
@@ -26,20 +45,6 @@ If you edit on github.com and then work on this folder, run `git pull` first.
 2. `python tools/build.py`. It lists anything missing, such as the address Razorpay needs.
 3. Preview: `python -m http.server 8000 -d docs`, then open http://localhost:8000
 4. Commit and push. The site updates in about a minute.
-
-### Add an account
-Copy the `example-next-account` block in `accounts`, give it a new `id` (this becomes the URL, e.g. `/clinicdesk/`), fill it in, set `"status": "live"`. Put its images in `src/assets/img/<id>/`. Story accounts can add a `story` block like MOB PLOT's; the page then shows the parts, the votes and a "Voting now" callout.
-
-### Add a pipeline
-Add an entry to `pipelines`. Set `proof` to the account id that shows it running. The "Choose this pipeline" button opens the contact form with it pre-selected.
-
-### Open a shop item for payment (the checkout)
-Create a Razorpay Payment Page or Payment Link (India) and/or a Gumroad product (everywhere else), then paste the links into the item's `razorpay` / `gumroad` fields. Rebuild. The "Opens soon" button becomes a buy button by itself. Visitors in India see rupee prices; everyone else sees dollars, and they can switch.
-
-### Daily MOB PLOT update
-In `accounts → mobplot → story → parts`: set the finished part's `pct` and `winner` (or `result` for open votes), remove its `"open": true`, and add the new part with `"open": true`. Update `stats` and `stats_date` when the numbers change.
-
-To put the new part in the homepage reel: add a segment to `reel.segments` (the first few seconds of the new part's video, where it shows what people voted; `shows` = the part whose result appears), point `reel.clip` at the open part, then run `python tools/make_reel.py mobplot` (needs ffmpeg) before the build.
 
 ## Go live (one time, about 10 minutes)
 
