@@ -137,6 +137,7 @@
 (function () {
   function compact(n) {
     if (n === null || n === undefined) return "Hidden";
+    if (n % 1 !== 0 && n < 1000) return n.toFixed(1);
     var units = [[1e9, "B"], [1e6, "M"], [1e3, "K"]];
     for (var i = 0; i < units.length; i++) {
       if (n >= units[i][0]) {

@@ -76,6 +76,8 @@ def stat(a):
 def compact(n):
     if n is None:
         return "Hidden"
+    if isinstance(n, float) and not n.is_integer():
+        return f"{n:.1f}" if n < 1000 else compact(int(n))
     n = int(n)
     for div, suf in ((1_000_000_000, "B"), (1_000_000, "M"), (1_000, "K")):
         if n >= div:
@@ -86,7 +88,9 @@ def compact(n):
 
 
 def full(n):
-    return "hidden by the channel" if n is None else f"{int(n):,}"
+    if n is None:
+        return "hidden by the channel"
+    return f"{n:,.1f}" if isinstance(n, float) and not n.is_integer() else f"{int(n):,}"
 
 
 def num(value, key, ch=""):
@@ -95,6 +99,23 @@ def num(value, key, ch=""):
     if value is None and key != "subs":
         return f'<span{attrs}>–</span>'
     return f'<span{attrs} title="{e(full(value))}">{e(compact(value))}</span>'
+
+
+# Which numbers to show, in order of preference. The API gives lifetime totals; YouTube Studio gives 28-day numbers.
+METRICS = [("subs", "Subscribers"), ("views", "Total views"), ("views_28d", "Views, last 28 days"),
+           ("videos", "Videos"), ("watch_hours_28d", "Watch hours, last 28 days"),
+           ("avg_views", "Average views per video"), ("uploads_30d", "Uploads, last 30 days")]
+
+
+def metrics(s, limit=None):
+    out = [(k, lab) for k, lab in METRICS if s and (s.get(k) is not None or (k == "subs" and k in s))]
+    return out[:limit] if limit else out
+
+
+def totals():
+    chans = [stat(a) for a in ACCOUNTS if stat(a)]
+    keys = metrics(chans[0], 3) if chans else []
+    return [(k, lab, sum(c.get(k) or 0 for c in chans)) for k, lab in keys]
 
 
 def when(iso, fmt="%d %b %Y"):
@@ -108,7 +129,10 @@ def updated_line(cls="upd"):
     u = STATS.get("updated")
     if not u:
         return (f'<p class="{cls}"><span class="live__dot live__dot--off" aria-hidden="true"></span>'
-                f'<span>Live numbers start after the first update from YouTube.</span></p>')
+                f'<span>Numbers appear after the first update from YouTube.</span></p>')
+    if STATS.get("source") == "studio":
+        return (f'<p class="{cls}"><span class="live__dot live__dot--off" aria-hidden="true"></span>'
+                f'<span>From YouTube Studio, {e(when(u, "%d %b %Y"))}.</span></p>')
     return (f'<p class="{cls}"><span class="live__dot" aria-hidden="true"></span><span>Live from YouTube. '
             f'<span data-updated="{e(u)}">Updated {e(when(u, "%d %b %Y, %I:%M %p IST"))}</span>. '
             f'Refreshes every 3 hours.</span></p>')
@@ -167,13 +191,14 @@ def button(label, href, kind="a", extra=""):
 
 
 def accent(a):
-    return f'--c1:{e(a.get("accent", "#ffcc33"))};--c2:{e(a.get("accent_2", "#2ec4b6"))}'
+    return f'--c1:{e(a.get("accent", "#FF5FD2"))};--c2:{e(a.get("accent_2", "#7B5CFF"))}'
 
 
 def avatar(a, size=64, cls="av"):
     s = stat(a)
-    if s and s.get("avatar"):
-        return (f'<img class="{cls}" src="{e(s["avatar"])}" alt="" width="{size}" height="{size}" '
+    src = (s or {}).get("avatar") or a.get("avatar")
+    if src:
+        return (f'<img class="{cls}" src="{e(src)}" alt="" width="{size}" height="{size}" '
                 f'referrerpolicy="no-referrer">')
     return f'<span class="{cls} {cls}--letter" aria-hidden="true">{e(a["name"][:1])}</span>'
 
@@ -183,29 +208,38 @@ def chips(a):
             + "</p>")
 
 
-def vid_card(v):
+def yt_url(a):
+    return a["platforms"][0]["url"] if a.get("platforms") else "#"
+
+
+def vid_card(v, a):
+    href = f'https://www.youtube.com/watch?v={e(v["id"])}' if v.get("id") else e(yt_url(a)) + "/shorts"
     badge = "Short" if v.get("short") else duration(v.get("seconds"))
-    return (f'<li><a class="vid" href="https://www.youtube.com/watch?v={e(v["id"])}" rel="noopener">'
-            f'<span class="vid__img"><img src="{e(v["thumb"])}" alt="" width="480" height="270" loading="lazy" '
-            f'referrerpolicy="no-referrer"><span class="vid__badge">{e(badge)}</span></span>'
+    if v.get("thumb"):
+        img = (f'<img src="{e(v["thumb"])}" alt="" width="480" height="270" loading="lazy" '
+               f'referrerpolicy="no-referrer">')
+    else:
+        img = f'<span class="vid__ph" aria-hidden="true">{e(a["name"])}</span>'
+    meta = [f'{num(v["views"], "views")} views']
+    if v.get("likes") is not None:
+        meta.append(f'{e(compact(v["likes"]))} likes')
+    if v.get("published"):
+        meta.append(e(when(v["published"], "%d %b %Y")))
+    elif v.get("age"):
+        meta.append(f'in the {e(v["age"])}')
+    return (f'<li><a class="vid" href="{href}" rel="noopener">'
+            f'<span class="vid__img">{img}<span class="vid__badge">{e(badge)}</span></span>'
             f'<span class="vid__t">{e(v["title"])}</span>'
-            f'<span class="vid__m">{num(v["views"], "views")} views · {e(when(v["published"], "%d %b %Y"))}</span>'
-            f'</a></li>')
+            f'<span class="vid__m">{" · ".join(meta)}</span></a></li>')
 
 
 def chart(a):
-    rows = HIST.get(a["id"], [])
-    if len(rows) < 2:
-        start = rows[0]["d"] if rows else None
-        note = (f'The chart fills in from {e(when(start + "T00:00:00Z"))}, one point a day.' if start
-                else "The chart starts with the first daily update.")
-        return f'<div class="chart chart--empty"><p>{note}</p></div>'
-    rows = rows[-120:]
+    rows = HIST.get(a["id"], [])[-120:]
     W, H, P = 640, 200, 8
     out = []
     for key, cls, label in (("views", "chart__views", "Total views"), ("subs", "chart__subs", "Subscribers")):
         vals = [r.get(key) for r in rows]
-        if any(v is None for v in vals):
+        if len(vals) < 2 or any(v is None for v in vals):
             continue
         lo, hi = min(vals), max(vals)
         span = (hi - lo) or 1
@@ -215,79 +249,55 @@ def chart(a):
         gain = vals[-1] - vals[0]
         out.append(
             f'<figure class="chart {cls}"><figcaption><span>{label}</span>'
-            f'<b>{"+" if gain >= 0 else ""}{e(compact(gain) if gain >= 0 else "-" + compact(-gain))}</b>'
+            f'<b>{"+" if gain >= 0 else "-"}{e(compact(abs(gain)))}</b>'
             f'<small>since {e(when(rows[0]["d"] + "T00:00:00Z", "%d %b"))}</small></figcaption>'
             f'<svg viewBox="0 0 {W} {H}" preserveAspectRatio="none" role="img" '
             f'aria-label="{label}: {full(vals[0])} on {rows[0]["d"]}, {full(vals[-1])} on {rows[-1]["d"]}">'
             f'<polygon points="{area}"/><polyline points="{line}"/></svg></figure>')
-    return '<div class="charts">' + "".join(out) + "</div>"
+    return '<div class="charts">' + "".join(out) + "</div>" if out else ""
 
 
 # ---------- page bodies ----------
 
 def channel_card(a):
     s = stat(a) or {}
-    vids = s.get("latest", [])[:3]
-    if s.get("banner"):
-        cover = (f'<img class="ch__banner" src="{e(s["banner"])}=w1060-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj" '
-                 f'alt="" width="1060" height="175" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">')
-    else:
-        cover = ""
-    thumbs = "".join(f'<img src="{e(v["thumb"])}" alt="" width="480" height="270" loading="lazy" '
-                     f'referrerpolicy="no-referrer">' for v in vids)
-    strip = f'<div class="ch__thumbs">{thumbs}</div>' if thumbs else ""
+    nums = "".join(f'<div><dt>{e(lab)}</dt><dd>{num(s.get(k), k, a["id"])}</dd></div>' for k, lab in metrics(s, 3))
+    nums = f'<dl class="nums">{nums}</dl>' if nums else '<p class="muted">Numbers coming soon.</p>'
     return f"""
 <article class="ch" style="{accent(a)}">
-  <a class="ch__cover" href="/{a["id"]}/" tabindex="-1" aria-hidden="true">{cover}{strip}</a>
+  <div class="ch__hd">{avatar(a, 72)}<div><h3><a href="/{a["id"]}/">{e(a["name"])}</a></h3><p>{e(a["handle"])}</p></div></div>
   <div class="ch__body">
-    <div class="ch__id">{avatar(a, 64)}<div><h3><a href="/{a["id"]}/">{e(a["name"])}</a></h3>
-      <p>{e(a["handle"])}</p></div></div>
     {chips(a)}
     <p class="ch__sum">{e(a["summary"])}</p>
-    <dl class="nums">
-      <div><dt>Subscribers</dt><dd>{num(s.get("subs"), "subs", a["id"]) if s else num(None, "x")}</dd></div>
-      <div><dt>Total views</dt><dd>{num(s.get("views"), "views", a["id"])}</dd></div>
-      <div><dt>Videos</dt><dd>{num(s.get("videos"), "videos", a["id"])}</dd></div>
-    </dl>
-    <div class="btns">{button("See the live numbers", "/" + a["id"] + "/")}{button("View the blueprint", "/" + a["id"] + "/#blueprint", "ghost")}</div>
+    {nums}
+    <div class="btns">{button("See the numbers", "/" + a["id"] + "/")}{button("Get the blueprint", "/" + a["id"] + "/#blueprint", "ghost")}</div>
   </div>
 </article>"""
 
 
 def home_body():
-    chans = [stat(a) for a in ACCOUNTS if stat(a)]
-    tot_views = sum(c["views"] for c in chans) if chans else None
-    tot_subs = sum(c["subs"] or 0 for c in chans) if chans else None
-    tot_vids = sum(c["videos"] for c in chans) if chans else None
+    tots = "".join(f'<div><b>{num(v, k, "*")}</b><span>{e(lab)}</span></div>' for k, lab, v in totals())
     cards = "".join(channel_card(a) for a in ACCOUNTS)
-    cards += ('<article class="ch ch--next"><div class="ch__body"><h3>More channels on the way</h3>'
-              '<p>Every channel we start goes up here with its live numbers from day one, '
+    cards += ('<article class="ch ch--next"><div class="ch__body"><h3>Next channel loading</h3>'
+              '<p>Every channel we start lands here with its numbers from day one, '
               'and its blueprint once the system behind it is proven.</p></div></article>')
     return f"""
 <section class="hero">
-  <div class="wrap hero__top">
-    <div class="hero__copy">
-      <p class="kicker">YouTube channels, run on AI pipelines</p>
-      <h1 class="hero__h">Real channels. Live numbers. The blueprint behind each one.</h1>
-      <p class="hero__p">Axerio Automation runs its own YouTube channels. Every number on this site comes straight from YouTube, so you can see what each channel is doing before you buy the system that runs it.</p>
-      <div class="btns">{button("See the channels", "#channels")}{button("How blueprints work", "#how", "ghost")}</div>
-    </div>
-    <div class="board" aria-label="Across all our channels">
-      <p class="board__h">Across all our channels</p>
-      <dl class="board__grid">
-        <div><dt>Channels</dt><dd>{len(ACCOUNTS)}</dd></div>
-        <div><dt>Total views</dt><dd>{num(tot_views, "views", "*")}</dd></div>
-        <div><dt>Subscribers</dt><dd>{num(tot_subs, "subs", "*")}</dd></div>
-        <div><dt>Videos published</dt><dd>{num(tot_vids, "videos", "*")}</dd></div>
-      </dl>
-      {updated_line("board__upd")}
-    </div>
+  <div class="wrap">
+    <h1 class="hero__h">Channels on autopilot</h1>
+    <p class="hero__p">We run YouTube channels on AI pipelines and show you their real numbers. Like what a channel is doing? Buy its blueprint and run the same system yourself.</p>
+  </div>
+  <div class="horizon" aria-hidden="true"><div class="sun"></div><div class="floor"></div></div>
+  <div class="wrap">
+    <div class="tots">{tots}</div>
+    {updated_line("hero__upd")}
+    <div class="btns btns--c">{button("See the channels", "#channels")}{button("How blueprints work", "#how", "ghost")}</div>
   </div>
 </section>
 <section class="sec" id="channels">
   <div class="wrap">
     <h2 class="sec__h">Our channels</h2>
-    <p class="sec__lede">Pick a channel to see its numbers, its most-watched videos and what its blueprint includes.</p>
+    <p class="sec__lede">Pick a channel to see its numbers, its latest videos and what its blueprint includes.</p>
     <div class="chs">{cards}</div>
   </div>
 </section>
@@ -296,7 +306,7 @@ def home_body():
     <h2 class="sec__h">How blueprints work</h2>
     <p class="sec__lede">A blueprint is the complete system behind one of our channels: the format, the writing rules, the tools and settings, and the publishing routine. You run it on your own channel.</p>
     <ol class="steps">
-      <li><h3>Check the numbers</h3><p>Every channel page shows its live YouTube stats and growth, so you know what you're buying into.</p></li>
+      <li><h3>Check the numbers</h3><p>Every channel page shows its YouTube numbers, so you know what you're buying into.</p></li>
       <li><h3>Pick a channel</h3><p>Each blueprint covers one channel's niche, language and format.</p></li>
       <li><h3>Pay</h3><p>Razorpay in India (UPI, cards, netbanking) or Gumroad everywhere else.</p></li>
       <li><h3>Get the blueprint</h3><p>Delivered digitally to your email. <a href="/refunds/">Refund terms</a> are clear before you pay.</p></li>
@@ -314,27 +324,15 @@ def channel_body(a):
         plats += button("See the blueprint", "#blueprint", "b")
     started = f' Started {e(when(s["started"], "%B %Y"))}.' if s and s.get("started") else ""
     if s:
-        sampled = f'last {s["sampled"]} videos' if s.get("sampled") else "recent videos"
-        board = f"""
-    <div class="board">
-      <dl class="board__grid">
-        <div><dt>Subscribers</dt><dd>{num(s.get("subs"), "subs", a["id"])}</dd></div>
-        <div><dt>Total views</dt><dd>{num(s["views"], "views", a["id"])}</dd></div>
-        <div><dt>Videos</dt><dd>{num(s["videos"], "videos", a["id"])}</dd></div>
-        <div><dt>Average views ({e(sampled)})</dt><dd>{num(s["avg_views"], "avg_views", a["id"])}</dd></div>
-        <div><dt>Uploads in the last 30 days</dt><dd>{num(s["uploads_30d"], "uploads_30d", a["id"])}</dd></div>
-        <div><dt>Shorts / long videos ({e(sampled)})</dt><dd>{s["shorts"]} / {s["longs"]}</dd></div>
-      </dl>
-      {updated_line("board__upd")}
-    </div>"""
+        cells = "".join(f'<div><dt>{e(lab)}</dt><dd>{num(s.get(k), k, a["id"])}</dd></div>' for k, lab in metrics(s, 6))
+        board = f'<div class="board"><dl class="board__grid">{cells}</dl>{updated_line("board__upd")}</div>'
     else:
         board = f'<div class="board board--empty">{updated_line("board__upd")}</div>'
     out = [f"""
 <section class="ahero" style="{accent(a)}">
   <div class="wrap ahero__grid">
     <div>
-      <div class="ch__id ch__id--big">{avatar(a, 96)}<div><h1 class="ahero__h">{e(a["name"])}</h1>
-        <p>{e(a["handle"])}</p></div></div>
+      <div class="ch__id">{avatar(a, 96)}<div><h1 class="ahero__h">{e(a["name"])}</h1><p>{e(a["handle"])}</p></div></div>
       <p class="ahero__tag">{e(a["tagline"])}</p>
       {chips(a)}
       <p class="ahero__p">{e(a["summary"])}</p>
@@ -345,30 +343,20 @@ def channel_body(a):
   </div>
 </section>"""]
     if s:
-        out.append(f"""
-<section class="sec sec--tight" style="{accent(a)}">
-  <div class="wrap">
-    <h2 class="sec__h">Growth</h2>
-    <p class="sec__lede">One point a day, recorded from YouTube.</p>
-    {chart(a)}
-  </div>
-</section>""")
+        ch = chart(a)
+        if ch:
+            out.append(f'<section class="sec sec--tight" style="{accent(a)}"><div class="wrap"><h2 class="sec__h">Growth</h2>'
+                       f'<p class="sec__lede">One point a day, recorded from YouTube.</p>{ch}</div></section>')
         if s.get("top"):
-            out.append(f"""
-<section class="sec" style="{accent(a)}">
-  <div class="wrap">
-    <h2 class="sec__h">Most watched</h2>
-    <p class="sec__lede">The top videos among the channel's {e(s.get("sampled", ""))} most recent uploads.</p>
-    <ol class="vids vids--top">{"".join(vid_card(v) for v in s["top"])}</ol>
-  </div>
-</section>""")
+            out.append(f'<section class="sec" style="{accent(a)}"><div class="wrap"><h2 class="sec__h">Most watched</h2>'
+                       f'<ol class="vids vids--top">{"".join(vid_card(v, a) for v in s["top"])}</ol></div></section>')
         if s.get("latest"):
             out.append(f"""
 <section class="sec sec--deep" style="{accent(a)}">
   <div class="wrap">
     <h2 class="sec__h">Latest uploads</h2>
-    <ul class="vids">{"".join(vid_card(v) for v in s["latest"])}</ul>
-    <p class="more">{button("See every video on YouTube", a["platforms"][0]["url"] + "/videos", "ghost", ' rel="noopener"') if a.get("platforms") else ""}</p>
+    <ul class="vids">{"".join(vid_card(v, a) for v in s["latest"])}</ul>
+    <p class="more">{button("See every video on YouTube", yt_url(a) + "/videos", "ghost", ' rel="noopener"')}</p>
   </div>
 </section>""")
     if bp:
@@ -378,7 +366,7 @@ def channel_body(a):
 <section class="sec bp" id="blueprint" style="{accent(a)}">
   <div class="wrap bp__grid">
     <div class="bp__main">
-      <p class="kicker">The blueprint</p>
+      <p class="bp__k">The blueprint</p>
       <h2 class="sec__h">{e(bp["name"])}</h2>
       <p class="bp__pitch">{e(bp["pitch"])}</p>
       <p class="bp__for"><strong>For:</strong> {e(bp.get("for", ""))}</p>

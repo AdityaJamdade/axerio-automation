@@ -3,3 +3,4 @@ _scratch/
 *.tar.gz
 .DS_Store
 Thumbs.db
+design-options/

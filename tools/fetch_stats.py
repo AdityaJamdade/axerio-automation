@@ -130,7 +130,7 @@ def main():
     old = json.loads(STATS_F.read_text(encoding="utf-8")) if STATS_F.exists() else {"channels": {}}
     hist = json.loads(HIST_F.read_text(encoding="utf-8")) if HIST_F.exists() else {}
     now = datetime.now(timezone.utc).replace(microsecond=0)
-    out = {"updated": now.isoformat().replace("+00:00", "Z"), "channels": {}}
+    out = {"updated": now.isoformat().replace("+00:00", "Z"), "source": "api", "channels": {}}
     failed = 0
     for a in accts:
         print(f'{a["name"]}:', end=" ")
