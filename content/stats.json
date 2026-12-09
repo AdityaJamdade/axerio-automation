@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T08:01:20Z",
+ "updated": "2026-12-09T16:08:23Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -14,14 +14,25 @@
    "subs": 63,
    "subs_hidden": false,
    "views": 44118,
-   "videos": 74,
+   "videos": 75,
    "sampled": 50,
    "avg_views": 623,
    "uploads_30d": 28,
-   "views_30d_uploads": 22633,
+   "views_30d_uploads": 22642,
    "shorts": 45,
    "longs": 5,
    "latest": [
+    {
+     "id": "FjY7EtmJ4os",
+     "title": "Bahu Ke Haath Ki Roti 🫓 | Roti Hai Ya Naksha? #shorts",
+     "published": "2026-12-09T13:30:11Z",
+     "thumb": "https://i.ytimg.com/vi/FjY7EtmJ4os/maxresdefault.jpg",
+     "seconds": 87,
+     "short": true,
+     "views": 0,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "CC3_puJb2yk",
      "title": "Ameer Shaadi Part 2: Lifafa 💌 | Lifafe Mein Sirf ₹101? #shorts",
@@ -29,7 +40,7 @@
      "thumb": "https://i.ytimg.com/vi/CC3_puJb2yk/maxresdefault.jpg",
      "seconds": 95,
      "short": true,
-     "views": 61,
+     "views": 67,
      "likes": 0,
      "comments": 0
     },
@@ -40,7 +51,7 @@
      "thumb": "https://i.ytimg.com/vi/5-lOWwdacsk/maxresdefault.jpg",
      "seconds": 43,
      "short": true,
-     "views": 1205,
+     "views": 1210,
      "likes": 6,
      "comments": 0
     },
@@ -51,7 +62,7 @@
      "thumb": "https://i.ytimg.com/vi/Ybl1tsXr-no/maxresdefault.jpg",
      "seconds": 58,
      "short": true,
-     "views": 1285,
+     "views": 1290,
      "likes": 10,
      "comments": 0
     },
@@ -97,17 +108,6 @@
      "short": true,
      "views": 288,
      "likes": 3,
-     "comments": 0
-    },
-    {
-     "id": "7M4YqWoOqwU",
-     "title": "Monty Aur Uski Date 🎬 | Library Mein Popcorn? #shorts",
-     "published": "2026-12-01T13:30:32Z",
-     "thumb": "https://i.ytimg.com/vi/7M4YqWoOqwU/maxresdefault.jpg",
-     "seconds": 50,
-     "short": true,
-     "views": 305,
-     "likes": 5,
      "comments": 0
     }
    ],
@@ -161,9 +161,9 @@
    "views": 26858,
    "videos": 93,
    "sampled": 50,
-   "avg_views": 324,
-   "uploads_30d": 40,
-   "views_30d_uploads": 11273,
+   "avg_views": 325,
+   "uploads_30d": 39,
+   "views_30d_uploads": 11151,
    "shorts": 50,
    "longs": 0,
    "latest": [
@@ -174,8 +174,8 @@
      "thumb": "https://i.ytimg.com/vi/JeD3LnTT9LI/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 0,
-     "likes": 0,
+     "views": 1,
+     "likes": 1,
      "comments": 0
     },
     {
@@ -196,7 +196,7 @@
      "thumb": "https://i.ytimg.com/vi/kEAHjurYKpo/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 348,
+     "views": 355,
      "likes": 6,
      "comments": 0
     },
@@ -229,7 +229,7 @@
      "thumb": "https://i.ytimg.com/vi/BU63wAiC-1U/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 1128,
+     "views": 1130,
      "likes": 24,
      "comments": 0
     },
@@ -286,7 +286,7 @@
      "thumb": "https://i.ytimg.com/vi/BU63wAiC-1U/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 1128,
+     "views": 1130,
      "likes": 24,
      "comments": 0
     }
