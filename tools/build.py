@@ -79,6 +79,8 @@ def compact(n):
     if isinstance(n, float) and not n.is_integer():
         return f"{n:.1f}" if n < 1000 else compact(int(n))
     n = int(n)
+    if n < 10_000:
+        return f"{n:,}"
     for div, suf in ((1_000_000_000, "B"), (1_000_000, "M"), (1_000, "K")):
         if n >= div:
             v = n / div
@@ -101,21 +103,36 @@ def num(value, key, ch=""):
     return f'<span{attrs} title="{e(full(value))}">{e(compact(value))}</span>'
 
 
-# Which numbers to show, in order of preference. The API gives lifetime totals; YouTube Studio gives 28-day numbers.
-METRICS = [("subs", "Subscribers"), ("views", "Total views"), ("views_28d", "Views, last 28 days"),
-           ("videos", "Videos"), ("watch_hours_28d", "Watch hours, last 28 days"),
-           ("avg_views", "Average views per video"), ("uploads_30d", "Uploads, last 30 days")]
+# Which numbers to show, in this order. Set "show_metrics" in content/data.json -> site to change them.
+LABELS = {"subs": "Subscribers", "views": "Total views", "videos": "Videos",
+          "best_views": "Views on our best video", "views_30d_uploads": "Views on last month's videos",
+          "views_28d": "Views, last 28 days", "watch_hours_28d": "Watch hours, last 28 days",
+          "avg_views": "Average views per video", "uploads_30d": "Uploads, last 30 days"}
+SHOW = S.get("show_metrics") or ["views", "best_views", "views_30d_uploads"]
+
+
+def metric(s, k):
+    if k == "best_views":
+        return s.get("best_views", (s.get("top") or [{}])[0].get("views"))
+    return s.get(k)
 
 
 def metrics(s, limit=None):
-    out = [(k, lab) for k, lab in METRICS if s and (s.get(k) is not None or (k == "subs" and k in s))]
+    out = [(k, LABELS.get(k, k)) for k in SHOW if s and metric(s, k) is not None]
     return out[:limit] if limit else out
 
 
 def totals():
     chans = [stat(a) for a in ACCOUNTS if stat(a)]
     keys = metrics(chans[0], 3) if chans else []
-    return [(k, lab, sum(c.get(k) or 0 for c in chans)) for k, lab in keys]
+    out = []
+    for k, lab in keys:
+        vals = [metric(c, k) or 0 for c in chans]
+        if k == "best_views":
+            out.append((k, "Views on our best single video", max(vals)))
+        else:
+            out.append((k, lab + " across our channels" if k == "views" else lab, sum(vals)))
+    return out
 
 
 def when(iso, fmt="%d %b %Y"):
@@ -212,7 +229,7 @@ def yt_url(a):
     return a["platforms"][0]["url"] if a.get("platforms") else "#"
 
 
-def vid_card(v, a):
+def vid_card(v, a, counts=True):
     href = f'https://www.youtube.com/watch?v={e(v["id"])}' if v.get("id") else e(yt_url(a)) + "/shorts"
     badge = "Short" if v.get("short") else duration(v.get("seconds"))
     if v.get("thumb"):
@@ -220,8 +237,8 @@ def vid_card(v, a):
                f'referrerpolicy="no-referrer">')
     else:
         img = f'<span class="vid__ph" aria-hidden="true">{e(a["name"])}</span>'
-    meta = [f'{num(v["views"], "views")} views']
-    if v.get("likes") is not None:
+    meta = [f'{num(v["views"], "views")} views'] if counts else []
+    if counts and v.get("likes") is not None:
         meta.append(f'{e(compact(v["likes"]))} likes')
     if v.get("published"):
         meta.append(e(when(v["published"], "%d %b %Y")))
@@ -229,8 +246,8 @@ def vid_card(v, a):
         meta.append(f'in the {e(v["age"])}')
     return (f'<li><a class="vid" href="{href}" rel="noopener">'
             f'<span class="vid__img">{img}<span class="vid__badge">{e(badge)}</span></span>'
-            f'<span class="vid__t">{e(v["title"])}</span>'
-            f'<span class="vid__m">{" · ".join(meta)}</span></a></li>')
+            f'<span class="vid__t">{e(v["title"])}</span>' +
+            (f'<span class="vid__m">{" · ".join(meta)}</span>' if meta else "") + '</a></li>')
 
 
 def chart(a):
@@ -261,7 +278,7 @@ def chart(a):
 
 def channel_card(a):
     s = stat(a) or {}
-    nums = "".join(f'<div><dt>{e(lab)}</dt><dd>{num(s.get(k), k, a["id"])}</dd></div>' for k, lab in metrics(s, 3))
+    nums = "".join(f'<div><dt>{e(lab)}</dt><dd>{num(metric(s, k), k, a["id"])}</dd></div>' for k, lab in metrics(s, 3))
     nums = f'<dl class="nums">{nums}</dl>' if nums else '<p class="muted">Numbers coming soon.</p>'
     return f"""
 <article class="ch" style="{accent(a)}">
@@ -324,7 +341,7 @@ def channel_body(a):
         plats += button("See the blueprint", "#blueprint", "b")
     started = f' Started {e(when(s["started"], "%B %Y"))}.' if s and s.get("started") else ""
     if s:
-        cells = "".join(f'<div><dt>{e(lab)}</dt><dd>{num(s.get(k), k, a["id"])}</dd></div>' for k, lab in metrics(s, 6))
+        cells = "".join(f'<div><dt>{e(lab)}</dt><dd>{num(metric(s, k), k, a["id"])}</dd></div>' for k, lab in metrics(s, 6))
         board = f'<div class="board"><dl class="board__grid">{cells}</dl>{updated_line("board__upd")}</div>'
     else:
         board = f'<div class="board board--empty">{updated_line("board__upd")}</div>'
@@ -355,7 +372,7 @@ def channel_body(a):
 <section class="sec sec--deep" style="{accent(a)}">
   <div class="wrap">
     <h2 class="sec__h">Latest uploads</h2>
-    <ul class="vids">{"".join(vid_card(v, a) for v in s["latest"])}</ul>
+    <ul class="vids">{"".join(vid_card(v, a, counts=False) for v in s["latest"])}</ul>
     <p class="more">{button("See every video on YouTube", yt_url(a) + "/videos", "ghost", ' rel="noopener"')}</p>
   </div>
 </section>""")

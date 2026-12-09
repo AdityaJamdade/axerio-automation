@@ -13,7 +13,13 @@
     "hours": "Monday to Saturday, 10 am to 7 pm IST",
     "grievance_officer": "",
     "policies_updated": "12 November 2026",
-    "year": "2026"
+    "year": "2026",
+    "show_metrics": [
+      "views",
+      "best_views",
+      "views_30d_uploads"
+    ],
+    "_show_metrics_note": "Numbers shown on the site, in order. Options: views, best_views, views_30d_uploads, subs, videos, avg_views, uploads_30d."
   },
   "accounts": [
     {

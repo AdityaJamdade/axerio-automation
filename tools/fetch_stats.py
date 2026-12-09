@@ -120,6 +120,7 @@ def channel(acct):
         "longs": sum(1 for v in vids if not v["short"]),
         "latest": vids[:8],
         "top": sorted(vids, key=lambda x: x["views"], reverse=True)[:3],
+        "best_views": max((v["views"] for v in vids), default=0),
     }
 
 

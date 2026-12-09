@@ -138,6 +138,7 @@
   function compact(n) {
     if (n === null || n === undefined) return "Hidden";
     if (n % 1 !== 0 && n < 1000) return n.toFixed(1);
+    if (n < 10000) return Number(n).toLocaleString("en-US");
     var units = [[1e9, "B"], [1e6, "M"], [1e3, "K"]];
     for (var i = 0; i < units.length; i++) {
       if (n >= units[i][0]) {
@@ -174,7 +175,7 @@
       var k = el.getAttribute("data-k"), id = el.getAttribute("data-ch"), v;
       if (id === "*") {
         if (!chans.length) return;
-        v = chans.reduce(function (sum, c) { return sum + (c[k] || 0); }, 0);
+        v = k === "best_views" ? Math.max.apply(null, chans.map(function (c) { return c[k] || 0; })) : chans.reduce(function (sum, c) { return sum + (c[k] || 0); }, 0);
       } else {
         if (!s.channels[id] || !(k in s.channels[id])) return;
         v = s.channels[id][k];
