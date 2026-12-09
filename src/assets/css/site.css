@@ -272,3 +272,42 @@ strong, b { font-weight: 700; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* ===== Background: stars + floating shapes, and the letter tricks in headings (Dec 2026) ===== */
+.fx{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.top,main,.foot{position:relative;z-index:1}
+.hero{background:transparent}
+.sec--deep{background:rgba(36,16,61,.72)}
+.ahero{background:linear-gradient(160deg,color-mix(in srgb,var(--c1) 20%,transparent) 0%,transparent 60%)}
+.bp{background:linear-gradient(170deg,rgba(36,16,61,.8),transparent 70%)}
+.sh{position:absolute;bottom:-120px;width:var(--s);height:var(--s);opacity:.32;animation:rise var(--d) linear infinite;animation-delay:var(--o)}
+.sh svg{width:100%;height:100%;animation:spin calc(var(--d)/2) linear infinite;filter:drop-shadow(0 0 6px currentColor)}
+@keyframes rise{to{transform:translateY(calc(-100vh - 240px))}}@keyframes spin{to{transform:rotate(360deg)}}
+.hero__h .sp{background:linear-gradient(var(--sun) 10%,var(--pink) 58%,var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* Every trick keeps the letter inside its own box: only flips, shrinks and small rotations that shrink to fit.
+   Nothing grows wider or taller than the letter, and nothing travels sideways, so neighbours are never covered. */
+.sp{display:inline-block;transform-origin:50% 50%}
+.t-coin{animation:t-coin 1s ease-in-out}
+@keyframes t-coin{to{transform:rotateY(360deg)}}
+.t-flip{animation:t-flip 1s ease-in-out}
+@keyframes t-flip{to{transform:rotateX(360deg)}}
+.t-spin{animation:t-spin 1.2s linear}
+@keyframes t-spin{20%{transform:rotate(0) scale(.55)}80%{transform:rotate(360deg) scale(.55)}to{transform:rotate(360deg) scale(1)}}
+.t-upside{animation:t-upside 2s linear}
+@keyframes t-upside{12%{transform:rotate(0) scale(.55)}30%{transform:rotate(180deg) scale(.55)}40%,60%{transform:rotate(180deg) scale(1)}70%{transform:rotate(180deg) scale(.55)}88%{transform:rotate(360deg) scale(.55)}to{transform:rotate(360deg) scale(1)}}
+.t-pop{animation:t-pop .8s ease-in-out}
+@keyframes t-pop{40%{transform:scale(.15)}to{transform:scale(1)}}
+.t-squash{animation:t-squash .8s ease-in-out}
+@keyframes t-squash{35%{transform:scaleY(.35)}65%{transform:scaleY(.8)}to{transform:none}}
+.t-thin{animation:t-thin .8s ease-in-out}
+@keyframes t-thin{40%{transform:scaleX(.15)}to{transform:none}}
+.t-nod{animation:t-nod 1s linear}
+@keyframes t-nod{15%{transform:scale(.82)}35%{transform:rotate(-8deg) scale(.82)}60%{transform:rotate(8deg) scale(.82)}80%{transform:rotate(0) scale(.82)}to{transform:none}}
+.t-ghost{animation:t-ghost 1.2s ease-in-out}
+@keyframes t-ghost{40%,60%{opacity:.12}to{opacity:1}}
+.t-bob{animation:t-bob .9s ease-in-out}
+@keyframes t-bob{30%{transform:translateY(-.04em) scale(.82)}60%{transform:translateY(.04em) scale(.82)}to{transform:none}}
+@media (prefers-reduced-motion: reduce){.sp{animation:none!important}}
+
+@media (prefers-reduced-motion: reduce){.fx{display:none}}

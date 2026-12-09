@@ -171,14 +171,20 @@
   fetch("/data/stats.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (s) {
     if (!s || !s.channels) return;
     var chans = Object.keys(s.channels).map(function (k) { return s.channels[k]; });
+    function val(c, k) {
+      if (k in c) return c[k];
+      if (k === "best_views" && c.top && c.top[0]) return c.top[0].views;
+      return undefined;
+    }
     nodes.forEach(function (el) {
       var k = el.getAttribute("data-k"), id = el.getAttribute("data-ch"), v;
       if (id === "*") {
-        if (!chans.length) return;
-        v = k === "best_views" ? Math.max.apply(null, chans.map(function (c) { return c[k] || 0; })) : chans.reduce(function (sum, c) { return sum + (c[k] || 0); }, 0);
+        var vals = chans.map(function (c) { return val(c, k); });
+        if (!vals.length || vals.some(function (x) { return x === undefined || x === null; })) return;
+        v = k === "best_views" ? Math.max.apply(null, vals) : vals.reduce(function (a, b) { return a + b; }, 0);
       } else {
-        if (!s.channels[id] || !(k in s.channels[id])) return;
-        v = s.channels[id][k];
+        v = s.channels[id] ? val(s.channels[id], k) : undefined;
+        if (v === undefined || (v === null && k !== "subs")) return;
       }
       el.textContent = compact(v);
       el.title = v === null ? "hidden by the channel" : Number(v).toLocaleString("en-US");
@@ -186,4 +192,64 @@
     document.querySelectorAll("[data-updated]").forEach(function (el) { el.setAttribute("data-updated", s.updated); });
     paintAgo();
   }).catch(function () {});
+})();
+
+// Background stars and shapes. Off for people who ask for less motion.
+(function(){if(!window.matchMedia||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+(function(){var c=document.getElementById('fx-stars'),x=c.getContext('2d'),W,H,s=[],m=[],d=Math.min(devicePixelRatio||1,2);
+function size(){W=innerWidth;H=innerHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);s=[];for(var i=0;i<Math.round(W*H/9000);i++)s.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.4+.3,t:Math.random()*6.3,v:Math.random()*.15+.03,c:Math.random()<.2?'#FF5FD2':(Math.random()<.2?'#FFE66D':'#F7E9FF')})}
+size();addEventListener('resize',size);var last=0;
+function f(ts){x.clearRect(0,0,W,H);s.forEach(function(p){p.t+=.03;p.y+=p.v;if(p.y>H)p.y=0;x.globalAlpha=.35+.65*Math.abs(Math.sin(p.t));x.fillStyle=p.c;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()});
+if(ts-last>2600){last=ts;m.push({x:Math.random()*W*.8+W*.2,y:Math.random()*H*.4,l:0})}
+m=m.filter(function(q){q.l+=1;var px=q.x-q.l*9,py=q.y+q.l*4.5,g=x.createLinearGradient(px,py,px+120,py-60);g.addColorStop(0,'rgba(255,230,109,.95)');g.addColorStop(1,'rgba(255,95,210,0)');x.globalAlpha=Math.max(0,1-q.l/45);x.strokeStyle=g;x.lineWidth=2;x.beginPath();x.moveTo(px,py);x.lineTo(px+120,py-60);x.stroke();return q.l<45});
+x.globalAlpha=1;requestAnimationFrame(f)}requestAnimationFrame(f)})();(function(){var f=document.getElementById('fx-shapes'),P=['<polygon points="50,6 94,90 6,90"/>','<circle cx="50" cy="50" r="42"/>','<rect x="10" y="10" width="80" height="80"/>','<path d="M50 8v84M8 50h84"/>'],C=['#FF5FD2','#7B5CFF','#FFE66D','#39FF9F'],h='';
+for(var i=0;i<9;i++){var d=(Math.random()*18+16).toFixed(1);h+='<div class="sh" style="left:'+(Math.random()*96)+'%;--s:'+(Math.random()*44+22|0)+'px;--d:'+d+'s;--o:-'+(Math.random()*d).toFixed(1)+'s;color:'+C[i%4]+'"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="5">'+P[i%4]+'</svg></div>'}f.innerHTML=h})();})();
+// Funny letters: now and then one random letter in a visible heading does a random trick inside its own box, then settles.
+// Only one letter moves at a time; the next waits until it has finished.
+// Only transform/opacity change, so nothing on the page moves or reflows. Paused while the tab is hidden,
+// while the pointer is over that heading, or while text is selected. Off for people who ask for less motion.
+(function () {
+  if (!window.matchMedia || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var TRICKS = ["coin", "flip", "spin", "upside", "pop", "squash", "thin", "nod", "ghost", "bob"];
+  var heads = document.querySelectorAll(".hero__h, .sec__h, .ch__hd h3 a, .page-head h1, .ahero__h");
+  heads.forEach(function (el) {
+    var text = el.textContent, out = "";
+    text.split(/(\s+)/).forEach(function (w) {
+      if (!w || /^\s+$/.test(w)) { out += w; return; }
+      out += '<span style="display:inline-block;white-space:nowrap">';
+      for (var i = 0; i < w.length; i++) out += '<span class="sp">' + w[i] + "</span>";
+      out += "</span>";
+    });
+    el.innerHTML = out;
+    el.setAttribute("aria-label", text);
+  });
+  var hovered = null;
+  heads.forEach(function (el) {
+    el.addEventListener("pointerenter", function () { hovered = el; });
+    el.addEventListener("pointerleave", function () { hovered = null; });
+  });
+  var lastTrick = "", recent = [];
+  function onScreen(el) { var r = el.getBoundingClientRect(); return r.bottom > 0 && r.top < innerHeight && r.width > 0; }
+  function pick(list) { return list[Math.random() * list.length | 0]; }
+  function busy() { var s = window.getSelection && String(getSelection()); return document.hidden || (s && s.length); }
+  function play() {
+    if (busy()) return false;
+    var letters = [].filter.call(document.querySelectorAll(".sp"), function (s) {
+      var h = s.closest(".hero__h, .sec__h, .ch__hd h3 a, .page-head h1, .ahero__h");
+      return /\S/.test(s.textContent) && h !== hovered && recent.indexOf(s) < 0 && !s.classList.contains("go") && onScreen(s);
+    });
+    if (!letters.length) return false;
+    var s = pick(letters), trick;
+    do { trick = pick(TRICKS); } while (trick === lastTrick);
+    lastTrick = trick;
+    recent.push(s); if (recent.length > 6) recent.shift();
+    var cls = "t-" + trick;
+    s.classList.add("go", cls);
+    s.addEventListener("animationend", function done() {
+      s.classList.remove("go", cls); s.removeEventListener("animationend", done); loop();
+    });
+    return true;
+  }
+  function loop() { setTimeout(function () { if (!play()) loop(); }, 1400 + Math.random() * 1800); }
+  loop();
 })();
