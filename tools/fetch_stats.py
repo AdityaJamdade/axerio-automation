@@ -125,7 +125,9 @@ def channel(acct):
 
 def main():
     if not KEY:
-        sys.exit("YOUTUBE_API_KEY is not set. Add it as a repository secret (Settings -> Secrets and variables -> Actions).")
+        print("YOUTUBE_API_KEY is not set, so the numbers stay as they are. Add it as a repository secret "
+              "(Settings -> Secrets and variables -> Actions) to switch on live updates.")
+        return
     accts = [a for a in DATA["accounts"] if a.get("status") == "live" and a.get("youtube")]
     old = json.loads(STATS_F.read_text(encoding="utf-8")) if STATS_F.exists() else {"channels": {}}
     hist = json.loads(HIST_F.read_text(encoding="utf-8")) if HIST_F.exists() else {}
