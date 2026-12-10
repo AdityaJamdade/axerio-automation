@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:08:23Z",
+ "updated": "2026-12-10T00:13:23Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -13,12 +13,12 @@
    "banner": "https://yt3.googleusercontent.com/TYfWdbvCEkFgsxqEZUb3uvSKK-AuchOwotycjgowVY_NplExj5e7FZCCyzl2AkQZ5T7kW7kLcw",
    "subs": 63,
    "subs_hidden": false,
-   "views": 44118,
+   "views": 44146,
    "videos": 75,
    "sampled": 50,
-   "avg_views": 623,
+   "avg_views": 624,
    "uploads_30d": 28,
-   "views_30d_uploads": 22642,
+   "views_30d_uploads": 22691,
    "shorts": 45,
    "longs": 5,
    "latest": [
@@ -29,7 +29,7 @@
      "thumb": "https://i.ytimg.com/vi/FjY7EtmJ4os/maxresdefault.jpg",
      "seconds": 87,
      "short": true,
-     "views": 0,
+     "views": 38,
      "likes": 0,
      "comments": 0
     },
@@ -40,7 +40,7 @@
      "thumb": "https://i.ytimg.com/vi/CC3_puJb2yk/maxresdefault.jpg",
      "seconds": 95,
      "short": true,
-     "views": 67,
+     "views": 72,
      "likes": 0,
      "comments": 0
     },
@@ -51,8 +51,8 @@
      "thumb": "https://i.ytimg.com/vi/5-lOWwdacsk/maxresdefault.jpg",
      "seconds": 43,
      "short": true,
-     "views": 1210,
-     "likes": 6,
+     "views": 1211,
+     "likes": 5,
      "comments": 0
     },
     {
@@ -62,7 +62,7 @@
      "thumb": "https://i.ytimg.com/vi/Ybl1tsXr-no/maxresdefault.jpg",
      "seconds": 58,
      "short": true,
-     "views": 1290,
+     "views": 1293,
      "likes": 10,
      "comments": 0
     },
@@ -95,7 +95,7 @@
      "thumb": "https://i.ytimg.com/vi/5IDgenGs0g4/maxresdefault.jpg",
      "seconds": 45,
      "short": true,
-     "views": 1326,
+     "views": 1327,
      "likes": 12,
      "comments": 0
     },
@@ -145,7 +145,8 @@
      "likes": 7,
      "comments": 0
     }
-   ]
+   ],
+   "best_views": 2020
   },
   "turns-out-youre-fine": {
    "channel_id": "UCjxXXMWaDE87oWYPh-irTkA",
@@ -158,15 +159,26 @@
    "banner": "https://yt3.googleusercontent.com/Dx8DcQtmxOLtv9p1_PG_gy5mnaMzttsXvwFGf8mAG3MIOGTlTPldBsdINN4VcsvRB8ivPi6yEA",
    "subs": 49,
    "subs_hidden": false,
-   "views": 26858,
-   "videos": 93,
+   "views": 27044,
+   "videos": 94,
    "sampled": 50,
-   "avg_views": 325,
-   "uploads_30d": 39,
-   "views_30d_uploads": 11151,
+   "avg_views": 302,
+   "uploads_30d": 40,
+   "views_30d_uploads": 11178,
    "shorts": 50,
    "longs": 0,
    "latest": [
+    {
+     "id": "AVioaw08EXs",
+     "title": "The psychology of people who buy notebooks they never use",
+     "published": "2026-12-09T18:00:15Z",
+     "thumb": "https://i.ytimg.com/vi/AVioaw08EXs/maxresdefault.jpg",
+     "seconds": 74,
+     "short": true,
+     "views": 23,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "JeD3LnTT9LI",
      "title": "Why you said yes to every party and now dread them",
@@ -174,7 +186,7 @@
      "thumb": "https://i.ytimg.com/vi/JeD3LnTT9LI/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 1,
+     "views": 2,
      "likes": 1,
      "comments": 0
     },
@@ -196,7 +208,7 @@
      "thumb": "https://i.ytimg.com/vi/kEAHjurYKpo/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 355,
+     "views": 358,
      "likes": 6,
      "comments": 0
     },
@@ -218,7 +230,7 @@
      "thumb": "https://i.ytimg.com/vi/o8wVZCa8i74/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 438,
+     "views": 436,
      "likes": 12,
      "comments": 0
     },
@@ -229,7 +241,7 @@
      "thumb": "https://i.ytimg.com/vi/BU63wAiC-1U/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 1130,
+     "views": 1131,
      "likes": 24,
      "comments": 0
     },
@@ -243,17 +255,6 @@
      "views": 72,
      "likes": 1,
      "comments": 0
-    },
-    {
-     "id": "wlYfMsorf4Y",
-     "title": "Is it normal to have horrible random thoughts?",
-     "published": "2026-12-05T18:00:02Z",
-     "thumb": "https://i.ytimg.com/vi/wlYfMsorf4Y/maxresdefault.jpg",
-     "seconds": 75,
-     "short": true,
-     "views": 643,
-     "likes": 15,
-     "comments": 1
     }
    ],
    "top": [
@@ -269,28 +270,29 @@
      "comments": 0
     },
     {
-     "id": "gKBhK28gUBs",
-     "title": "You may forget dreams because you don't stay awake long enough",
-     "published": "2026-10-30T14:30:32Z",
-     "thumb": "https://i.ytimg.com/vi/gKBhK28gUBs/maxresdefault.jpg",
-     "seconds": 37,
-     "short": true,
-     "views": 1162,
-     "likes": null,
-     "comments": 4
-    },
-    {
      "id": "BU63wAiC-1U",
      "title": "The psychology of people who say sorry for everything",
      "published": "2026-12-06T18:00:33Z",
      "thumb": "https://i.ytimg.com/vi/BU63wAiC-1U/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 1130,
+     "views": 1131,
      "likes": 24,
      "comments": 0
+    },
+    {
+     "id": "_p2j7W35yfc",
+     "title": "Everyone else is struggling more than you think",
+     "published": "2026-12-05T14:30:04Z",
+     "thumb": "https://i.ytimg.com/vi/_p2j7W35yfc/maxresdefault.jpg",
+     "seconds": 37,
+     "short": true,
+     "views": 1014,
+     "likes": 11,
+     "comments": 0
     }
-   ]
+   ],
+   "best_views": 1204
   }
  }
 }
