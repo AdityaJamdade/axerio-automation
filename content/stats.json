@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:13:23Z",
+ "updated": "2026-12-10T04:53:00Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -18,7 +18,7 @@
    "sampled": 50,
    "avg_views": 624,
    "uploads_30d": 28,
-   "views_30d_uploads": 22691,
+   "views_30d_uploads": 22693,
    "shorts": 45,
    "longs": 5,
    "latest": [
@@ -29,7 +29,7 @@
      "thumb": "https://i.ytimg.com/vi/FjY7EtmJ4os/maxresdefault.jpg",
      "seconds": 87,
      "short": true,
-     "views": 38,
+     "views": 39,
      "likes": 0,
      "comments": 0
     },
@@ -40,7 +40,7 @@
      "thumb": "https://i.ytimg.com/vi/CC3_puJb2yk/maxresdefault.jpg",
      "seconds": 95,
      "short": true,
-     "views": 72,
+     "views": 73,
      "likes": 0,
      "comments": 0
     },
@@ -162,12 +162,23 @@
    "views": 27044,
    "videos": 94,
    "sampled": 50,
-   "avg_views": 302,
-   "uploads_30d": 40,
-   "views_30d_uploads": 11178,
+   "avg_views": 296,
+   "uploads_30d": 41,
+   "views_30d_uploads": 11249,
    "shorts": 50,
    "longs": 0,
    "latest": [
+    {
+     "id": "L_P3JuEPP7k",
+     "title": "Is it normal to want to squeeze cute things?",
+     "published": "2026-12-10T01:00:10Z",
+     "thumb": "https://i.ytimg.com/vi/L_P3JuEPP7k/maxresdefault.jpg",
+     "seconds": 73,
+     "short": true,
+     "views": 56,
+     "likes": 1,
+     "comments": 0
+    },
     {
      "id": "AVioaw08EXs",
      "title": "The psychology of people who buy notebooks they never use",
@@ -175,7 +186,7 @@
      "thumb": "https://i.ytimg.com/vi/AVioaw08EXs/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 23,
+     "views": 34,
      "likes": 0,
      "comments": 0
     },
@@ -208,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/kEAHjurYKpo/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 358,
+     "views": 361,
      "likes": 6,
      "comments": 0
     },
@@ -241,19 +252,8 @@
      "thumb": "https://i.ytimg.com/vi/BU63wAiC-1U/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 1131,
+     "views": 1132,
      "likes": 24,
-     "comments": 0
-    },
-    {
-     "id": "H2voMeViF2A",
-     "title": "Why waiting for Christmas felt better than Christmas",
-     "published": "2026-12-06T01:00:26Z",
-     "thumb": "https://i.ytimg.com/vi/H2voMeViF2A/maxresdefault.jpg",
-     "seconds": 73,
-     "short": true,
-     "views": 72,
-     "likes": 1,
      "comments": 0
     }
    ],
@@ -276,7 +276,7 @@
      "thumb": "https://i.ytimg.com/vi/BU63wAiC-1U/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 1131,
+     "views": 1132,
      "likes": 24,
      "comments": 0
     },
