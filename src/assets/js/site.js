@@ -194,16 +194,17 @@
   }).catch(function () {});
 })();
 
-// Background stars and shapes. Off for people who ask for less motion.
-(function(){if(!window.matchMedia||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+// Background stars and shapes. For people who ask for less motion they stay put: the stars only twinkle slowly,
+// the shapes stand still, and there are no shooting stars.
+(function(){var calm=!!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
 (function(){var c=document.getElementById('fx-stars'),x=c.getContext('2d'),W,H,s=[],m=[],d=Math.min(devicePixelRatio||1,2);
 function size(){W=innerWidth;H=innerHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);s=[];for(var i=0;i<Math.round(W*H/9000);i++)s.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.4+.3,t:Math.random()*6.3,v:Math.random()*.15+.03,c:Math.random()<.2?'#FF5FD2':(Math.random()<.2?'#FFE66D':'#F7E9FF')})}
 size();addEventListener('resize',size);var last=0;
-function f(ts){x.clearRect(0,0,W,H);s.forEach(function(p){p.t+=.03;p.y+=p.v;if(p.y>H)p.y=0;x.globalAlpha=.35+.65*Math.abs(Math.sin(p.t));x.fillStyle=p.c;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()});
-if(ts-last>2600){last=ts;m.push({x:Math.random()*W*.8+W*.2,y:Math.random()*H*.4,l:0})}
+function f(ts){x.clearRect(0,0,W,H);s.forEach(function(p){p.t+=calm?.012:.03;if(!calm)p.y+=p.v;if(p.y>H)p.y=0;x.globalAlpha=.35+.65*Math.abs(Math.sin(p.t));x.fillStyle=p.c;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()});
+if(!calm&&ts-last>2600){last=ts;m.push({x:Math.random()*W*.8+W*.2,y:Math.random()*H*.4,l:0})}
 m=m.filter(function(q){q.l+=1;var px=q.x-q.l*9,py=q.y+q.l*4.5,g=x.createLinearGradient(px,py,px+120,py-60);g.addColorStop(0,'rgba(255,230,109,.95)');g.addColorStop(1,'rgba(255,95,210,0)');x.globalAlpha=Math.max(0,1-q.l/45);x.strokeStyle=g;x.lineWidth=2;x.beginPath();x.moveTo(px,py);x.lineTo(px+120,py-60);x.stroke();return q.l<45});
 x.globalAlpha=1;requestAnimationFrame(f)}requestAnimationFrame(f)})();(function(){var f=document.getElementById('fx-shapes'),P=['<polygon points="50,6 94,90 6,90"/>','<circle cx="50" cy="50" r="42"/>','<rect x="10" y="10" width="80" height="80"/>','<path d="M50 8v84M8 50h84"/>'],C=['#FF5FD2','#7B5CFF','#FFE66D','#39FF9F'],h='';
-for(var i=0;i<9;i++){var d=(Math.random()*18+16).toFixed(1);h+='<div class="sh" style="left:'+(Math.random()*96)+'%;--s:'+(Math.random()*44+22|0)+'px;--d:'+d+'s;--o:-'+(Math.random()*d).toFixed(1)+'s;color:'+C[i%4]+'"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="5">'+P[i%4]+'</svg></div>'}f.innerHTML=h})();})();
+for(var i=0;i<9;i++){var d=(Math.random()*18+16).toFixed(1);h+='<div class="sh" style="'+(calm?'bottom:auto;top:'+(Math.random()*90+4)+'%;':'')+'left:'+(Math.random()*96)+'%;--s:'+(Math.random()*44+22|0)+'px;--d:'+d+'s;--o:-'+(Math.random()*d).toFixed(1)+'s;color:'+C[i%4]+'"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="5">'+P[i%4]+'</svg></div>'}f.innerHTML=h})();})();
 // Funny letters: now and then one random letter in a visible heading does a random trick inside its own box, then settles.
 // Only one letter moves at a time; the next waits until it has finished.
 // Only transform/opacity change, so nothing on the page moves or reflows. Paused while the tab is hidden,

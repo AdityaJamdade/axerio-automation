@@ -310,4 +310,4 @@ strong, b { font-weight: 700; }
 @keyframes t-bob{30%{transform:translateY(-.04em) scale(.82)}60%{transform:translateY(.04em) scale(.82)}to{transform:none}}
 @media (prefers-reduced-motion: reduce){.sp{animation:none!important}}
 
-@media (prefers-reduced-motion: reduce){.fx{display:none}}
+
