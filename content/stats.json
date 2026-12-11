@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:36:59Z",
+ "updated": "2026-12-11T07:41:22Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -13,12 +13,12 @@
    "banner": "https://yt3.googleusercontent.com/TYfWdbvCEkFgsxqEZUb3uvSKK-AuchOwotycjgowVY_NplExj5e7FZCCyzl2AkQZ5T7kW7kLcw",
    "subs": 64,
    "subs_hidden": false,
-   "views": 44199,
+   "views": 45543,
    "videos": 76,
    "sampled": 50,
-   "avg_views": 629,
+   "avg_views": 644,
    "uploads_30d": 28,
-   "views_30d_uploads": 21272,
+   "views_30d_uploads": 22021,
    "shorts": 45,
    "longs": 5,
    "latest": [
@@ -29,8 +29,8 @@
      "thumb": "https://i.ytimg.com/vi/V_ZsSkQU0-s/maxresdefault.jpg",
      "seconds": 87,
      "short": true,
-     "views": 526,
-     "likes": 6,
+     "views": 1212,
+     "likes": 12,
      "comments": 0
     },
     {
@@ -40,7 +40,7 @@
      "thumb": "https://i.ytimg.com/vi/FjY7EtmJ4os/maxresdefault.jpg",
      "seconds": 87,
      "short": true,
-     "views": 99,
+     "views": 160,
      "likes": 1,
      "comments": 0
     },
@@ -62,7 +62,7 @@
      "thumb": "https://i.ytimg.com/vi/5-lOWwdacsk/maxresdefault.jpg",
      "seconds": 43,
      "short": true,
-     "views": 1213,
+     "views": 1214,
      "likes": 5,
      "comments": 0
     },
@@ -95,7 +95,7 @@
      "thumb": "https://i.ytimg.com/vi/YvnC7O1eWiE/maxresdefault.jpg",
      "seconds": 63,
      "short": true,
-     "views": 270,
+     "views": 271,
      "likes": 5,
      "comments": 0
     },
@@ -159,15 +159,37 @@
    "banner": "https://yt3.googleusercontent.com/Dx8DcQtmxOLtv9p1_PG_gy5mnaMzttsXvwFGf8mAG3MIOGTlTPldBsdINN4VcsvRB8ivPi6yEA",
    "subs": 49,
    "subs_hidden": false,
-   "views": 27087,
-   "videos": 95,
+   "views": 27207,
+   "videos": 97,
    "sampled": 50,
-   "avg_views": 297,
-   "uploads_30d": 40,
-   "views_30d_uploads": 11274,
+   "avg_views": 271,
+   "uploads_30d": 42,
+   "views_30d_uploads": 11331,
    "shorts": 50,
    "longs": 0,
    "latest": [
+    {
+     "id": "4pcRPS2n-KQ",
+     "title": "Why your brain drops a name two seconds after hearing it",
+     "published": "2026-12-11T01:00:13Z",
+     "thumb": "https://i.ytimg.com/vi/4pcRPS2n-KQ/maxresdefault.jpg",
+     "seconds": 74,
+     "short": true,
+     "views": 16,
+     "likes": 1,
+     "comments": 0
+    },
+    {
+     "id": "YZD0cPfRXes",
+     "title": "They're happier to hear from you than you think",
+     "published": "2026-12-10T18:00:13Z",
+     "thumb": "https://i.ytimg.com/vi/YZD0cPfRXes/maxresdefault.jpg",
+     "seconds": 73,
+     "short": true,
+     "views": 22,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "L_P3JuEPP7k",
      "title": "Is it normal to want to squeeze cute things?",
@@ -175,7 +197,7 @@
      "thumb": "https://i.ytimg.com/vi/L_P3JuEPP7k/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 77,
+     "views": 79,
      "likes": 1,
      "comments": 0
     },
@@ -186,7 +208,7 @@
      "thumb": "https://i.ytimg.com/vi/AVioaw08EXs/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 35,
+     "views": 38,
      "likes": 0,
      "comments": 0
     },
@@ -197,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/JeD3LnTT9LI/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 3,
+     "views": 2,
      "likes": 1,
      "comments": 0
     },
@@ -233,50 +255,17 @@
      "views": 461,
      "likes": 8,
      "comments": 0
-    },
-    {
-     "id": "o8wVZCa8i74",
-     "title": "They wanted the compliment you didn't give",
-     "published": "2026-12-07T01:00:26Z",
-     "thumb": "https://i.ytimg.com/vi/o8wVZCa8i74/maxresdefault.jpg",
-     "seconds": 75,
-     "short": true,
-     "views": 436,
-     "likes": 12,
-     "comments": 0
-    },
-    {
-     "id": "BU63wAiC-1U",
-     "title": "The psychology of people who say sorry for everything",
-     "published": "2026-12-06T18:00:33Z",
-     "thumb": "https://i.ytimg.com/vi/BU63wAiC-1U/maxresdefault.jpg",
-     "seconds": 73,
-     "short": true,
-     "views": 1132,
-     "likes": 24,
-     "comments": 0
     }
    ],
    "top": [
     {
-     "id": "QEwQPVHWeiI",
-     "title": "The first three minutes after waking are worse than an all nighter",
-     "published": "2026-11-02T14:30:20Z",
-     "thumb": "https://i.ytimg.com/vi/QEwQPVHWeiI/maxresdefault.jpg",
-     "seconds": 34,
-     "short": true,
-     "views": 1204,
-     "likes": null,
-     "comments": 0
-    },
-    {
      "id": "BU63wAiC-1U",
      "title": "The psychology of people who say sorry for everything",
      "published": "2026-12-06T18:00:33Z",
      "thumb": "https://i.ytimg.com/vi/BU63wAiC-1U/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 1132,
+     "views": 1135,
      "likes": 24,
      "comments": 0
     },
@@ -287,12 +276,23 @@
      "thumb": "https://i.ytimg.com/vi/_p2j7W35yfc/maxresdefault.jpg",
      "seconds": 37,
      "short": true,
-     "views": 1014,
+     "views": 1017,
      "likes": 11,
+     "comments": 0
+    },
+    {
+     "id": "t05oGKnSfkM",
+     "title": "Why you feel like everyone hates you",
+     "published": "2026-12-05T01:00:13Z",
+     "thumb": "https://i.ytimg.com/vi/t05oGKnSfkM/maxresdefault.jpg",
+     "seconds": 75,
+     "short": true,
+     "views": 951,
+     "likes": 13,
      "comments": 0
     }
    ],
-   "best_views": 1204
+   "best_views": 1135
   }
  }
 }
