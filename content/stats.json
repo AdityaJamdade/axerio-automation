@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:41:22Z",
+ "updated": "2026-12-12T02:37:19Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -13,15 +13,26 @@
    "banner": "https://yt3.googleusercontent.com/TYfWdbvCEkFgsxqEZUb3uvSKK-AuchOwotycjgowVY_NplExj5e7FZCCyzl2AkQZ5T7kW7kLcw",
    "subs": 64,
    "subs_hidden": false,
-   "views": 45543,
-   "videos": 76,
+   "views": 45572,
+   "videos": 77,
    "sampled": 50,
-   "avg_views": 644,
+   "avg_views": 640,
    "uploads_30d": 28,
-   "views_30d_uploads": 22021,
+   "views_30d_uploads": 21203,
    "shorts": 45,
    "longs": 5,
    "latest": [
+    {
+     "id": "gUs9Nb6WLTk",
+     "title": "Mummy Maike Ja Rahi Hai 🧳 | ₹600 Ka Ticket Kaun Lega? #shorts",
+     "published": "2026-12-11T13:30:14Z",
+     "thumb": "https://i.ytimg.com/vi/gUs9Nb6WLTk/maxresdefault.jpg",
+     "seconds": 94,
+     "short": true,
+     "views": 435,
+     "likes": 6,
+     "comments": 0
+    },
     {
      "id": "V_ZsSkQU0-s",
      "title": "Monty Password Bhool Gaya 🔒 | 3 Koshish Baaki #shorts",
@@ -29,7 +40,7 @@
      "thumb": "https://i.ytimg.com/vi/V_ZsSkQU0-s/maxresdefault.jpg",
      "seconds": 87,
      "short": true,
-     "views": 1212,
+     "views": 1214,
      "likes": 12,
      "comments": 0
     },
@@ -40,7 +51,7 @@
      "thumb": "https://i.ytimg.com/vi/FjY7EtmJ4os/maxresdefault.jpg",
      "seconds": 87,
      "short": true,
-     "views": 160,
+     "views": 189,
      "likes": 1,
      "comments": 0
     },
@@ -62,7 +73,7 @@
      "thumb": "https://i.ytimg.com/vi/5-lOWwdacsk/maxresdefault.jpg",
      "seconds": 43,
      "short": true,
-     "views": 1214,
+     "views": 1216,
      "likes": 5,
      "comments": 0
     },
@@ -73,7 +84,7 @@
      "thumb": "https://i.ytimg.com/vi/Ybl1tsXr-no/maxresdefault.jpg",
      "seconds": 58,
      "short": true,
-     "views": 1297,
+     "views": 1298,
      "likes": 10,
      "comments": 0
     },
@@ -84,7 +95,7 @@
      "thumb": "https://i.ytimg.com/vi/VQebwOjemqo/maxresdefault.jpg",
      "seconds": 60,
      "short": true,
-     "views": 1256,
+     "views": 1258,
      "likes": 6,
      "comments": 0
     },
@@ -97,17 +108,6 @@
      "short": true,
      "views": 271,
      "likes": 5,
-     "comments": 0
-    },
-    {
-     "id": "5IDgenGs0g4",
-     "title": "Monty Ka Result Aa Gaya 📉 | Server Down Hai #shorts",
-     "published": "2026-12-03T13:30:08Z",
-     "thumb": "https://i.ytimg.com/vi/5IDgenGs0g4/maxresdefault.jpg",
-     "seconds": 45,
-     "short": true,
-     "views": 1327,
-     "likes": 12,
      "comments": 0
     }
    ],
@@ -130,7 +130,7 @@
      "thumb": "https://i.ytimg.com/vi/mg2qgLWG5SU/maxresdefault.jpg",
      "seconds": 17,
      "short": true,
-     "views": 1593,
+     "views": 1594,
      "likes": 14,
      "comments": 0
     },
@@ -159,15 +159,37 @@
    "banner": "https://yt3.googleusercontent.com/Dx8DcQtmxOLtv9p1_PG_gy5mnaMzttsXvwFGf8mAG3MIOGTlTPldBsdINN4VcsvRB8ivPi6yEA",
    "subs": 49,
    "subs_hidden": false,
-   "views": 27207,
-   "videos": 97,
+   "views": 27246,
+   "videos": 99,
    "sampled": 50,
-   "avg_views": 271,
-   "uploads_30d": 42,
-   "views_30d_uploads": 11331,
+   "avg_views": 257,
+   "uploads_30d": 43,
+   "views_30d_uploads": 11362,
    "shorts": 50,
    "longs": 0,
    "latest": [
+    {
+     "id": "VeeOvbXECSM",
+     "title": "Why they won't care what your gift cost",
+     "published": "2026-12-12T01:00:22Z",
+     "thumb": "https://i.ytimg.com/vi/VeeOvbXECSM/maxresdefault.jpg",
+     "seconds": 70,
+     "short": true,
+     "views": 2,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "id": "lY3Q0kBQ6KU",
+     "title": "The psychology of people who make their bed every morning",
+     "published": "2026-12-11T18:00:12Z",
+     "thumb": "https://i.ytimg.com/vi/lY3Q0kBQ6KU/maxresdefault.jpg",
+     "seconds": 67,
+     "short": true,
+     "views": 11,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "4pcRPS2n-KQ",
      "title": "Why your brain drops a name two seconds after hearing it",
@@ -175,7 +197,7 @@
      "thumb": "https://i.ytimg.com/vi/4pcRPS2n-KQ/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 16,
+     "views": 33,
      "likes": 1,
      "comments": 0
     },
@@ -197,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/L_P3JuEPP7k/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 79,
+     "views": 80,
      "likes": 1,
      "comments": 0
     },
@@ -232,28 +254,6 @@
      "short": true,
      "views": 128,
      "likes": 1,
-     "comments": 0
-    },
-    {
-     "id": "kEAHjurYKpo",
-     "title": "Why your brain makes a word stop being a word",
-     "published": "2026-12-08T01:00:09Z",
-     "thumb": "https://i.ytimg.com/vi/kEAHjurYKpo/maxresdefault.jpg",
-     "seconds": 75,
-     "short": true,
-     "views": 361,
-     "likes": 6,
-     "comments": 0
-    },
-    {
-     "id": "jmJIh8N7Zrw",
-     "title": "The psychology of people who say \"no worries if not\"",
-     "published": "2026-12-07T18:00:03Z",
-     "thumb": "https://i.ytimg.com/vi/jmJIh8N7Zrw/maxresdefault.jpg",
-     "seconds": 75,
-     "short": true,
-     "views": 461,
-     "likes": 8,
      "comments": 0
     }
    ],
