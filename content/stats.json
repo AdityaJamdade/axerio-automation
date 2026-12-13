@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:34:06Z",
+ "updated": "2026-12-13T01:39:20Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -18,7 +18,7 @@
    "sampled": 50,
    "avg_views": 656,
    "uploads_30d": 28,
-   "views_30d_uploads": 23170,
+   "views_30d_uploads": 23188,
    "shorts": 45,
    "longs": 5,
    "latest": [
@@ -29,7 +29,7 @@
      "thumb": "https://i.ytimg.com/vi/xPPeuBK7cSw/maxresdefault.jpg",
      "seconds": 83,
      "short": true,
-     "views": 1226,
+     "views": 1241,
      "likes": 8,
      "comments": 0
     },
@@ -51,7 +51,7 @@
      "thumb": "https://i.ytimg.com/vi/V_ZsSkQU0-s/maxresdefault.jpg",
      "seconds": 87,
      "short": true,
-     "views": 1240,
+     "views": 1243,
      "likes": 12,
      "comments": 0
     },
@@ -160,14 +160,25 @@
    "subs": 50,
    "subs_hidden": false,
    "views": 27285,
-   "videos": 100,
+   "videos": 101,
    "sampled": 50,
-   "avg_views": 244,
-   "uploads_30d": 43,
-   "views_30d_uploads": 11194,
+   "avg_views": 237,
+   "uploads_30d": 44,
+   "views_30d_uploads": 11219,
    "shorts": 50,
    "longs": 0,
    "latest": [
+    {
+     "id": "NIQdR2ciIdA",
+     "title": "Is it normal to not hear a voice in your head?",
+     "published": "2026-12-13T01:00:37Z",
+     "thumb": "https://i.ytimg.com/vi/NIQdR2ciIdA/maxresdefault.jpg",
+     "seconds": 75,
+     "short": true,
+     "views": 12,
+     "likes": 1,
+     "comments": 0
+    },
     {
      "id": "lMdV_3h75WI",
      "title": "Why you feel like you don't fit in",
@@ -175,7 +186,7 @@
      "thumb": "https://i.ytimg.com/vi/lMdV_3h75WI/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 0,
+     "views": 7,
      "likes": 0,
      "comments": 0
     },
@@ -186,7 +197,7 @@
      "thumb": "https://i.ytimg.com/vi/VeeOvbXECSM/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 15,
+     "views": 16,
      "likes": 0,
      "comments": 0
     },
@@ -197,7 +208,7 @@
      "thumb": "https://i.ytimg.com/vi/lY3Q0kBQ6KU/maxresdefault.jpg",
      "seconds": 67,
      "short": true,
-     "views": 18,
+     "views": 19,
      "likes": 0,
      "comments": 0
     },
@@ -208,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/4pcRPS2n-KQ/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 33,
+     "views": 32,
      "likes": 1,
      "comments": 0
     },
@@ -243,17 +254,6 @@
      "short": true,
      "views": 38,
      "likes": 0,
-     "comments": 0
-    },
-    {
-     "id": "JeD3LnTT9LI",
-     "title": "Why you said yes to every party and now dread them",
-     "published": "2026-12-09T01:00:31Z",
-     "thumb": "https://i.ytimg.com/vi/JeD3LnTT9LI/maxresdefault.jpg",
-     "seconds": 74,
-     "short": true,
-     "views": 2,
-     "likes": 1,
      "comments": 0
     }
    ],
