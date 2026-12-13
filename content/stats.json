@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:39:20Z",
+ "updated": "2026-12-13T09:10:42Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -13,12 +13,12 @@
    "banner": "https://yt3.googleusercontent.com/TYfWdbvCEkFgsxqEZUb3uvSKK-AuchOwotycjgowVY_NplExj5e7FZCCyzl2AkQZ5T7kW7kLcw",
    "subs": 63,
    "subs_hidden": false,
-   "views": 46512,
+   "views": 48023,
    "videos": 78,
    "sampled": 50,
-   "avg_views": 656,
+   "avg_views": 657,
    "uploads_30d": 28,
-   "views_30d_uploads": 23188,
+   "views_30d_uploads": 23226,
    "shorts": 45,
    "longs": 5,
    "latest": [
@@ -29,7 +29,7 @@
      "thumb": "https://i.ytimg.com/vi/xPPeuBK7cSw/maxresdefault.jpg",
      "seconds": 83,
      "short": true,
-     "views": 1241,
+     "views": 1242,
      "likes": 8,
      "comments": 0
     },
@@ -40,7 +40,7 @@
      "thumb": "https://i.ytimg.com/vi/gUs9Nb6WLTk/maxresdefault.jpg",
      "seconds": 94,
      "short": true,
-     "views": 1146,
+     "views": 1180,
      "likes": 16,
      "comments": 0
     },
@@ -51,8 +51,8 @@
      "thumb": "https://i.ytimg.com/vi/V_ZsSkQU0-s/maxresdefault.jpg",
      "seconds": 87,
      "short": true,
-     "views": 1243,
-     "likes": 12,
+     "views": 1245,
+     "likes": 13,
      "comments": 0
     },
     {
@@ -157,14 +157,14 @@
    "started": "2022-12-16T08:38:25.853753Z",
    "avatar": "https://yt3.ggpht.com/YLyCZpaqImpUqiok2AtbHBOs8i5QoR9SWKC0InCURlir0qFFcWBOJ-GgfAhT54F66W7JohUH4A=s800-c-k-c0x00ffffff-no-rj",
    "banner": "https://yt3.googleusercontent.com/Dx8DcQtmxOLtv9p1_PG_gy5mnaMzttsXvwFGf8mAG3MIOGTlTPldBsdINN4VcsvRB8ivPi6yEA",
-   "subs": 50,
+   "subs": 51,
    "subs_hidden": false,
-   "views": 27285,
+   "views": 27308,
    "videos": 101,
    "sampled": 50,
-   "avg_views": 237,
+   "avg_views": 258,
    "uploads_30d": 44,
-   "views_30d_uploads": 11219,
+   "views_30d_uploads": 12257,
    "shorts": 50,
    "longs": 0,
    "latest": [
@@ -175,8 +175,8 @@
      "thumb": "https://i.ytimg.com/vi/NIQdR2ciIdA/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 12,
-     "likes": 1,
+     "views": 1031,
+     "likes": 12,
      "comments": 0
     },
     {
@@ -186,8 +186,8 @@
      "thumb": "https://i.ytimg.com/vi/lMdV_3h75WI/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 7,
-     "likes": 0,
+     "views": 22,
+     "likes": 1,
      "comments": 0
     },
     {
@@ -208,7 +208,7 @@
      "thumb": "https://i.ytimg.com/vi/lY3Q0kBQ6KU/maxresdefault.jpg",
      "seconds": 67,
      "short": true,
-     "views": 19,
+     "views": 20,
      "likes": 0,
      "comments": 0
     },
@@ -270,6 +270,17 @@
      "comments": 0
     },
     {
+     "id": "NIQdR2ciIdA",
+     "title": "Is it normal to not hear a voice in your head?",
+     "published": "2026-12-13T01:00:37Z",
+     "thumb": "https://i.ytimg.com/vi/NIQdR2ciIdA/maxresdefault.jpg",
+     "seconds": 75,
+     "short": true,
+     "views": 1031,
+     "likes": 12,
+     "comments": 0
+    },
+    {
      "id": "_p2j7W35yfc",
      "title": "Everyone else is struggling more than you think",
      "published": "2026-12-05T14:30:04Z",
@@ -278,17 +289,6 @@
      "short": true,
      "views": 1018,
      "likes": 11,
-     "comments": 0
-    },
-    {
-     "id": "t05oGKnSfkM",
-     "title": "Why you feel like everyone hates you",
-     "published": "2026-12-05T01:00:13Z",
-     "thumb": "https://i.ytimg.com/vi/t05oGKnSfkM/maxresdefault.jpg",
-     "seconds": 75,
-     "short": true,
-     "views": 951,
-     "likes": 13,
      "comments": 0
     }
    ],
