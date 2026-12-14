@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T15:33:18Z",
+ "updated": "2026-12-14T19:40:43Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -16,9 +16,9 @@
    "views": 48157,
    "videos": 80,
    "sampled": 50,
-   "avg_views": 619,
+   "avg_views": 627,
    "uploads_30d": 29,
-   "views_30d_uploads": 22215,
+   "views_30d_uploads": 22605,
    "shorts": 46,
    "longs": 4,
    "latest": [
@@ -29,8 +29,8 @@
      "thumb": "https://i.ytimg.com/vi/fTvH2a-0gq4/maxresdefault.jpg",
      "seconds": 91,
      "short": true,
-     "views": 189,
-     "likes": 5,
+     "views": 558,
+     "likes": 10,
      "comments": 0
     },
     {
@@ -40,7 +40,7 @@
      "thumb": "https://i.ytimg.com/vi/3iWA_9Cwy9c/maxresdefault.jpg",
      "seconds": 103,
      "short": true,
-     "views": 78,
+     "views": 96,
      "likes": 2,
      "comments": 0
     },
@@ -51,7 +51,7 @@
      "thumb": "https://i.ytimg.com/vi/xPPeuBK7cSw/maxresdefault.jpg",
      "seconds": 83,
      "short": true,
-     "views": 1256,
+     "views": 1257,
      "likes": 8,
      "comments": 0
     },
@@ -106,7 +106,7 @@
      "thumb": "https://i.ytimg.com/vi/5-lOWwdacsk/maxresdefault.jpg",
      "seconds": 43,
      "short": true,
-     "views": 1219,
+     "views": 1220,
      "likes": 6,
      "comments": 0
     }
@@ -159,15 +159,26 @@
    "banner": "https://yt3.googleusercontent.com/Dx8DcQtmxOLtv9p1_PG_gy5mnaMzttsXvwFGf8mAG3MIOGTlTPldBsdINN4VcsvRB8ivPi6yEA",
    "subs": 51,
    "subs_hidden": false,
-   "views": 28546,
-   "videos": 104,
+   "views": 28755,
+   "videos": 105,
    "sampled": 50,
-   "avg_views": 258,
-   "uploads_30d": 45,
-   "views_30d_uploads": 12590,
+   "avg_views": 260,
+   "uploads_30d": 46,
+   "views_30d_uploads": 12692,
    "shorts": 50,
    "longs": 0,
    "latest": [
+    {
+     "id": "HFW_p5nRmfE",
+     "title": "The psychology of people who talk to themselves out loud",
+     "published": "2026-12-14T18:00:26Z",
+     "thumb": "https://i.ytimg.com/vi/HFW_p5nRmfE/maxresdefault.jpg",
+     "seconds": 70,
+     "short": true,
+     "views": 80,
+     "likes": 1,
+     "comments": 0
+    },
     {
      "id": "nIkHz6EQLEU",
      "title": "The psychology of people who wake up right before their alarm",
@@ -175,7 +186,7 @@
      "thumb": "https://i.ytimg.com/vi/nIkHz6EQLEU/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 53,
+     "views": 60,
      "likes": 0,
      "comments": 0
     },
@@ -186,8 +197,8 @@
      "thumb": "https://i.ytimg.com/vi/1VKOY5IQo54/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 194,
-     "likes": 2,
+     "views": 200,
+     "likes": 4,
      "comments": 0
     },
     {
@@ -208,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/NIQdR2ciIdA/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 1057,
+     "views": 1056,
      "likes": 13,
      "comments": 0
     },
@@ -219,7 +230,7 @@
      "thumb": "https://i.ytimg.com/vi/lMdV_3h75WI/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 65,
+     "views": 75,
      "likes": 4,
      "comments": 0
     },
@@ -244,17 +255,6 @@
      "views": 20,
      "likes": 0,
      "comments": 0
-    },
-    {
-     "id": "4pcRPS2n-KQ",
-     "title": "Why your brain drops a name two seconds after hearing it",
-     "published": "2026-12-11T01:00:13Z",
-     "thumb": "https://i.ytimg.com/vi/4pcRPS2n-KQ/maxresdefault.jpg",
-     "seconds": 74,
-     "short": true,
-     "views": 32,
-     "likes": 1,
-     "comments": 0
     }
    ],
    "top": [
@@ -276,7 +276,7 @@
      "thumb": "https://i.ytimg.com/vi/NIQdR2ciIdA/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 1057,
+     "views": 1056,
      "likes": 13,
      "comments": 0
     },
