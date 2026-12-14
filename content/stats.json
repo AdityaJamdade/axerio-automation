@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:07:13Z",
+ "updated": "2026-12-14T15:33:18Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -13,15 +13,26 @@
    "banner": "https://yt3.googleusercontent.com/TYfWdbvCEkFgsxqEZUb3uvSKK-AuchOwotycjgowVY_NplExj5e7FZCCyzl2AkQZ5T7kW7kLcw",
    "subs": 63,
    "subs_hidden": false,
-   "views": 48068,
-   "videos": 79,
+   "views": 48157,
+   "videos": 80,
    "sampled": 50,
-   "avg_views": 635,
+   "avg_views": 619,
    "uploads_30d": 29,
-   "views_30d_uploads": 23322,
-   "shorts": 45,
-   "longs": 5,
+   "views_30d_uploads": 22215,
+   "shorts": 46,
+   "longs": 4,
    "latest": [
+    {
+     "id": "fTvH2a-0gq4",
+     "title": "Sharma Uncle Ke Ghar Chori 🩴 | Chor Kaun Tha? #shorts",
+     "published": "2026-12-14T13:30:23Z",
+     "thumb": "https://i.ytimg.com/vi/fTvH2a-0gq4/maxresdefault.jpg",
+     "seconds": 91,
+     "short": true,
+     "views": 189,
+     "likes": 5,
+     "comments": 0
+    },
     {
      "id": "3iWA_9Cwy9c",
      "title": "Dadi, Sharma Uncle Aur Gossip ☕ | Golgappe Kisne Khilaye? #shorts",
@@ -29,8 +40,8 @@
      "thumb": "https://i.ytimg.com/vi/3iWA_9Cwy9c/maxresdefault.jpg",
      "seconds": 103,
      "short": true,
-     "views": 67,
-     "likes": 1,
+     "views": 78,
+     "likes": 2,
      "comments": 0
     },
     {
@@ -62,7 +73,7 @@
      "thumb": "https://i.ytimg.com/vi/V_ZsSkQU0-s/maxresdefault.jpg",
      "seconds": 87,
      "short": true,
-     "views": 1251,
+     "views": 1254,
      "likes": 13,
      "comments": 0
     },
@@ -97,17 +108,6 @@
      "short": true,
      "views": 1219,
      "likes": 6,
-     "comments": 0
-    },
-    {
-     "id": "Ybl1tsXr-no",
-     "title": "Monty 2 Baje Ghar Aaya 🌙 | Dadi Jaag Rahi Thi #shorts",
-     "published": "2026-12-06T13:30:27Z",
-     "thumb": "https://i.ytimg.com/vi/Ybl1tsXr-no/maxresdefault.jpg",
-     "seconds": 58,
-     "short": true,
-     "views": 1298,
-     "likes": 10,
      "comments": 0
     }
    ],
@@ -159,15 +159,26 @@
    "banner": "https://yt3.googleusercontent.com/Dx8DcQtmxOLtv9p1_PG_gy5mnaMzttsXvwFGf8mAG3MIOGTlTPldBsdINN4VcsvRB8ivPi6yEA",
    "subs": 51,
    "subs_hidden": false,
-   "views": 28398,
-   "videos": 103,
+   "views": 28546,
+   "videos": 104,
    "sampled": 50,
-   "avg_views": 255,
+   "avg_views": 258,
    "uploads_30d": 45,
-   "views_30d_uploads": 12422,
+   "views_30d_uploads": 12590,
    "shorts": 50,
    "longs": 0,
    "latest": [
+    {
+     "id": "nIkHz6EQLEU",
+     "title": "The psychology of people who wake up right before their alarm",
+     "published": "2026-12-14T11:00:13Z",
+     "thumb": "https://i.ytimg.com/vi/nIkHz6EQLEU/maxresdefault.jpg",
+     "seconds": 75,
+     "short": true,
+     "views": 53,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "1VKOY5IQo54",
      "title": "The call is less awkward than you think",
@@ -175,8 +186,8 @@
      "thumb": "https://i.ytimg.com/vi/1VKOY5IQo54/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 0,
-     "likes": 0,
+     "views": 194,
+     "likes": 2,
      "comments": 0
     },
     {
@@ -208,8 +219,8 @@
      "thumb": "https://i.ytimg.com/vi/lMdV_3h75WI/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 50,
-     "likes": 2,
+     "views": 65,
+     "likes": 4,
      "comments": 0
     },
     {
@@ -244,17 +255,6 @@
      "views": 32,
      "likes": 1,
      "comments": 0
-    },
-    {
-     "id": "YZD0cPfRXes",
-     "title": "They're happier to hear from you than you think",
-     "published": "2026-12-10T18:00:13Z",
-     "thumb": "https://i.ytimg.com/vi/YZD0cPfRXes/maxresdefault.jpg",
-     "seconds": 73,
-     "short": true,
-     "views": 22,
-     "likes": 0,
-     "comments": 0
     }
    ],
    "top": [
@@ -287,7 +287,7 @@
      "thumb": "https://i.ytimg.com/vi/_p2j7W35yfc/maxresdefault.jpg",
      "seconds": 37,
      "short": true,
-     "views": 1020,
+     "views": 1021,
      "likes": 11,
      "comments": 0
     }
