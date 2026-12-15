@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:40:43Z",
+ "updated": "2026-12-15T15:29:51Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -13,15 +13,26 @@
    "banner": "https://yt3.googleusercontent.com/TYfWdbvCEkFgsxqEZUb3uvSKK-AuchOwotycjgowVY_NplExj5e7FZCCyzl2AkQZ5T7kW7kLcw",
    "subs": 63,
    "subs_hidden": false,
-   "views": 48157,
-   "videos": 80,
+   "views": 48767,
+   "videos": 81,
    "sampled": 50,
-   "avg_views": 627,
+   "avg_views": 640,
    "uploads_30d": 29,
-   "views_30d_uploads": 22605,
+   "views_30d_uploads": 22920,
    "shorts": 46,
    "longs": 4,
    "latest": [
+    {
+     "id": "-jczf3Ny1pE",
+     "title": "Monty Ka Kal Paper Hai 📚 | Kitaab Abhi Tak Seal-Pack #shorts",
+     "published": "2026-12-15T13:30:45Z",
+     "thumb": "https://i.ytimg.com/vi/-jczf3Ny1pE/maxresdefault.jpg",
+     "seconds": 70,
+     "short": true,
+     "views": 915,
+     "likes": 13,
+     "comments": 0
+    },
     {
      "id": "fTvH2a-0gq4",
      "title": "Sharma Uncle Ke Ghar Chori 🩴 | Chor Kaun Tha? #shorts",
@@ -29,7 +40,7 @@
      "thumb": "https://i.ytimg.com/vi/fTvH2a-0gq4/maxresdefault.jpg",
      "seconds": 91,
      "short": true,
-     "views": 558,
+     "views": 593,
      "likes": 10,
      "comments": 0
     },
@@ -40,7 +51,7 @@
      "thumb": "https://i.ytimg.com/vi/3iWA_9Cwy9c/maxresdefault.jpg",
      "seconds": 103,
      "short": true,
-     "views": 96,
+     "views": 128,
      "likes": 2,
      "comments": 0
     },
@@ -51,8 +62,8 @@
      "thumb": "https://i.ytimg.com/vi/xPPeuBK7cSw/maxresdefault.jpg",
      "seconds": 83,
      "short": true,
-     "views": 1257,
-     "likes": 8,
+     "views": 1261,
+     "likes": 9,
      "comments": 0
     },
     {
@@ -62,7 +73,7 @@
      "thumb": "https://i.ytimg.com/vi/gUs9Nb6WLTk/maxresdefault.jpg",
      "seconds": 94,
      "short": true,
-     "views": 1183,
+     "views": 1184,
      "likes": 15,
      "comments": 0
     },
@@ -97,17 +108,6 @@
      "short": true,
      "views": 81,
      "likes": 0,
-     "comments": 0
-    },
-    {
-     "id": "5-lOWwdacsk",
-     "title": "Monty, Dopu Aur Ek Rajai 🛏️ | Group Study Ki Raat #shorts",
-     "published": "2026-12-07T13:30:03Z",
-     "thumb": "https://i.ytimg.com/vi/5-lOWwdacsk/maxresdefault.jpg",
-     "seconds": 43,
-     "short": true,
-     "views": 1220,
-     "likes": 6,
      "comments": 0
     }
    ],
@@ -159,15 +159,37 @@
    "banner": "https://yt3.googleusercontent.com/Dx8DcQtmxOLtv9p1_PG_gy5mnaMzttsXvwFGf8mAG3MIOGTlTPldBsdINN4VcsvRB8ivPi6yEA",
    "subs": 51,
    "subs_hidden": false,
-   "views": 28755,
-   "videos": 105,
+   "views": 28982,
+   "videos": 107,
    "sampled": 50,
-   "avg_views": 260,
-   "uploads_30d": 46,
-   "views_30d_uploads": 12692,
+   "avg_views": 261,
+   "uploads_30d": 47,
+   "views_30d_uploads": 12891,
    "shorts": 50,
    "longs": 0,
    "latest": [
+    {
+     "id": "YkibKxKQOz0",
+     "title": "Why your brain loves the smell of rain",
+     "published": "2026-12-15T11:00:16Z",
+     "thumb": "https://i.ytimg.com/vi/YkibKxKQOz0/maxresdefault.jpg",
+     "seconds": 74,
+     "short": true,
+     "views": 0,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "id": "wVHUBu1h_DE",
+     "title": "Why opening a present in front of someone is so awkward",
+     "published": "2026-12-15T01:00:36Z",
+     "thumb": "https://i.ytimg.com/vi/wVHUBu1h_DE/maxresdefault.jpg",
+     "seconds": 73,
+     "short": true,
+     "views": 116,
+     "likes": 1,
+     "comments": 0
+    },
     {
      "id": "HFW_p5nRmfE",
      "title": "The psychology of people who talk to themselves out loud",
@@ -175,8 +197,8 @@
      "thumb": "https://i.ytimg.com/vi/HFW_p5nRmfE/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 80,
-     "likes": 1,
+     "views": 162,
+     "likes": 3,
      "comments": 0
     },
     {
@@ -186,7 +208,7 @@
      "thumb": "https://i.ytimg.com/vi/nIkHz6EQLEU/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 60,
+     "views": 69,
      "likes": 0,
      "comments": 0
     },
@@ -197,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/1VKOY5IQo54/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 200,
+     "views": 212,
      "likes": 4,
      "comments": 0
     },
@@ -219,7 +241,7 @@
      "thumb": "https://i.ytimg.com/vi/NIQdR2ciIdA/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 1056,
+     "views": 1057,
      "likes": 13,
      "comments": 0
     },
@@ -232,28 +254,6 @@
      "short": true,
      "views": 75,
      "likes": 4,
-     "comments": 0
-    },
-    {
-     "id": "VeeOvbXECSM",
-     "title": "Why they won't care what your gift cost",
-     "published": "2026-12-12T01:00:22Z",
-     "thumb": "https://i.ytimg.com/vi/VeeOvbXECSM/maxresdefault.jpg",
-     "seconds": 70,
-     "short": true,
-     "views": 17,
-     "likes": 0,
-     "comments": 0
-    },
-    {
-     "id": "lY3Q0kBQ6KU",
-     "title": "The psychology of people who make their bed every morning",
-     "published": "2026-12-11T18:00:12Z",
-     "thumb": "https://i.ytimg.com/vi/lY3Q0kBQ6KU/maxresdefault.jpg",
-     "seconds": 67,
-     "short": true,
-     "views": 20,
-     "likes": 0,
      "comments": 0
     }
    ],
@@ -276,7 +276,7 @@
      "thumb": "https://i.ytimg.com/vi/NIQdR2ciIdA/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 1056,
+     "views": 1057,
      "likes": 13,
      "comments": 0
     },
