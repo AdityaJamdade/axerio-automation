@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:29:51Z",
+ "updated": "2026-12-16T02:55:35Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -13,12 +13,12 @@
    "banner": "https://yt3.googleusercontent.com/TYfWdbvCEkFgsxqEZUb3uvSKK-AuchOwotycjgowVY_NplExj5e7FZCCyzl2AkQZ5T7kW7kLcw",
    "subs": 63,
    "subs_hidden": false,
-   "views": 48767,
+   "views": 48828,
    "videos": 81,
    "sampled": 50,
-   "avg_views": 640,
+   "avg_views": 650,
    "uploads_30d": 29,
-   "views_30d_uploads": 22920,
+   "views_30d_uploads": 23437,
    "shorts": 46,
    "longs": 4,
    "latest": [
@@ -29,8 +29,8 @@
      "thumb": "https://i.ytimg.com/vi/-jczf3Ny1pE/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 915,
-     "likes": 13,
+     "views": 1408,
+     "likes": 11,
      "comments": 0
     },
     {
@@ -40,7 +40,7 @@
      "thumb": "https://i.ytimg.com/vi/fTvH2a-0gq4/maxresdefault.jpg",
      "seconds": 91,
      "short": true,
-     "views": 593,
+     "views": 614,
      "likes": 10,
      "comments": 0
     },
@@ -73,7 +73,7 @@
      "thumb": "https://i.ytimg.com/vi/gUs9Nb6WLTk/maxresdefault.jpg",
      "seconds": 94,
      "short": true,
-     "views": 1184,
+     "views": 1185,
      "likes": 15,
      "comments": 0
     },
@@ -159,15 +159,37 @@
    "banner": "https://yt3.googleusercontent.com/Dx8DcQtmxOLtv9p1_PG_gy5mnaMzttsXvwFGf8mAG3MIOGTlTPldBsdINN4VcsvRB8ivPi6yEA",
    "subs": 51,
    "subs_hidden": false,
-   "views": 28982,
-   "videos": 107,
+   "views": 29141,
+   "videos": 109,
    "sampled": 50,
-   "avg_views": 261,
-   "uploads_30d": 47,
-   "views_30d_uploads": 12891,
+   "avg_views": 262,
+   "uploads_30d": 49,
+   "views_30d_uploads": 13054,
    "shorts": 50,
    "longs": 0,
    "latest": [
+    {
+     "id": "Y-K8kiNKFAo",
+     "title": "Why you feel like everyone's having more fun than you",
+     "published": "2026-12-16T01:00:35Z",
+     "thumb": "https://i.ytimg.com/vi/Y-K8kiNKFAo/maxresdefault.jpg",
+     "seconds": 72,
+     "short": true,
+     "views": 12,
+     "likes": 1,
+     "comments": 0
+    },
+    {
+     "id": "KH2SWtVHNuA",
+     "title": "Why your brain can't see what's right in front of you",
+     "published": "2026-12-15T18:00:38Z",
+     "thumb": "https://i.ytimg.com/vi/KH2SWtVHNuA/maxresdefault.jpg",
+     "seconds": 74,
+     "short": true,
+     "views": 81,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "YkibKxKQOz0",
      "title": "Why your brain loves the smell of rain",
@@ -175,7 +197,7 @@
      "thumb": "https://i.ytimg.com/vi/YkibKxKQOz0/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 0,
+     "views": 34,
      "likes": 0,
      "comments": 0
     },
@@ -186,7 +208,7 @@
      "thumb": "https://i.ytimg.com/vi/wVHUBu1h_DE/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 116,
+     "views": 124,
      "likes": 1,
      "comments": 0
     },
@@ -197,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/HFW_p5nRmfE/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 162,
+     "views": 178,
      "likes": 3,
      "comments": 0
     },
@@ -208,7 +230,7 @@
      "thumb": "https://i.ytimg.com/vi/nIkHz6EQLEU/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 69,
+     "views": 76,
      "likes": 0,
      "comments": 0
     },
@@ -219,7 +241,7 @@
      "thumb": "https://i.ytimg.com/vi/1VKOY5IQo54/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 212,
+     "views": 214,
      "likes": 4,
      "comments": 0
     },
@@ -232,28 +254,6 @@
      "short": true,
      "views": 124,
      "likes": 1,
-     "comments": 0
-    },
-    {
-     "id": "NIQdR2ciIdA",
-     "title": "Is it normal to not hear a voice in your head?",
-     "published": "2026-12-13T01:00:37Z",
-     "thumb": "https://i.ytimg.com/vi/NIQdR2ciIdA/maxresdefault.jpg",
-     "seconds": 75,
-     "short": true,
-     "views": 1057,
-     "likes": 13,
-     "comments": 0
-    },
-    {
-     "id": "lMdV_3h75WI",
-     "title": "Why you feel like you don't fit in",
-     "published": "2026-12-12T18:00:02Z",
-     "thumb": "https://i.ytimg.com/vi/lMdV_3h75WI/maxresdefault.jpg",
-     "seconds": 74,
-     "short": true,
-     "views": 75,
-     "likes": 4,
      "comments": 0
     }
    ],
@@ -276,7 +276,7 @@
      "thumb": "https://i.ytimg.com/vi/NIQdR2ciIdA/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 1057,
+     "views": 1058,
      "likes": 13,
      "comments": 0
     },
