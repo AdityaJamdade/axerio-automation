@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:43:08Z",
+ "updated": "2026-12-16T19:31:09Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -13,15 +13,26 @@
    "banner": "https://yt3.googleusercontent.com/TYfWdbvCEkFgsxqEZUb3uvSKK-AuchOwotycjgowVY_NplExj5e7FZCCyzl2AkQZ5T7kW7kLcw",
    "subs": 63,
    "subs_hidden": false,
-   "views": 50264,
-   "videos": 81,
+   "views": 50278,
+   "videos": 82,
    "sampled": 50,
-   "avg_views": 650,
+   "avg_views": 649,
    "uploads_30d": 29,
-   "views_30d_uploads": 23444,
+   "views_30d_uploads": 23721,
    "shorts": 46,
    "longs": 4,
    "latest": [
+    {
+     "id": "VJUbg1-W59k",
+     "title": "Paper Kaisa Gaya? 📝 | Feeling Paas Wali Hai #shorts",
+     "published": "2026-12-16T13:30:37Z",
+     "thumb": "https://i.ytimg.com/vi/VJUbg1-W59k/maxresdefault.jpg",
+     "seconds": 57,
+     "short": true,
+     "views": 1205,
+     "likes": 8,
+     "comments": 0
+    },
     {
      "id": "-jczf3Ny1pE",
      "title": "Monty Ka Kal Paper Hai 📚 | Kitaab Abhi Tak Seal-Pack #shorts",
@@ -29,8 +40,8 @@
      "thumb": "https://i.ytimg.com/vi/-jczf3Ny1pE/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 1408,
-     "likes": 11,
+     "views": 1424,
+     "likes": 12,
      "comments": 0
     },
     {
@@ -40,7 +51,7 @@
      "thumb": "https://i.ytimg.com/vi/fTvH2a-0gq4/maxresdefault.jpg",
      "seconds": 91,
      "short": true,
-     "views": 616,
+     "views": 632,
      "likes": 10,
      "comments": 0
     },
@@ -98,17 +109,6 @@
      "views": 196,
      "likes": 1,
      "comments": 0
-    },
-    {
-     "id": "CC3_puJb2yk",
-     "title": "Ameer Shaadi Part 2: Lifafa 💌 | Lifafe Mein Sirf ₹101? #shorts",
-     "published": "2026-12-08T13:30:13Z",
-     "thumb": "https://i.ytimg.com/vi/CC3_puJb2yk/maxresdefault.jpg",
-     "seconds": 95,
-     "short": true,
-     "views": 81,
-     "likes": 0,
-     "comments": 0
     }
    ],
    "top": [
@@ -159,15 +159,37 @@
    "banner": "https://yt3.googleusercontent.com/Dx8DcQtmxOLtv9p1_PG_gy5mnaMzttsXvwFGf8mAG3MIOGTlTPldBsdINN4VcsvRB8ivPi6yEA",
    "subs": 51,
    "subs_hidden": false,
-   "views": 29273,
-   "videos": 109,
+   "views": 29354,
+   "videos": 111,
    "sampled": 50,
-   "avg_views": 262,
-   "uploads_30d": 49,
-   "views_30d_uploads": 13081,
+   "avg_views": 260,
+   "uploads_30d": 50,
+   "views_30d_uploads": 13008,
    "shorts": 50,
    "longs": 0,
    "latest": [
+    {
+     "id": "ZLuQIk8hNDM",
+     "title": "The psychology of people who stay quiet in groups",
+     "published": "2026-12-16T18:00:08Z",
+     "thumb": "https://i.ytimg.com/vi/ZLuQIk8hNDM/maxresdefault.jpg",
+     "seconds": 70,
+     "short": true,
+     "views": 84,
+     "likes": 3,
+     "comments": 0
+    },
+    {
+     "id": "XfaFJeNl8Pc",
+     "title": "The psychology of people who bite their nails",
+     "published": "2026-12-16T11:00:30Z",
+     "thumb": "https://i.ytimg.com/vi/XfaFJeNl8Pc/maxresdefault.jpg",
+     "seconds": 75,
+     "short": true,
+     "views": 24,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "Y-K8kiNKFAo",
      "title": "Why you feel like everyone's having more fun than you",
@@ -175,8 +197,8 @@
      "thumb": "https://i.ytimg.com/vi/Y-K8kiNKFAo/maxresdefault.jpg",
      "seconds": 72,
      "short": true,
-     "views": 26,
-     "likes": 1,
+     "views": 78,
+     "likes": 2,
      "comments": 0
     },
     {
@@ -186,8 +208,8 @@
      "thumb": "https://i.ytimg.com/vi/KH2SWtVHNuA/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 83,
-     "likes": 0,
+     "views": 93,
+     "likes": 1,
      "comments": 0
     },
     {
@@ -197,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/YkibKxKQOz0/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 36,
+     "views": 38,
      "likes": 0,
      "comments": 0
     },
@@ -208,7 +230,7 @@
      "thumb": "https://i.ytimg.com/vi/wVHUBu1h_DE/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 128,
+     "views": 132,
      "likes": 1,
      "comments": 0
     },
@@ -219,8 +241,8 @@
      "thumb": "https://i.ytimg.com/vi/HFW_p5nRmfE/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 181,
-     "likes": 3,
+     "views": 186,
+     "likes": 4,
      "comments": 0
     },
     {
@@ -232,28 +254,6 @@
      "short": true,
      "views": 76,
      "likes": 0,
-     "comments": 0
-    },
-    {
-     "id": "1VKOY5IQo54",
-     "title": "The call is less awkward than you think",
-     "published": "2026-12-14T01:00:09Z",
-     "thumb": "https://i.ytimg.com/vi/1VKOY5IQo54/maxresdefault.jpg",
-     "seconds": 74,
-     "short": true,
-     "views": 214,
-     "likes": 4,
-     "comments": 0
-    },
-    {
-     "id": "UV-ZaZETYpo",
-     "title": "The psychology of people who always pick the aisle seat",
-     "published": "2026-12-13T18:00:09Z",
-     "thumb": "https://i.ytimg.com/vi/UV-ZaZETYpo/maxresdefault.jpg",
-     "seconds": 70,
-     "short": true,
-     "views": 124,
-     "likes": 1,
      "comments": 0
     }
    ],
