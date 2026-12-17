@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:31:09Z",
+ "updated": "2026-12-17T01:50:06Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -18,7 +18,7 @@
    "sampled": 50,
    "avg_views": 649,
    "uploads_30d": 29,
-   "views_30d_uploads": 23721,
+   "views_30d_uploads": 23724,
    "shorts": 46,
    "longs": 4,
    "latest": [
@@ -29,7 +29,7 @@
      "thumb": "https://i.ytimg.com/vi/VJUbg1-W59k/maxresdefault.jpg",
      "seconds": 57,
      "short": true,
-     "views": 1205,
+     "views": 1206,
      "likes": 8,
      "comments": 0
     },
@@ -40,7 +40,7 @@
      "thumb": "https://i.ytimg.com/vi/-jczf3Ny1pE/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 1424,
+     "views": 1426,
      "likes": 12,
      "comments": 0
     },
@@ -157,17 +157,28 @@
    "started": "2022-12-16T08:38:25.853753Z",
    "avatar": "https://yt3.ggpht.com/YLyCZpaqImpUqiok2AtbHBOs8i5QoR9SWKC0InCURlir0qFFcWBOJ-GgfAhT54F66W7JohUH4A=s800-c-k-c0x00ffffff-no-rj",
    "banner": "https://yt3.googleusercontent.com/Dx8DcQtmxOLtv9p1_PG_gy5mnaMzttsXvwFGf8mAG3MIOGTlTPldBsdINN4VcsvRB8ivPi6yEA",
-   "subs": 51,
+   "subs": 55,
    "subs_hidden": false,
    "views": 29354,
-   "videos": 111,
+   "videos": 112,
    "sampled": 50,
-   "avg_views": 260,
+   "avg_views": 277,
    "uploads_30d": 50,
-   "views_30d_uploads": 13008,
+   "views_30d_uploads": 13864,
    "shorts": 50,
    "longs": 0,
    "latest": [
+    {
+     "id": "PQxA2dh60Ts",
+     "title": "The stranger wants to talk more than you think",
+     "published": "2026-12-17T01:00:32Z",
+     "thumb": "https://i.ytimg.com/vi/PQxA2dh60Ts/maxresdefault.jpg",
+     "seconds": 78,
+     "short": true,
+     "views": 20,
+     "likes": 2,
+     "comments": 0
+    },
     {
      "id": "ZLuQIk8hNDM",
      "title": "The psychology of people who stay quiet in groups",
@@ -175,9 +186,9 @@
      "thumb": "https://i.ytimg.com/vi/ZLuQIk8hNDM/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 84,
-     "likes": 3,
-     "comments": 0
+     "views": 968,
+     "likes": 27,
+     "comments": 1
     },
     {
      "id": "XfaFJeNl8Pc",
@@ -186,7 +197,7 @@
      "thumb": "https://i.ytimg.com/vi/XfaFJeNl8Pc/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 24,
+     "views": 40,
      "likes": 0,
      "comments": 0
     },
@@ -197,7 +208,7 @@
      "thumb": "https://i.ytimg.com/vi/Y-K8kiNKFAo/maxresdefault.jpg",
      "seconds": 72,
      "short": true,
-     "views": 78,
+     "views": 113,
      "likes": 2,
      "comments": 0
     },
@@ -208,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/KH2SWtVHNuA/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 93,
+     "views": 94,
      "likes": 1,
      "comments": 0
     },
@@ -230,7 +241,7 @@
      "thumb": "https://i.ytimg.com/vi/wVHUBu1h_DE/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 132,
+     "views": 134,
      "likes": 1,
      "comments": 0
     },
@@ -241,19 +252,8 @@
      "thumb": "https://i.ytimg.com/vi/HFW_p5nRmfE/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 186,
+     "views": 192,
      "likes": 4,
-     "comments": 0
-    },
-    {
-     "id": "nIkHz6EQLEU",
-     "title": "The psychology of people who wake up right before their alarm",
-     "published": "2026-12-14T11:00:13Z",
-     "thumb": "https://i.ytimg.com/vi/nIkHz6EQLEU/maxresdefault.jpg",
-     "seconds": 75,
-     "short": true,
-     "views": 76,
-     "likes": 0,
      "comments": 0
     }
    ],
