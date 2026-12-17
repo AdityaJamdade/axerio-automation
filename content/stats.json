@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:57:48Z",
+ "updated": "2026-12-17T22:15:56Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -16,9 +16,9 @@
    "views": 51528,
    "videos": 83,
    "sampled": 50,
-   "avg_views": 645,
+   "avg_views": 646,
    "uploads_30d": 29,
-   "views_30d_uploads": 22555,
+   "views_30d_uploads": 22605,
    "shorts": 46,
    "longs": 4,
    "latest": [
@@ -29,7 +29,7 @@
      "thumb": "https://i.ytimg.com/vi/L4pv8qwAsm0/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 121,
+     "views": 149,
      "likes": 0,
      "comments": 0
     },
@@ -40,7 +40,7 @@
      "thumb": "https://i.ytimg.com/vi/VJUbg1-W59k/maxresdefault.jpg",
      "seconds": 57,
      "short": true,
-     "views": 1219,
+     "views": 1221,
      "likes": 8,
      "comments": 0
     },
@@ -51,8 +51,8 @@
      "thumb": "https://i.ytimg.com/vi/-jczf3Ny1pE/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 1439,
-     "likes": 13,
+     "views": 1457,
+     "likes": 14,
      "comments": 0
     },
     {
@@ -73,7 +73,7 @@
      "thumb": "https://i.ytimg.com/vi/3iWA_9Cwy9c/maxresdefault.jpg",
      "seconds": 103,
      "short": true,
-     "views": 128,
+     "views": 129,
      "likes": 2,
      "comments": 0
     },
@@ -159,15 +159,26 @@
    "banner": "https://yt3.googleusercontent.com/Dx8DcQtmxOLtv9p1_PG_gy5mnaMzttsXvwFGf8mAG3MIOGTlTPldBsdINN4VcsvRB8ivPi6yEA",
    "subs": 56,
    "subs_hidden": false,
-   "views": 30313,
-   "videos": 113,
+   "views": 31131,
+   "videos": 114,
    "sampled": 50,
-   "avg_views": 299,
+   "avg_views": 295,
    "uploads_30d": 50,
-   "views_30d_uploads": 14941,
+   "views_30d_uploads": 14756,
    "shorts": 50,
    "longs": 0,
    "latest": [
+    {
+     "id": "vMUhHePNrZk",
+     "title": "Why you spend more in December than you planned",
+     "published": "2026-12-17T18:00:23Z",
+     "thumb": "https://i.ytimg.com/vi/vMUhHePNrZk/maxresdefault.jpg",
+     "seconds": 69,
+     "short": true,
+     "views": 24,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "iyEEjFquQjU",
      "title": "Is it normal to crack your knuckles all the time?",
@@ -175,8 +186,8 @@
      "thumb": "https://i.ytimg.com/vi/iyEEjFquQjU/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 265,
-     "likes": 5,
+     "views": 285,
+     "likes": 6,
      "comments": 0
     },
     {
@@ -186,8 +197,8 @@
      "thumb": "https://i.ytimg.com/vi/PQxA2dh60Ts/maxresdefault.jpg",
      "seconds": 78,
      "short": true,
-     "views": 635,
-     "likes": 12,
+     "views": 697,
+     "likes": 13,
      "comments": 0
     },
     {
@@ -197,7 +208,7 @@
      "thumb": "https://i.ytimg.com/vi/ZLuQIk8hNDM/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 1150,
+     "views": 1163,
      "likes": 31,
      "comments": 2
     },
@@ -208,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/XfaFJeNl8Pc/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 118,
+     "views": 125,
      "likes": 2,
      "comments": 0
     },
@@ -219,7 +230,7 @@
      "thumb": "https://i.ytimg.com/vi/Y-K8kiNKFAo/maxresdefault.jpg",
      "seconds": 72,
      "short": true,
-     "views": 126,
+     "views": 127,
      "likes": 2,
      "comments": 0
     },
@@ -244,17 +255,6 @@
      "views": 38,
      "likes": 0,
      "comments": 0
-    },
-    {
-     "id": "wVHUBu1h_DE",
-     "title": "Why opening a present in front of someone is so awkward",
-     "published": "2026-12-15T01:00:36Z",
-     "thumb": "https://i.ytimg.com/vi/wVHUBu1h_DE/maxresdefault.jpg",
-     "seconds": 73,
-     "short": true,
-     "views": 135,
-     "likes": 1,
-     "comments": 0
     }
    ],
    "top": [
@@ -265,7 +265,7 @@
      "thumb": "https://i.ytimg.com/vi/ZLuQIk8hNDM/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 1150,
+     "views": 1163,
      "likes": 31,
      "comments": 2
     },
@@ -292,7 +292,7 @@
      "comments": 0
     }
    ],
-   "best_views": 1150
+   "best_views": 1163
   }
  }
 }
