@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:00:36Z",
+ "updated": "2026-12-18T15:01:33Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -11,17 +11,28 @@
    "started": "2026-09-23T06:55:36.237298Z",
    "avatar": "https://yt3.ggpht.com/7LRNuMlbgB5_MpMxVQrkra8pU92B20jOeuhPmPXaSbhiPymoDoMATJmTION2_phTBbEepoGeup4=s800-c-k-c0x00ffffff-no-rj",
    "banner": "https://yt3.googleusercontent.com/TYfWdbvCEkFgsxqEZUb3uvSKK-AuchOwotycjgowVY_NplExj5e7FZCCyzl2AkQZ5T7kW7kLcw",
-   "subs": 64,
+   "subs": 65,
    "subs_hidden": false,
    "views": 51720,
-   "videos": 83,
+   "videos": 84,
    "sampled": 50,
-   "avg_views": 651,
+   "avg_views": 670,
    "uploads_30d": 29,
-   "views_30d_uploads": 22828,
+   "views_30d_uploads": 23062,
    "shorts": 46,
    "longs": 4,
    "latest": [
+    {
+     "id": "K2fzLl0Q7iM",
+     "title": "Monty Aur Skincare 🧴 | Glow Chahiye #shorts",
+     "published": "2026-12-18T13:30:08Z",
+     "thumb": "https://i.ytimg.com/vi/K2fzLl0Q7iM/maxresdefault.jpg",
+     "seconds": 74,
+     "short": true,
+     "views": 933,
+     "likes": 11,
+     "comments": 0
+    },
     {
      "id": "L4pv8qwAsm0",
      "title": "Papa Ka Birthday 🎂 | Apne Hi Wallet Se Surprise #shorts",
@@ -29,7 +40,7 @@
      "thumb": "https://i.ytimg.com/vi/L4pv8qwAsm0/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 356,
+     "views": 444,
      "likes": 4,
      "comments": 0
     },
@@ -51,7 +62,7 @@
      "thumb": "https://i.ytimg.com/vi/-jczf3Ny1pE/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 1461,
+     "views": 1468,
      "likes": 14,
      "comments": 0
     },
@@ -62,7 +73,7 @@
      "thumb": "https://i.ytimg.com/vi/fTvH2a-0gq4/maxresdefault.jpg",
      "seconds": 91,
      "short": true,
-     "views": 638,
+     "views": 640,
      "likes": 10,
      "comments": 0
     },
@@ -97,17 +108,6 @@
      "short": true,
      "views": 1185,
      "likes": 15,
-     "comments": 0
-    },
-    {
-     "id": "V_ZsSkQU0-s",
-     "title": "Monty Password Bhool Gaya 🔒 | 3 Koshish Baaki #shorts",
-     "published": "2026-12-10T13:30:15Z",
-     "thumb": "https://i.ytimg.com/vi/V_ZsSkQU0-s/maxresdefault.jpg",
-     "seconds": 87,
-     "short": true,
-     "views": 1254,
-     "likes": 13,
      "comments": 0
     }
    ],
@@ -162,9 +162,9 @@
    "views": 31879,
    "videos": 115,
    "sampled": 50,
-   "avg_views": 303,
+   "avg_views": 304,
    "uploads_30d": 50,
-   "views_30d_uploads": 15166,
+   "views_30d_uploads": 15183,
    "shorts": 50,
    "longs": 0,
    "latest": [
@@ -175,8 +175,8 @@
      "thumb": "https://i.ytimg.com/vi/wch5xmlu3oo/maxresdefault.jpg",
      "seconds": 72,
      "short": true,
-     "views": 81,
-     "likes": 5,
+     "views": 91,
+     "likes": 6,
      "comments": 0
     },
     {
@@ -186,7 +186,7 @@
      "thumb": "https://i.ytimg.com/vi/vMUhHePNrZk/maxresdefault.jpg",
      "seconds": 69,
      "short": true,
-     "views": 46,
+     "views": 45,
      "likes": 0,
      "comments": 0
     },
@@ -208,8 +208,8 @@
      "thumb": "https://i.ytimg.com/vi/PQxA2dh60Ts/maxresdefault.jpg",
      "seconds": 78,
      "short": true,
-     "views": 824,
-     "likes": 14,
+     "views": 829,
+     "likes": 15,
      "comments": 0
     },
     {
@@ -230,7 +230,7 @@
      "thumb": "https://i.ytimg.com/vi/XfaFJeNl8Pc/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 169,
+     "views": 171,
      "likes": 8,
      "comments": 0
     },
@@ -241,7 +241,7 @@
      "thumb": "https://i.ytimg.com/vi/Y-K8kiNKFAo/maxresdefault.jpg",
      "seconds": 72,
      "short": true,
-     "views": 128,
+     "views": 129,
      "likes": 2,
      "comments": 0
     },
