@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:48:45Z",
+ "updated": "2026-12-18T13:00:36Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -11,14 +11,14 @@
    "started": "2026-09-23T06:55:36.237298Z",
    "avatar": "https://yt3.ggpht.com/7LRNuMlbgB5_MpMxVQrkra8pU92B20jOeuhPmPXaSbhiPymoDoMATJmTION2_phTBbEepoGeup4=s800-c-k-c0x00ffffff-no-rj",
    "banner": "https://yt3.googleusercontent.com/TYfWdbvCEkFgsxqEZUb3uvSKK-AuchOwotycjgowVY_NplExj5e7FZCCyzl2AkQZ5T7kW7kLcw",
-   "subs": 62,
+   "subs": 64,
    "subs_hidden": false,
    "views": 51720,
    "videos": 83,
    "sampled": 50,
-   "avg_views": 650,
+   "avg_views": 651,
    "uploads_30d": 29,
-   "views_30d_uploads": 22775,
+   "views_30d_uploads": 22828,
    "shorts": 46,
    "longs": 4,
    "latest": [
@@ -29,8 +29,8 @@
      "thumb": "https://i.ytimg.com/vi/L4pv8qwAsm0/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 306,
-     "likes": 3,
+     "views": 356,
+     "likes": 4,
      "comments": 0
     },
     {
@@ -40,8 +40,8 @@
      "thumb": "https://i.ytimg.com/vi/VJUbg1-W59k/maxresdefault.jpg",
      "seconds": 57,
      "short": true,
-     "views": 1224,
-     "likes": 8,
+     "views": 1230,
+     "likes": 9,
      "comments": 0
     },
     {
@@ -51,7 +51,7 @@
      "thumb": "https://i.ytimg.com/vi/-jczf3Ny1pE/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 1464,
+     "views": 1461,
      "likes": 14,
      "comments": 0
     },
@@ -164,7 +164,7 @@
    "sampled": 50,
    "avg_views": 303,
    "uploads_30d": 50,
-   "views_30d_uploads": 15133,
+   "views_30d_uploads": 15166,
    "shorts": 50,
    "longs": 0,
    "latest": [
@@ -175,8 +175,8 @@
      "thumb": "https://i.ytimg.com/vi/wch5xmlu3oo/maxresdefault.jpg",
      "seconds": 72,
      "short": true,
-     "views": 73,
-     "likes": 4,
+     "views": 81,
+     "likes": 5,
      "comments": 0
     },
     {
@@ -186,7 +186,7 @@
      "thumb": "https://i.ytimg.com/vi/vMUhHePNrZk/maxresdefault.jpg",
      "seconds": 69,
      "short": true,
-     "views": 45,
+     "views": 46,
      "likes": 0,
      "comments": 0
     },
@@ -197,8 +197,8 @@
      "thumb": "https://i.ytimg.com/vi/iyEEjFquQjU/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 427,
-     "likes": 8,
+     "views": 435,
+     "likes": 9,
      "comments": 0
     },
     {
@@ -208,7 +208,7 @@
      "thumb": "https://i.ytimg.com/vi/PQxA2dh60Ts/maxresdefault.jpg",
      "seconds": 78,
      "short": true,
-     "views": 817,
+     "views": 824,
      "likes": 14,
      "comments": 0
     },
@@ -219,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/ZLuQIk8hNDM/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 1182,
+     "views": 1189,
      "likes": 31,
      "comments": 2
     },
@@ -230,7 +230,7 @@
      "thumb": "https://i.ytimg.com/vi/XfaFJeNl8Pc/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 168,
+     "views": 169,
      "likes": 8,
      "comments": 0
     },
@@ -265,7 +265,7 @@
      "thumb": "https://i.ytimg.com/vi/ZLuQIk8hNDM/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 1182,
+     "views": 1189,
      "likes": 31,
      "comments": 2
     },
@@ -292,7 +292,7 @@
      "comments": 0
     }
    ],
-   "best_views": 1182
+   "best_views": 1189
   }
  }
 }
