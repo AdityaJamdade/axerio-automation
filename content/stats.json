@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:37:27Z",
+ "updated": "2026-12-19T18:29:57Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -13,12 +13,12 @@
    "banner": "https://yt3.googleusercontent.com/TYfWdbvCEkFgsxqEZUb3uvSKK-AuchOwotycjgowVY_NplExj5e7FZCCyzl2AkQZ5T7kW7kLcw",
    "subs": 65,
    "subs_hidden": false,
-   "views": 54045,
+   "views": 53798,
    "videos": 86,
    "sampled": 50,
-   "avg_views": 698,
+   "avg_views": 700,
    "uploads_30d": 30,
-   "views_30d_uploads": 25281,
+   "views_30d_uploads": 25383,
    "shorts": 45,
    "longs": 5,
    "latest": [
@@ -29,7 +29,7 @@
      "thumb": "https://i.ytimg.com/vi/qCOVuSj8wgg/maxresdefault.jpg",
      "seconds": 63,
      "short": true,
-     "views": 1141,
+     "views": 1240,
      "likes": 5,
      "comments": 0
     },
@@ -51,7 +51,7 @@
      "thumb": "https://i.ytimg.com/vi/K2fzLl0Q7iM/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 1525,
+     "views": 1526,
      "likes": 13,
      "comments": 0
     },
@@ -62,7 +62,7 @@
      "thumb": "https://i.ytimg.com/vi/L4pv8qwAsm0/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 1056,
+     "views": 1057,
      "likes": 6,
      "comments": 0
     },
@@ -84,7 +84,7 @@
      "thumb": "https://i.ytimg.com/vi/-jczf3Ny1pE/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 1508,
+     "views": 1509,
      "likes": 14,
      "comments": 0
     },
@@ -141,7 +141,7 @@
      "thumb": "https://i.ytimg.com/vi/K2fzLl0Q7iM/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 1525,
+     "views": 1526,
      "likes": 13,
      "comments": 0
     }
@@ -160,14 +160,25 @@
    "subs": 58,
    "subs_hidden": false,
    "views": 33189,
-   "videos": 118,
+   "videos": 119,
    "sampled": 50,
-   "avg_views": 296,
+   "avg_views": 294,
    "uploads_30d": 50,
-   "views_30d_uploads": 14777,
+   "views_30d_uploads": 14713,
    "shorts": 50,
    "longs": 0,
    "latest": [
+    {
+     "id": "JYEah0C_8T8",
+     "title": "The psychology of people who make lists for everything",
+     "published": "2026-12-19T18:00:10Z",
+     "thumb": "https://i.ytimg.com/vi/JYEah0C_8T8/maxresdefault.jpg",
+     "seconds": 70,
+     "short": true,
+     "views": 29,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "GZ9nD5kkdKI",
      "title": "Couples don't grow to look alike. They started that way.",
@@ -197,8 +208,8 @@
      "thumb": "https://i.ytimg.com/vi/OIKAvfdUBng/maxresdefault.jpg",
      "seconds": 76,
      "short": true,
-     "views": 309,
-     "likes": 5,
+     "views": 322,
+     "likes": 6,
      "comments": 0
     },
     {
@@ -208,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/wch5xmlu3oo/maxresdefault.jpg",
      "seconds": 72,
      "short": true,
-     "views": 213,
+     "views": 205,
      "likes": 8,
      "comments": 0
     },
@@ -219,7 +230,7 @@
      "thumb": "https://i.ytimg.com/vi/vMUhHePNrZk/maxresdefault.jpg",
      "seconds": 69,
      "short": true,
-     "views": 54,
+     "views": 49,
      "likes": 0,
      "comments": 0
     },
@@ -230,7 +241,7 @@
      "thumb": "https://i.ytimg.com/vi/iyEEjFquQjU/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 619,
+     "views": 615,
      "likes": 13,
      "comments": 0
     },
@@ -244,17 +255,6 @@
      "views": 941,
      "likes": 19,
      "comments": 0
-    },
-    {
-     "id": "ZLuQIk8hNDM",
-     "title": "The psychology of people who stay quiet in groups",
-     "published": "2026-12-16T18:00:08Z",
-     "thumb": "https://i.ytimg.com/vi/ZLuQIk8hNDM/maxresdefault.jpg",
-     "seconds": 70,
-     "short": true,
-     "views": 1208,
-     "likes": 32,
-     "comments": 2
     }
    ],
    "top": [
@@ -265,7 +265,7 @@
      "thumb": "https://i.ytimg.com/vi/ZLuQIk8hNDM/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 1208,
+     "views": 1206,
      "likes": 32,
      "comments": 2
     },
@@ -292,7 +292,7 @@
      "comments": 0
     }
    ],
-   "best_views": 1208
+   "best_views": 1206
   }
  }
 }
