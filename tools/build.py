@@ -151,8 +151,8 @@ def updated_line(cls="upd"):
         return (f'<p class="{cls}"><span class="live__dot live__dot--off" aria-hidden="true"></span>'
                 f'<span>From YouTube Studio, {e(when(u, "%d %b %Y"))}.</span></p>')
     return (f'<p class="{cls}"><span class="live__dot" aria-hidden="true"></span><span>Live from YouTube. '
-            f'<span data-updated="{e(u)}">Updated {e(when(u, "%d %b %Y, %I:%M %p IST"))}</span>. '
-            f'Refreshes every 3 hours.</span></p>')
+            f'<span data-updated="{e(u)}">Updated {e(when(u, "%d %b %Y, %I:%M %p IST"))}</span>.'
+            f'</span></p>')
 
 
 def duration(sec):

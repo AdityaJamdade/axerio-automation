@@ -16,7 +16,7 @@ docs/                 <- the built site. GitHub Pages serves this folder. Don't 
 
 ## Live numbers
 
-`.github/workflows/stats.yml` runs every 3 hours: it fetches every live channel's numbers, rebuilds the site and commits `content/stats.json`, `content/history.json` and `docs/`. The pages also re-read `/data/stats.json` in the browser, so a cached page still shows the latest numbers.
+`.github/workflows/stats.yml` is scheduled every hour (GitHub often starts scheduled runs late, so expect gaps of a few hours): it fetches every live channel's numbers, rebuilds the site and commits `content/stats.json`, `content/history.json` and `docs/`. The pages also re-read `/data/stats.json` in the browser, so a cached page still shows the latest numbers.
 
 One-time setup:
 1. Get a YouTube Data API v3 key (Google Cloud console -> APIs & Services -> enable "YouTube Data API v3" -> Credentials -> Create API key; restrict it to that API).

@@ -6,9 +6,9 @@ Writes:
   content/history.json  one snapshot per channel per day, for the growth charts
 
 Needs the environment variable YOUTUBE_API_KEY (a YouTube Data API v3 key).
-Run by .github/workflows/stats.yml every 3 hours; you can also run it locally:
+Run by .github/workflows/stats.yml (scheduled hourly); you can also run it locally:
     YOUTUBE_API_KEY=... python tools/fetch_stats.py
-Standard library only. Uses about 3 quota units per channel per run (the free quota is 10,000 a day).
+Standard library only. Uses about 3 quota units per channel per run, about 150 a day (the free quota is 10,000 a day).
 """
 import json
 import os

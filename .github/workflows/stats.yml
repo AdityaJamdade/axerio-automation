@@ -1,5 +1,6 @@
 # Pulls live numbers for every channel in content/data.json from the YouTube Data API,
-# rebuilds the site and publishes it. Runs every 3 hours, and on demand from the Actions tab.
+# rebuilds the site and publishes it. Scheduled hourly (GitHub often starts scheduled runs late,
+# so hourly keeps the numbers within a few hours), and on demand from the Actions tab.
 #
 # One-time setup:
 #   1. Repo Settings -> Secrets and variables -> Actions -> New repository secret:
@@ -9,7 +10,7 @@
 name: Update channel numbers
 on:
   schedule:
-    - cron: "23 */3 * * *"
+    - cron: "23 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
