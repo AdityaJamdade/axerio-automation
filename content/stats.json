@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:57:24Z",
+ "updated": "2026-12-20T18:31:24Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -16,9 +16,9 @@
    "views": 55737,
    "videos": 87,
    "sampled": 50,
-   "avg_views": 715,
+   "avg_views": 718,
    "uploads_30d": 30,
-   "views_30d_uploads": 25850,
+   "views_30d_uploads": 25986,
    "shorts": 46,
    "longs": 4,
    "latest": [
@@ -29,8 +29,8 @@
      "thumb": "https://i.ytimg.com/vi/MLhk-m3GoBE/maxresdefault.jpg",
      "seconds": 65,
      "short": true,
-     "views": 434,
-     "likes": 8,
+     "views": 565,
+     "likes": 10,
      "comments": 0
     },
     {
@@ -51,7 +51,7 @@
      "thumb": "https://i.ytimg.com/vi/XZn9goSWzaQ/maxresdefault.jpg",
      "seconds": 630,
      "short": false,
-     "views": 214,
+     "views": 219,
      "likes": 1,
      "comments": 1
     },
@@ -157,17 +157,28 @@
    "started": "2022-12-16T08:38:25.853753Z",
    "avatar": "https://yt3.ggpht.com/YLyCZpaqImpUqiok2AtbHBOs8i5QoR9SWKC0InCURlir0qFFcWBOJ-GgfAhT54F66W7JohUH4A=s800-c-k-c0x00ffffff-no-rj",
    "banner": "https://yt3.googleusercontent.com/Dx8DcQtmxOLtv9p1_PG_gy5mnaMzttsXvwFGf8mAG3MIOGTlTPldBsdINN4VcsvRB8ivPi6yEA",
-   "subs": 60,
+   "subs": 61,
    "subs_hidden": false,
    "views": 34618,
-   "videos": 121,
+   "videos": 122,
    "sampled": 50,
-   "avg_views": 312,
+   "avg_views": 311,
    "uploads_30d": 50,
-   "views_30d_uploads": 15615,
+   "views_30d_uploads": 15562,
    "shorts": 50,
    "longs": 0,
    "latest": [
+    {
+     "id": "hwlQczlIKTY",
+     "title": "The psychology of people who rewatch the same show",
+     "published": "2026-12-20T18:00:38Z",
+     "thumb": "https://i.ytimg.com/vi/hwlQczlIKTY/maxresdefault.jpg",
+     "seconds": 73,
+     "short": true,
+     "views": 23,
+     "likes": 1,
+     "comments": 0
+    },
     {
      "id": "nI8dBIHKF4g",
      "title": "Why you feel happier spending on someone else",
@@ -186,7 +197,7 @@
      "thumb": "https://i.ytimg.com/vi/14TyaOKiJ5s/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 312,
+     "views": 374,
      "likes": 10,
      "comments": 0
     },
@@ -208,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/GZ9nD5kkdKI/maxresdefault.jpg",
      "seconds": 77,
      "short": true,
-     "views": 401,
+     "views": 421,
      "likes": 8,
      "comments": 0
     },
@@ -244,17 +255,6 @@
      "views": 235,
      "likes": 8,
      "comments": 0
-    },
-    {
-     "id": "vMUhHePNrZk",
-     "title": "Why you spend more in December than you planned",
-     "published": "2026-12-17T18:00:23Z",
-     "thumb": "https://i.ytimg.com/vi/vMUhHePNrZk/maxresdefault.jpg",
-     "seconds": 69,
-     "short": true,
-     "views": 62,
-     "likes": 0,
-     "comments": 0
     }
    ],
    "top": [
@@ -265,7 +265,7 @@
      "thumb": "https://i.ytimg.com/vi/ZLuQIk8hNDM/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 1212,
+     "views": 1213,
      "likes": 32,
      "comments": 2
     },
@@ -292,7 +292,7 @@
      "comments": 0
     }
    ],
-   "best_views": 1212
+   "best_views": 1213
   }
  }
 }
