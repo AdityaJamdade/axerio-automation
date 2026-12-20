@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:28:48Z",
+ "updated": "2026-12-20T11:15:51Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -11,14 +11,14 @@
    "started": "2026-09-23T06:55:36.237298Z",
    "avatar": "https://yt3.ggpht.com/7LRNuMlbgB5_MpMxVQrkra8pU92B20jOeuhPmPXaSbhiPymoDoMATJmTION2_phTBbEepoGeup4=s800-c-k-c0x00ffffff-no-rj",
    "banner": "https://yt3.googleusercontent.com/TYfWdbvCEkFgsxqEZUb3uvSKK-AuchOwotycjgowVY_NplExj5e7FZCCyzl2AkQZ5T7kW7kLcw",
-   "subs": 65,
+   "subs": 66,
    "subs_hidden": false,
    "views": 55609,
    "videos": 86,
    "sampled": 50,
-   "avg_views": 704,
+   "avg_views": 705,
    "uploads_30d": 30,
-   "views_30d_uploads": 25535,
+   "views_30d_uploads": 25618,
    "shorts": 45,
    "longs": 5,
    "latest": [
@@ -29,19 +29,19 @@
      "thumb": "https://i.ytimg.com/vi/qCOVuSj8wgg/maxresdefault.jpg",
      "seconds": 63,
      "short": true,
-     "views": 1330,
+     "views": 1332,
      "likes": 5,
      "comments": 0
     },
     {
      "id": "XZn9goSWzaQ",
-     "title": "Family Picnic 🧺 | Papa Ka Budget Sirf ₹500",
+     "title": "Kya Family Picnic 500 rupaye me ho payegi ?",
      "published": "2026-12-19T12:30:14Z",
      "thumb": "https://i.ytimg.com/vi/XZn9goSWzaQ/maxresdefault.jpg",
      "seconds": 630,
      "short": false,
-     "views": 62,
-     "likes": 0,
+     "views": 143,
+     "likes": 1,
      "comments": 0
     },
     {
@@ -159,15 +159,26 @@
    "banner": "https://yt3.googleusercontent.com/Dx8DcQtmxOLtv9p1_PG_gy5mnaMzttsXvwFGf8mAG3MIOGTlTPldBsdINN4VcsvRB8ivPi6yEA",
    "subs": 59,
    "subs_hidden": false,
-   "views": 33189,
-   "videos": 120,
+   "views": 34027,
+   "videos": 121,
    "sampled": 50,
    "avg_views": 307,
    "uploads_30d": 50,
-   "views_30d_uploads": 15340,
+   "views_30d_uploads": 15330,
    "shorts": 50,
    "longs": 0,
    "latest": [
+    {
+     "id": "nI8dBIHKF4g",
+     "title": "Why you feel happier spending on someone else",
+     "published": "2026-12-20T11:00:23Z",
+     "thumb": "https://i.ytimg.com/vi/nI8dBIHKF4g/maxresdefault.jpg",
+     "seconds": 73,
+     "short": true,
+     "views": 40,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "14TyaOKiJ5s",
      "title": "Why Christmas songs make you emotional",
@@ -175,8 +186,8 @@
      "thumb": "https://i.ytimg.com/vi/14TyaOKiJ5s/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 165,
-     "likes": 2,
+     "views": 264,
+     "likes": 7,
      "comments": 0
     },
     {
@@ -186,7 +197,7 @@
      "thumb": "https://i.ytimg.com/vi/JYEah0C_8T8/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 136,
+     "views": 161,
      "likes": 2,
      "comments": 0
     },
@@ -197,7 +208,7 @@
      "thumb": "https://i.ytimg.com/vi/GZ9nD5kkdKI/maxresdefault.jpg",
      "seconds": 77,
      "short": true,
-     "views": 363,
+     "views": 374,
      "likes": 8,
      "comments": 0
     },
@@ -208,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/vielhqHHol8/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 522,
+     "views": 540,
      "likes": 9,
      "comments": 0
     },
@@ -219,7 +230,7 @@
      "thumb": "https://i.ytimg.com/vi/OIKAvfdUBng/maxresdefault.jpg",
      "seconds": 76,
      "short": true,
-     "views": 421,
+     "views": 430,
      "likes": 7,
      "comments": 0
     },
@@ -243,17 +254,6 @@
      "short": true,
      "views": 62,
      "likes": 0,
-     "comments": 0
-    },
-    {
-     "id": "iyEEjFquQjU",
-     "title": "Is it normal to crack your knuckles all the time?",
-     "published": "2026-12-17T11:00:39Z",
-     "thumb": "https://i.ytimg.com/vi/iyEEjFquQjU/maxresdefault.jpg",
-     "seconds": 74,
-     "short": true,
-     "views": 621,
-     "likes": 13,
      "comments": 0
     }
    ],
