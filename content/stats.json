@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:14:08Z",
+ "updated": "2026-12-20T01:03:22Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -160,14 +160,25 @@
    "subs": 59,
    "subs_hidden": false,
    "views": 33189,
-   "videos": 119,
+   "videos": 120,
    "sampled": 50,
-   "avg_views": 301,
+   "avg_views": 300,
    "uploads_30d": 50,
-   "views_30d_uploads": 15069,
+   "views_30d_uploads": 15001,
    "shorts": 50,
    "longs": 0,
    "latest": [
+    {
+     "id": "14TyaOKiJ5s",
+     "title": "Why Christmas songs make you emotional",
+     "published": "2026-12-20T01:00:26Z",
+     "thumb": "https://i.ytimg.com/vi/14TyaOKiJ5s/maxresdefault.jpg",
+     "seconds": 73,
+     "short": true,
+     "views": 0,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "JYEah0C_8T8",
      "title": "The psychology of people who make lists for everything",
@@ -175,7 +186,7 @@
      "thumb": "https://i.ytimg.com/vi/JYEah0C_8T8/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 104,
+     "views": 107,
      "likes": 1,
      "comments": 0
     },
@@ -186,7 +197,7 @@
      "thumb": "https://i.ytimg.com/vi/GZ9nD5kkdKI/maxresdefault.jpg",
      "seconds": 77,
      "short": true,
-     "views": 325,
+     "views": 341,
      "likes": 8,
      "comments": 0
     },
@@ -197,8 +208,8 @@
      "thumb": "https://i.ytimg.com/vi/vielhqHHol8/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 421,
-     "likes": 10,
+     "views": 434,
+     "likes": 9,
      "comments": 0
     },
     {
@@ -208,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/OIKAvfdUBng/maxresdefault.jpg",
      "seconds": 76,
      "short": true,
-     "views": 391,
+     "views": 392,
      "likes": 7,
      "comments": 0
     },
@@ -219,7 +230,7 @@
      "thumb": "https://i.ytimg.com/vi/wch5xmlu3oo/maxresdefault.jpg",
      "seconds": 72,
      "short": true,
-     "views": 225,
+     "views": 232,
      "likes": 8,
      "comments": 0
     },
@@ -241,19 +252,8 @@
      "thumb": "https://i.ytimg.com/vi/iyEEjFquQjU/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 620,
+     "views": 621,
      "likes": 13,
-     "comments": 0
-    },
-    {
-     "id": "PQxA2dh60Ts",
-     "title": "The stranger wants to talk more than you think",
-     "published": "2026-12-17T01:00:32Z",
-     "thumb": "https://i.ytimg.com/vi/PQxA2dh60Ts/maxresdefault.jpg",
-     "seconds": 78,
-     "short": true,
-     "views": 942,
-     "likes": 19,
      "comments": 0
     }
    ],
@@ -265,7 +265,7 @@
      "thumb": "https://i.ytimg.com/vi/ZLuQIk8hNDM/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 1208,
+     "views": 1207,
      "likes": 32,
      "comments": 2
     },
@@ -292,7 +292,7 @@
      "comments": 0
     }
    ],
-   "best_views": 1208
+   "best_views": 1207
   }
  }
 }
