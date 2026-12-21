@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T07:44:10Z",
+ "updated": "2026-12-21T09:01:59Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -18,7 +18,7 @@
    "sampled": 50,
    "avg_views": 735,
    "uploads_30d": 29,
-   "views_30d_uploads": 26483,
+   "views_30d_uploads": 26486,
    "shorts": 47,
    "longs": 3,
    "latest": [
@@ -29,7 +29,7 @@
      "thumb": "https://i.ytimg.com/vi/MLhk-m3GoBE/maxresdefault.jpg",
      "seconds": 65,
      "short": true,
-     "views": 1098,
+     "views": 1100,
      "likes": 13,
      "comments": 0
     },
@@ -51,7 +51,7 @@
      "thumb": "https://i.ytimg.com/vi/XZn9goSWzaQ/maxresdefault.jpg",
      "seconds": 630,
      "short": false,
-     "views": 229,
+     "views": 230,
      "likes": 2,
      "comments": 4
     },
@@ -162,9 +162,9 @@
    "views": 35574,
    "videos": 123,
    "sampled": 50,
-   "avg_views": 328,
+   "avg_views": 329,
    "uploads_30d": 50,
-   "views_30d_uploads": 16412,
+   "views_30d_uploads": 16467,
    "shorts": 50,
    "longs": 0,
    "latest": [
@@ -175,7 +175,7 @@
      "thumb": "https://i.ytimg.com/vi/yYQTnGfizas/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 32,
+     "views": 31,
      "likes": 0,
      "comments": 0
     },
@@ -186,7 +186,7 @@
      "thumb": "https://i.ytimg.com/vi/hwlQczlIKTY/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 311,
+     "views": 359,
      "likes": 10,
      "comments": 0
     },
@@ -219,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/JYEah0C_8T8/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 236,
+     "views": 239,
      "likes": 5,
      "comments": 0
     },
@@ -230,7 +230,7 @@
      "thumb": "https://i.ytimg.com/vi/GZ9nD5kkdKI/maxresdefault.jpg",
      "seconds": 77,
      "short": true,
-     "views": 474,
+     "views": 478,
      "likes": 9,
      "comments": 0
     },
@@ -241,7 +241,7 @@
      "thumb": "https://i.ytimg.com/vi/vielhqHHol8/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 782,
+     "views": 783,
      "likes": 13,
      "comments": 0
     },
