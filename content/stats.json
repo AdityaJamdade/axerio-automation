@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:01:59Z",
+ "updated": "2026-12-21T13:26:10Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -16,9 +16,9 @@
    "views": 56870,
    "videos": 85,
    "sampled": 50,
-   "avg_views": 735,
+   "avg_views": 736,
    "uploads_30d": 29,
-   "views_30d_uploads": 26486,
+   "views_30d_uploads": 26524,
    "shorts": 47,
    "longs": 3,
    "latest": [
@@ -29,7 +29,7 @@
      "thumb": "https://i.ytimg.com/vi/MLhk-m3GoBE/maxresdefault.jpg",
      "seconds": 65,
      "short": true,
-     "views": 1100,
+     "views": 1104,
      "likes": 13,
      "comments": 0
     },
@@ -40,7 +40,7 @@
      "thumb": "https://i.ytimg.com/vi/qCOVuSj8wgg/maxresdefault.jpg",
      "seconds": 63,
      "short": true,
-     "views": 1335,
+     "views": 1339,
      "likes": 4,
      "comments": 0
     },
@@ -48,10 +48,10 @@
      "id": "XZn9goSWzaQ",
      "title": "Kya Family Picnic 500 rupaye me ho payegi ? | Subscribe 🤠",
      "published": "2026-12-19T12:30:14Z",
-     "thumb": "https://i.ytimg.com/vi/XZn9goSWzaQ/maxresdefault.jpg",
+     "thumb": "https://i.ytimg.com/vi/XZn9goSWzaQ/sddefault.jpg",
      "seconds": 630,
      "short": false,
-     "views": 230,
+     "views": 253,
      "likes": 2,
      "comments": 4
     },
@@ -62,7 +62,7 @@
      "thumb": "https://i.ytimg.com/vi/K2fzLl0Q7iM/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 1530,
+     "views": 1532,
      "likes": 13,
      "comments": 0
     },
@@ -73,7 +73,7 @@
      "thumb": "https://i.ytimg.com/vi/L4pv8qwAsm0/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 1059,
+     "views": 1060,
      "likes": 6,
      "comments": 0
     },
@@ -84,7 +84,7 @@
      "thumb": "https://i.ytimg.com/vi/VJUbg1-W59k/maxresdefault.jpg",
      "seconds": 57,
      "short": true,
-     "views": 1238,
+     "views": 1240,
      "likes": 9,
      "comments": 0
     },
@@ -141,7 +141,7 @@
      "thumb": "https://i.ytimg.com/vi/K2fzLl0Q7iM/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 1530,
+     "views": 1532,
      "likes": 13,
      "comments": 0
     }
@@ -162,9 +162,9 @@
    "views": 35574,
    "videos": 123,
    "sampled": 50,
-   "avg_views": 329,
+   "avg_views": 330,
    "uploads_30d": 50,
-   "views_30d_uploads": 16467,
+   "views_30d_uploads": 16522,
    "shorts": 50,
    "longs": 0,
    "latest": [
@@ -175,7 +175,7 @@
      "thumb": "https://i.ytimg.com/vi/yYQTnGfizas/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 31,
+     "views": 33,
      "likes": 0,
      "comments": 0
     },
@@ -186,7 +186,7 @@
      "thumb": "https://i.ytimg.com/vi/hwlQczlIKTY/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 359,
+     "views": 400,
      "likes": 10,
      "comments": 0
     },
@@ -197,7 +197,7 @@
      "thumb": "https://i.ytimg.com/vi/nI8dBIHKF4g/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 169,
+     "views": 170,
      "likes": 3,
      "comments": 0
     },
@@ -208,7 +208,7 @@
      "thumb": "https://i.ytimg.com/vi/14TyaOKiJ5s/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 608,
+     "views": 612,
      "likes": 11,
      "comments": 0
     },
@@ -219,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/JYEah0C_8T8/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 239,
+     "views": 240,
      "likes": 5,
      "comments": 0
     },
@@ -230,7 +230,7 @@
      "thumb": "https://i.ytimg.com/vi/GZ9nD5kkdKI/maxresdefault.jpg",
      "seconds": 77,
      "short": true,
-     "views": 478,
+     "views": 483,
      "likes": 9,
      "comments": 0
     },
