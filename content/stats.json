@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:32:27Z",
+ "updated": "2026-12-21T19:06:08Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -11,14 +11,14 @@
    "started": "2026-09-23T06:55:36.237298Z",
    "avatar": "https://yt3.ggpht.com/7LRNuMlbgB5_MpMxVQrkra8pU92B20jOeuhPmPXaSbhiPymoDoMATJmTION2_phTBbEepoGeup4=s800-c-k-c0x00ffffff-no-rj",
    "banner": "https://yt3.googleusercontent.com/Tnc9qNEYbCS_S96ht11OTjRCYKLmX1M4SKt3ehYxWopIjUI0CXPZCYYcsEvxAUXkkU8UlZLEEw",
-   "subs": 72,
+   "subs": 71,
    "subs_hidden": false,
-   "views": 56870,
+   "views": 56865,
    "videos": 86,
    "sampled": 50,
-   "avg_views": 745,
+   "avg_views": 755,
    "uploads_30d": 30,
-   "views_30d_uploads": 27381,
+   "views_30d_uploads": 27839,
    "shorts": 47,
    "longs": 3,
    "latest": [
@@ -29,7 +29,7 @@
      "thumb": "https://i.ytimg.com/vi/PyKQnP2o7fM/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 859,
+     "views": 1288,
      "likes": 19,
      "comments": 0
     },
@@ -40,7 +40,7 @@
      "thumb": "https://i.ytimg.com/vi/MLhk-m3GoBE/maxresdefault.jpg",
      "seconds": 65,
      "short": true,
-     "views": 1105,
+     "views": 1104,
      "likes": 13,
      "comments": 0
     },
@@ -51,7 +51,7 @@
      "thumb": "https://i.ytimg.com/vi/qCOVuSj8wgg/maxresdefault.jpg",
      "seconds": 63,
      "short": true,
-     "views": 1340,
+     "views": 1342,
      "likes": 4,
      "comments": 0
     },
@@ -62,7 +62,7 @@
      "thumb": "https://i.ytimg.com/vi/XZn9goSWzaQ/sddefault.jpg",
      "seconds": 630,
      "short": false,
-     "views": 247,
+     "views": 259,
      "likes": 2,
      "comments": 4
     },
@@ -73,7 +73,7 @@
      "thumb": "https://i.ytimg.com/vi/K2fzLl0Q7iM/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 1532,
+     "views": 1535,
      "likes": 13,
      "comments": 0
     },
@@ -84,7 +84,7 @@
      "thumb": "https://i.ytimg.com/vi/L4pv8qwAsm0/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 1061,
+     "views": 1062,
      "likes": 6,
      "comments": 0
     },
@@ -95,7 +95,7 @@
      "thumb": "https://i.ytimg.com/vi/VJUbg1-W59k/maxresdefault.jpg",
      "seconds": 57,
      "short": true,
-     "views": 1240,
+     "views": 1241,
      "likes": 9,
      "comments": 0
     },
@@ -106,7 +106,7 @@
      "thumb": "https://i.ytimg.com/vi/-jczf3Ny1pE/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 1509,
+     "views": 1510,
      "likes": 14,
      "comments": 0
     }
@@ -141,7 +141,7 @@
      "thumb": "https://i.ytimg.com/vi/K2fzLl0Q7iM/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 1532,
+     "views": 1535,
      "likes": 13,
      "comments": 0
     }
@@ -159,15 +159,26 @@
    "banner": "https://yt3.googleusercontent.com/Dx8DcQtmxOLtv9p1_PG_gy5mnaMzttsXvwFGf8mAG3MIOGTlTPldBsdINN4VcsvRB8ivPi6yEA",
    "subs": 61,
    "subs_hidden": false,
-   "views": 35574,
-   "videos": 123,
+   "views": 35951,
+   "videos": 124,
    "sampled": 50,
    "avg_views": 331,
    "uploads_30d": 50,
-   "views_30d_uploads": 16532,
+   "views_30d_uploads": 16574,
    "shorts": 50,
    "longs": 0,
    "latest": [
+    {
+     "id": "bcC4ftzjEhg",
+     "title": "Why your brain forgets what you photographed",
+     "published": "2026-12-21T18:00:18Z",
+     "thumb": "https://i.ytimg.com/vi/bcC4ftzjEhg/maxresdefault.jpg",
+     "seconds": 74,
+     "short": true,
+     "views": 0,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "yYQTnGfizas",
      "title": "Your thank-you means more than you think",
@@ -175,7 +186,7 @@
      "thumb": "https://i.ytimg.com/vi/yYQTnGfizas/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 33,
+     "views": 34,
      "likes": 0,
      "comments": 0
     },
@@ -186,7 +197,7 @@
      "thumb": "https://i.ytimg.com/vi/hwlQczlIKTY/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 409,
+     "views": 454,
      "likes": 10,
      "comments": 0
     },
@@ -197,7 +208,7 @@
      "thumb": "https://i.ytimg.com/vi/nI8dBIHKF4g/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 170,
+     "views": 172,
      "likes": 3,
      "comments": 0
     },
@@ -208,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/14TyaOKiJ5s/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 612,
+     "views": 620,
      "likes": 11,
      "comments": 0
     },
@@ -219,7 +230,7 @@
      "thumb": "https://i.ytimg.com/vi/JYEah0C_8T8/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 240,
+     "views": 243,
      "likes": 5,
      "comments": 0
     },
@@ -230,7 +241,7 @@
      "thumb": "https://i.ytimg.com/vi/GZ9nD5kkdKI/maxresdefault.jpg",
      "seconds": 77,
      "short": true,
-     "views": 484,
+     "views": 483,
      "likes": 9,
      "comments": 0
     },
@@ -241,19 +252,8 @@
      "thumb": "https://i.ytimg.com/vi/vielhqHHol8/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 783,
+     "views": 782,
      "likes": 13,
-     "comments": 0
-    },
-    {
-     "id": "OIKAvfdUBng",
-     "title": "Why your brain didn't notice the person changed",
-     "published": "2026-12-18T18:00:26Z",
-     "thumb": "https://i.ytimg.com/vi/OIKAvfdUBng/maxresdefault.jpg",
-     "seconds": 76,
-     "short": true,
-     "views": 480,
-     "likes": 7,
      "comments": 0
     }
    ],
