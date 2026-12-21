@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:29:53Z",
+ "updated": "2026-12-21T02:14:03Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -18,7 +18,7 @@
    "sampled": 50,
    "avg_views": 727,
    "uploads_30d": 30,
-   "views_30d_uploads": 26445,
+   "views_30d_uploads": 26477,
    "shorts": 46,
    "longs": 4,
    "latest": [
@@ -29,8 +29,8 @@
      "thumb": "https://i.ytimg.com/vi/MLhk-m3GoBE/maxresdefault.jpg",
      "seconds": 65,
      "short": true,
-     "views": 1022,
-     "likes": 11,
+     "views": 1053,
+     "likes": 13,
      "comments": 0
     },
     {
@@ -51,7 +51,7 @@
      "thumb": "https://i.ytimg.com/vi/XZn9goSWzaQ/maxresdefault.jpg",
      "seconds": 630,
      "short": false,
-     "views": 219,
+     "views": 220,
      "likes": 2,
      "comments": 3
     },
@@ -160,14 +160,25 @@
    "subs": 61,
    "subs_hidden": false,
    "views": 34618,
-   "videos": 122,
+   "videos": 123,
    "sampled": 50,
-   "avg_views": 319,
+   "avg_views": 325,
    "uploads_30d": 50,
-   "views_30d_uploads": 15960,
+   "views_30d_uploads": 16234,
    "shorts": 50,
    "longs": 0,
    "latest": [
+    {
+     "id": "yYQTnGfizas",
+     "title": "Your thank-you means more than you think",
+     "published": "2026-12-21T01:00:31Z",
+     "thumb": "https://i.ytimg.com/vi/yYQTnGfizas/maxresdefault.jpg",
+     "seconds": 73,
+     "short": true,
+     "views": 0,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "hwlQczlIKTY",
      "title": "The psychology of people who rewatch the same show",
@@ -175,8 +186,8 @@
      "thumb": "https://i.ytimg.com/vi/hwlQczlIKTY/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 52,
-     "likes": 2,
+     "views": 220,
+     "likes": 9,
      "comments": 0
     },
     {
@@ -186,8 +197,8 @@
      "thumb": "https://i.ytimg.com/vi/nI8dBIHKF4g/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 121,
-     "likes": 1,
+     "views": 166,
+     "likes": 3,
      "comments": 0
     },
     {
@@ -197,7 +208,7 @@
      "thumb": "https://i.ytimg.com/vi/14TyaOKiJ5s/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 549,
+     "views": 589,
      "likes": 11,
      "comments": 0
     },
@@ -208,8 +219,8 @@
      "thumb": "https://i.ytimg.com/vi/JYEah0C_8T8/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 215,
-     "likes": 4,
+     "views": 221,
+     "likes": 5,
      "comments": 0
     },
     {
@@ -219,8 +230,8 @@
      "thumb": "https://i.ytimg.com/vi/GZ9nD5kkdKI/maxresdefault.jpg",
      "seconds": 77,
      "short": true,
-     "views": 440,
-     "likes": 8,
+     "views": 460,
+     "likes": 9,
      "comments": 0
     },
     {
@@ -230,7 +241,7 @@
      "thumb": "https://i.ytimg.com/vi/vielhqHHol8/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 736,
+     "views": 778,
      "likes": 13,
      "comments": 0
     },
@@ -241,19 +252,8 @@
      "thumb": "https://i.ytimg.com/vi/OIKAvfdUBng/maxresdefault.jpg",
      "seconds": 76,
      "short": true,
-     "views": 476,
+     "views": 480,
      "likes": 7,
-     "comments": 0
-    },
-    {
-     "id": "wch5xmlu3oo",
-     "title": "The psychology of people who doodle in meetings",
-     "published": "2026-12-18T01:00:06Z",
-     "thumb": "https://i.ytimg.com/vi/wch5xmlu3oo/maxresdefault.jpg",
-     "seconds": 72,
-     "short": true,
-     "views": 235,
-     "likes": 8,
      "comments": 0
     }
    ],
