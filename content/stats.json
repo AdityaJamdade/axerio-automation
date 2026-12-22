@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:01:32Z",
+ "updated": "2026-12-22T16:53:36Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -11,17 +11,28 @@
    "started": "2026-09-23T06:55:36.237298Z",
    "avatar": "https://yt3.ggpht.com/7LRNuMlbgB5_MpMxVQrkra8pU92B20jOeuhPmPXaSbhiPymoDoMATJmTION2_phTBbEepoGeup4=s800-c-k-c0x00ffffff-no-rj",
    "banner": "https://yt3.googleusercontent.com/Tnc9qNEYbCS_S96ht11OTjRCYKLmX1M4SKt3ehYxWopIjUI0CXPZCYYcsEvxAUXkkU8UlZLEEw",
-   "subs": 71,
+   "subs": 72,
    "subs_hidden": false,
-   "views": 58234,
-   "videos": 86,
+   "views": 58361,
+   "videos": 87,
    "sampled": 50,
-   "avg_views": 755,
+   "avg_views": 772,
    "uploads_30d": 30,
-   "views_30d_uploads": 27882,
-   "shorts": 47,
-   "longs": 3,
+   "views_30d_uploads": 28045,
+   "shorts": 48,
+   "longs": 2,
    "latest": [
+    {
+     "id": "IxczxWFSKA8",
+     "title": "Simran Ke Ghar Kya Hua? 🏠 | Dadi Ne Pol Khol Di #shorts",
+     "published": "2026-12-22T13:30:02Z",
+     "thumb": "https://i.ytimg.com/vi/IxczxWFSKA8/maxresdefault.jpg",
+     "seconds": 91,
+     "short": true,
+     "views": 752,
+     "likes": 10,
+     "comments": 0
+    },
     {
      "id": "PyKQnP2o7fM",
      "title": "31st Ka Plan 🎆 | Entry Dedh Hazaar #shorts",
@@ -29,7 +40,7 @@
      "thumb": "https://i.ytimg.com/vi/PyKQnP2o7fM/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 1301,
+     "views": 1309,
      "likes": 19,
      "comments": 0
     },
@@ -40,8 +51,8 @@
      "thumb": "https://i.ytimg.com/vi/MLhk-m3GoBE/maxresdefault.jpg",
      "seconds": 65,
      "short": true,
-     "views": 1105,
-     "likes": 13,
+     "views": 1206,
+     "likes": 14,
      "comments": 0
     },
     {
@@ -51,7 +62,7 @@
      "thumb": "https://i.ytimg.com/vi/qCOVuSj8wgg/maxresdefault.jpg",
      "seconds": 63,
      "short": true,
-     "views": 1343,
+     "views": 1348,
      "likes": 4,
      "comments": 0
     },
@@ -62,7 +73,7 @@
      "thumb": "https://i.ytimg.com/vi/XZn9goSWzaQ/sddefault.jpg",
      "seconds": 630,
      "short": false,
-     "views": 285,
+     "views": 301,
      "likes": 2,
      "comments": 4
     },
@@ -84,7 +95,7 @@
      "thumb": "https://i.ytimg.com/vi/L4pv8qwAsm0/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 1062,
+     "views": 1064,
      "likes": 6,
      "comments": 0
     },
@@ -97,17 +108,6 @@
      "short": true,
      "views": 1241,
      "likes": 9,
-     "comments": 0
-    },
-    {
-     "id": "-jczf3Ny1pE",
-     "title": "Monty Ka Kal Paper Hai 📚 | Kitaab Abhi Tak Seal-Pack #shorts",
-     "published": "2026-12-15T13:30:45Z",
-     "thumb": "https://i.ytimg.com/vi/-jczf3Ny1pE/maxresdefault.jpg",
-     "seconds": 70,
-     "short": true,
-     "views": 1511,
-     "likes": 14,
      "comments": 0
     }
    ],
@@ -160,14 +160,25 @@
    "subs": 61,
    "subs_hidden": false,
    "views": 36100,
-   "videos": 125,
+   "videos": 126,
    "sampled": 50,
    "avg_views": 331,
    "uploads_30d": 50,
-   "views_30d_uploads": 16551,
+   "views_30d_uploads": 16529,
    "shorts": 50,
    "longs": 0,
    "latest": [
+    {
+     "id": "JyTJkktwpgg",
+     "title": "Why your brain hears your name across a noisy room",
+     "published": "2026-12-22T11:00:13Z",
+     "thumb": "https://i.ytimg.com/vi/JyTJkktwpgg/maxresdefault.jpg",
+     "seconds": 73,
+     "short": true,
+     "views": 104,
+     "likes": 5,
+     "comments": 0
+    },
     {
      "id": "7u7m_X0ABGk",
      "title": "Why you feel like you'll never get over it",
@@ -175,7 +186,7 @@
      "thumb": "https://i.ytimg.com/vi/7u7m_X0ABGk/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 30,
+     "views": 58,
      "likes": 1,
      "comments": 0
     },
@@ -186,7 +197,7 @@
      "thumb": "https://i.ytimg.com/vi/bcC4ftzjEhg/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 18,
+     "views": 21,
      "likes": 1,
      "comments": 0
     },
@@ -197,8 +208,8 @@
      "thumb": "https://i.ytimg.com/vi/yYQTnGfizas/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 42,
-     "likes": 0,
+     "views": 45,
+     "likes": 1,
      "comments": 0
     },
     {
@@ -208,8 +219,8 @@
      "thumb": "https://i.ytimg.com/vi/hwlQczlIKTY/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 508,
-     "likes": 12,
+     "views": 528,
+     "likes": 13,
      "comments": 0
     },
     {
@@ -219,8 +230,8 @@
      "thumb": "https://i.ytimg.com/vi/nI8dBIHKF4g/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 184,
-     "likes": 4,
+     "views": 191,
+     "likes": 5,
      "comments": 0
     },
     {
@@ -243,17 +254,6 @@
      "short": true,
      "views": 245,
      "likes": 5,
-     "comments": 0
-    },
-    {
-     "id": "GZ9nD5kkdKI",
-     "title": "Couples don't grow to look alike. They started that way.",
-     "published": "2026-12-19T11:00:30Z",
-     "thumb": "https://i.ytimg.com/vi/GZ9nD5kkdKI/maxresdefault.jpg",
-     "seconds": 77,
-     "short": true,
-     "views": 483,
-     "likes": 9,
      "comments": 0
     }
    ],
