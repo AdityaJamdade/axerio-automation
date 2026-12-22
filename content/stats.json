@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:06:08Z",
+ "updated": "2026-12-22T01:31:35Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -18,7 +18,7 @@
    "sampled": 50,
    "avg_views": 755,
    "uploads_30d": 30,
-   "views_30d_uploads": 27839,
+   "views_30d_uploads": 27870,
    "shorts": 47,
    "longs": 3,
    "latest": [
@@ -29,7 +29,7 @@
      "thumb": "https://i.ytimg.com/vi/PyKQnP2o7fM/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 1288,
+     "views": 1299,
      "likes": 19,
      "comments": 0
     },
@@ -40,7 +40,7 @@
      "thumb": "https://i.ytimg.com/vi/MLhk-m3GoBE/maxresdefault.jpg",
      "seconds": 65,
      "short": true,
-     "views": 1104,
+     "views": 1105,
      "likes": 13,
      "comments": 0
     },
@@ -62,7 +62,7 @@
      "thumb": "https://i.ytimg.com/vi/XZn9goSWzaQ/sddefault.jpg",
      "seconds": 630,
      "short": false,
-     "views": 259,
+     "views": 276,
      "likes": 2,
      "comments": 4
     },
@@ -106,7 +106,7 @@
      "thumb": "https://i.ytimg.com/vi/-jczf3Ny1pE/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 1510,
+     "views": 1511,
      "likes": 14,
      "comments": 0
     }
@@ -160,14 +160,25 @@
    "subs": 61,
    "subs_hidden": false,
    "views": 35951,
-   "videos": 124,
+   "videos": 125,
    "sampled": 50,
-   "avg_views": 331,
+   "avg_views": 329,
    "uploads_30d": 50,
-   "views_30d_uploads": 16574,
+   "views_30d_uploads": 16474,
    "shorts": 50,
    "longs": 0,
    "latest": [
+    {
+     "id": "7u7m_X0ABGk",
+     "title": "Why you feel like you'll never get over it",
+     "published": "2026-12-22T01:00:18Z",
+     "thumb": "https://i.ytimg.com/vi/7u7m_X0ABGk/maxresdefault.jpg",
+     "seconds": 73,
+     "short": true,
+     "views": 0,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "bcC4ftzjEhg",
      "title": "Why your brain forgets what you photographed",
@@ -175,7 +186,7 @@
      "thumb": "https://i.ytimg.com/vi/bcC4ftzjEhg/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 0,
+     "views": 8,
      "likes": 0,
      "comments": 0
     },
@@ -186,7 +197,7 @@
      "thumb": "https://i.ytimg.com/vi/yYQTnGfizas/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 34,
+     "views": 39,
      "likes": 0,
      "comments": 0
     },
@@ -197,8 +208,8 @@
      "thumb": "https://i.ytimg.com/vi/hwlQczlIKTY/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 454,
-     "likes": 10,
+     "views": 486,
+     "likes": 12,
      "comments": 0
     },
     {
@@ -208,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/nI8dBIHKF4g/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 172,
+     "views": 176,
      "likes": 3,
      "comments": 0
     },
@@ -219,7 +230,7 @@
      "thumb": "https://i.ytimg.com/vi/14TyaOKiJ5s/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 620,
+     "views": 624,
      "likes": 11,
      "comments": 0
     },
@@ -230,7 +241,7 @@
      "thumb": "https://i.ytimg.com/vi/JYEah0C_8T8/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 243,
+     "views": 245,
      "likes": 5,
      "comments": 0
     },
@@ -243,17 +254,6 @@
      "short": true,
      "views": 483,
      "likes": 9,
-     "comments": 0
-    },
-    {
-     "id": "vielhqHHol8",
-     "title": "Why your friends have more friends than you",
-     "published": "2026-12-19T01:00:07Z",
-     "thumb": "https://i.ytimg.com/vi/vielhqHHol8/maxresdefault.jpg",
-     "seconds": 74,
-     "short": true,
-     "views": 782,
-     "likes": 13,
      "comments": 0
     }
    ],
