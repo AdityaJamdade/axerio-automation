@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:53:36Z",
+ "updated": "2026-12-22T22:03:54Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -16,9 +16,9 @@
    "views": 58361,
    "videos": 87,
    "sampled": 50,
-   "avg_views": 772,
+   "avg_views": 780,
    "uploads_30d": 30,
-   "views_30d_uploads": 28045,
+   "views_30d_uploads": 28395,
    "shorts": 48,
    "longs": 2,
    "latest": [
@@ -29,7 +29,7 @@
      "thumb": "https://i.ytimg.com/vi/IxczxWFSKA8/maxresdefault.jpg",
      "seconds": 91,
      "short": true,
-     "views": 752,
+     "views": 1080,
      "likes": 10,
      "comments": 0
     },
@@ -73,7 +73,7 @@
      "thumb": "https://i.ytimg.com/vi/XZn9goSWzaQ/sddefault.jpg",
      "seconds": 630,
      "short": false,
-     "views": 301,
+     "views": 319,
      "likes": 2,
      "comments": 4
     },
@@ -95,7 +95,7 @@
      "thumb": "https://i.ytimg.com/vi/L4pv8qwAsm0/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 1064,
+     "views": 1065,
      "likes": 6,
      "comments": 0
     },
@@ -157,17 +157,28 @@
    "started": "2022-12-16T08:38:25.853753Z",
    "avatar": "https://yt3.ggpht.com/YLyCZpaqImpUqiok2AtbHBOs8i5QoR9SWKC0InCURlir0qFFcWBOJ-GgfAhT54F66W7JohUH4A=s800-c-k-c0x00ffffff-no-rj",
    "banner": "https://yt3.googleusercontent.com/Dx8DcQtmxOLtv9p1_PG_gy5mnaMzttsXvwFGf8mAG3MIOGTlTPldBsdINN4VcsvRB8ivPi6yEA",
-   "subs": 61,
+   "subs": 63,
    "subs_hidden": false,
-   "views": 36100,
-   "videos": 126,
+   "views": 36210,
+   "videos": 127,
    "sampled": 50,
-   "avg_views": 331,
+   "avg_views": 332,
    "uploads_30d": 50,
-   "views_30d_uploads": 16529,
+   "views_30d_uploads": 16576,
    "shorts": 50,
    "longs": 0,
    "latest": [
+    {
+     "id": "ohzKlFb5fuw",
+     "title": "The psychology of people who swear when they get hurt",
+     "published": "2026-12-22T18:00:32Z",
+     "thumb": "https://i.ytimg.com/vi/ohzKlFb5fuw/maxresdefault.jpg",
+     "seconds": 69,
+     "short": true,
+     "views": 75,
+     "likes": 4,
+     "comments": 0
+    },
     {
      "id": "JyTJkktwpgg",
      "title": "Why your brain hears your name across a noisy room",
@@ -175,7 +186,7 @@
      "thumb": "https://i.ytimg.com/vi/JyTJkktwpgg/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 104,
+     "views": 145,
      "likes": 5,
      "comments": 0
     },
@@ -186,7 +197,7 @@
      "thumb": "https://i.ytimg.com/vi/7u7m_X0ABGk/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 58,
+     "views": 72,
      "likes": 1,
      "comments": 0
     },
@@ -197,7 +208,7 @@
      "thumb": "https://i.ytimg.com/vi/bcC4ftzjEhg/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 21,
+     "views": 32,
      "likes": 1,
      "comments": 0
     },
@@ -208,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/yYQTnGfizas/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 45,
+     "views": 48,
      "likes": 1,
      "comments": 0
     },
@@ -219,7 +230,7 @@
      "thumb": "https://i.ytimg.com/vi/hwlQczlIKTY/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 528,
+     "views": 543,
      "likes": 13,
      "comments": 0
     },
@@ -243,17 +254,6 @@
      "short": true,
      "views": 627,
      "likes": 11,
-     "comments": 0
-    },
-    {
-     "id": "JYEah0C_8T8",
-     "title": "The psychology of people who make lists for everything",
-     "published": "2026-12-19T18:00:10Z",
-     "thumb": "https://i.ytimg.com/vi/JYEah0C_8T8/maxresdefault.jpg",
-     "seconds": 70,
-     "short": true,
-     "views": 245,
-     "likes": 5,
      "comments": 0
     }
    ],
