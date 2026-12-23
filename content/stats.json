@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:15:36Z",
+ "updated": "2026-12-23T14:54:47Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -14,14 +14,25 @@
    "subs": 72,
    "subs_hidden": false,
    "views": 59512,
-   "videos": 87,
+   "videos": 88,
    "sampled": 50,
-   "avg_views": 780,
+   "avg_views": 782,
    "uploads_30d": 30,
-   "views_30d_uploads": 28440,
+   "views_30d_uploads": 28792,
    "shorts": 48,
    "longs": 2,
    "latest": [
+    {
+     "id": "bFzFm-Ka48A",
+     "title": "Ek Geyser, Paanch Log 🚿 | Paanch Minute Milenge #shorts",
+     "published": "2026-12-23T13:30:04Z",
+     "thumb": "https://i.ytimg.com/vi/bFzFm-Ka48A/maxresdefault.jpg",
+     "seconds": 93,
+     "short": true,
+     "views": 345,
+     "likes": 4,
+     "comments": 0
+    },
     {
      "id": "IxczxWFSKA8",
      "title": "Simran Ke Ghar Kya Hua? 🏠 | Dadi Ne Pol Khol Di #shorts",
@@ -29,7 +40,7 @@
      "thumb": "https://i.ytimg.com/vi/IxczxWFSKA8/maxresdefault.jpg",
      "seconds": 91,
      "short": true,
-     "views": 1115,
+     "views": 1124,
      "likes": 10,
      "comments": 0
     },
@@ -51,7 +62,7 @@
      "thumb": "https://i.ytimg.com/vi/MLhk-m3GoBE/maxresdefault.jpg",
      "seconds": 65,
      "short": true,
-     "views": 1207,
+     "views": 1208,
      "likes": 14,
      "comments": 0
     },
@@ -73,7 +84,7 @@
      "thumb": "https://i.ytimg.com/vi/XZn9goSWzaQ/sddefault.jpg",
      "seconds": 630,
      "short": false,
-     "views": 322,
+     "views": 329,
      "likes": 2,
      "comments": 4
     },
@@ -97,17 +108,6 @@
      "short": true,
      "views": 1065,
      "likes": 6,
-     "comments": 0
-    },
-    {
-     "id": "VJUbg1-W59k",
-     "title": "Paper Kaisa Gaya? 📝 | Feeling Paas Wali Hai #shorts",
-     "published": "2026-12-16T13:30:37Z",
-     "thumb": "https://i.ytimg.com/vi/VJUbg1-W59k/maxresdefault.jpg",
-     "seconds": 57,
-     "short": true,
-     "views": 1241,
-     "likes": 9,
      "comments": 0
     }
    ],
@@ -162,9 +162,9 @@
    "views": 36559,
    "videos": 128,
    "sampled": 50,
-   "avg_views": 335,
+   "avg_views": 337,
    "uploads_30d": 50,
-   "views_30d_uploads": 16747,
+   "views_30d_uploads": 16827,
    "shorts": 50,
    "longs": 0,
    "latest": [
@@ -175,7 +175,7 @@
      "thumb": "https://i.ytimg.com/vi/bvAF16CqfYI/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 17,
+     "views": 20,
      "likes": 1,
      "comments": 0
     },
@@ -186,8 +186,8 @@
      "thumb": "https://i.ytimg.com/vi/ohzKlFb5fuw/maxresdefault.jpg",
      "seconds": 69,
      "short": true,
-     "views": 206,
-     "likes": 7,
+     "views": 250,
+     "likes": 8,
      "comments": 0
     },
     {
@@ -197,7 +197,7 @@
      "thumb": "https://i.ytimg.com/vi/JyTJkktwpgg/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 173,
+     "views": 188,
      "likes": 7,
      "comments": 0
     },
@@ -208,7 +208,7 @@
      "thumb": "https://i.ytimg.com/vi/7u7m_X0ABGk/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 83,
+     "views": 87,
      "likes": 1,
      "comments": 0
     },
@@ -219,8 +219,8 @@
      "thumb": "https://i.ytimg.com/vi/bcC4ftzjEhg/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 40,
-     "likes": 1,
+     "views": 52,
+     "likes": 2,
      "comments": 0
     },
     {
