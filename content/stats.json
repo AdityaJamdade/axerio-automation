@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:24:42Z",
+ "updated": "2026-12-23T23:05:55Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -16,9 +16,9 @@
    "views": 59557,
    "videos": 88,
    "sampled": 50,
-   "avg_views": 795,
+   "avg_views": 803,
    "uploads_30d": 30,
-   "views_30d_uploads": 29403,
+   "views_30d_uploads": 29816,
    "shorts": 48,
    "longs": 2,
    "latest": [
@@ -29,7 +29,7 @@
      "thumb": "https://i.ytimg.com/vi/bFzFm-Ka48A/maxresdefault.jpg",
      "seconds": 93,
      "short": true,
-     "views": 934,
+     "views": 1324,
      "likes": 10,
      "comments": 0
     },
@@ -40,7 +40,7 @@
      "thumb": "https://i.ytimg.com/vi/IxczxWFSKA8/maxresdefault.jpg",
      "seconds": 91,
      "short": true,
-     "views": 1142,
+     "views": 1147,
      "likes": 10,
      "comments": 0
     },
@@ -51,7 +51,7 @@
      "thumb": "https://i.ytimg.com/vi/PyKQnP2o7fM/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 1314,
+     "views": 1316,
      "likes": 19,
      "comments": 0
     },
@@ -62,7 +62,7 @@
      "thumb": "https://i.ytimg.com/vi/MLhk-m3GoBE/maxresdefault.jpg",
      "seconds": 65,
      "short": true,
-     "views": 1208,
+     "views": 1209,
      "likes": 14,
      "comments": 0
     },
@@ -84,7 +84,7 @@
      "thumb": "https://i.ytimg.com/vi/XZn9goSWzaQ/sddefault.jpg",
      "seconds": 630,
      "short": false,
-     "views": 329,
+     "views": 335,
      "likes": 2,
      "comments": 4
     },
@@ -157,17 +157,28 @@
    "started": "2022-12-16T08:38:25.853753Z",
    "avatar": "https://yt3.ggpht.com/YLyCZpaqImpUqiok2AtbHBOs8i5QoR9SWKC0InCURlir0qFFcWBOJ-GgfAhT54F66W7JohUH4A=s800-c-k-c0x00ffffff-no-rj",
    "banner": "https://yt3.googleusercontent.com/Dx8DcQtmxOLtv9p1_PG_gy5mnaMzttsXvwFGf8mAG3MIOGTlTPldBsdINN4VcsvRB8ivPi6yEA",
-   "subs": 63,
+   "subs": 64,
    "subs_hidden": false,
-   "views": 36559,
-   "videos": 128,
+   "views": 36753,
+   "videos": 129,
    "sampled": 50,
-   "avg_views": 337,
+   "avg_views": 328,
    "uploads_30d": 50,
-   "views_30d_uploads": 16829,
+   "views_30d_uploads": 16405,
    "shorts": 50,
    "longs": 0,
    "latest": [
+    {
+     "id": "3kicecWjaPw",
+     "title": "Is it normal to feel embarrassed for someone else?",
+     "published": "2026-12-23T18:00:00Z",
+     "thumb": "https://i.ytimg.com/vi/3kicecWjaPw/maxresdefault.jpg",
+     "seconds": 74,
+     "short": true,
+     "views": 105,
+     "likes": 4,
+     "comments": 0
+    },
     {
      "id": "bvAF16CqfYI",
      "title": "Why you can eat dessert after you were \"full\"",
@@ -175,7 +186,7 @@
      "thumb": "https://i.ytimg.com/vi/bvAF16CqfYI/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 20,
+     "views": 27,
      "likes": 1,
      "comments": 0
     },
@@ -186,8 +197,8 @@
      "thumb": "https://i.ytimg.com/vi/ohzKlFb5fuw/maxresdefault.jpg",
      "seconds": 69,
      "short": true,
-     "views": 250,
-     "likes": 8,
+     "views": 304,
+     "likes": 10,
      "comments": 0
     },
     {
@@ -197,8 +208,8 @@
      "thumb": "https://i.ytimg.com/vi/JyTJkktwpgg/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 190,
-     "likes": 8,
+     "views": 199,
+     "likes": 9,
      "comments": 0
     },
     {
@@ -208,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/7u7m_X0ABGk/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 87,
+     "views": 90,
      "likes": 1,
      "comments": 0
     },
@@ -219,7 +230,7 @@
      "thumb": "https://i.ytimg.com/vi/bcC4ftzjEhg/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 52,
+     "views": 60,
      "likes": 2,
      "comments": 0
     },
@@ -241,19 +252,8 @@
      "thumb": "https://i.ytimg.com/vi/hwlQczlIKTY/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 543,
+     "views": 542,
      "likes": 13,
-     "comments": 0
-    },
-    {
-     "id": "nI8dBIHKF4g",
-     "title": "Why you feel happier spending on someone else",
-     "published": "2026-12-20T11:00:23Z",
-     "thumb": "https://i.ytimg.com/vi/nI8dBIHKF4g/maxresdefault.jpg",
-     "seconds": 73,
-     "short": true,
-     "views": 191,
-     "likes": 5,
      "comments": 0
     }
    ],
@@ -276,7 +276,7 @@
      "thumb": "https://i.ytimg.com/vi/BU63wAiC-1U/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 1137,
+     "views": 1139,
      "likes": 24,
      "comments": 0
     },
