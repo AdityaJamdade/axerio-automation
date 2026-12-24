@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:05:55Z",
+ "updated": "2026-12-24T03:22:36Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -18,7 +18,7 @@
    "sampled": 50,
    "avg_views": 803,
    "uploads_30d": 30,
-   "views_30d_uploads": 29816,
+   "views_30d_uploads": 29824,
    "shorts": 48,
    "longs": 2,
    "latest": [
@@ -29,7 +29,7 @@
      "thumb": "https://i.ytimg.com/vi/bFzFm-Ka48A/maxresdefault.jpg",
      "seconds": 93,
      "short": true,
-     "views": 1324,
+     "views": 1330,
      "likes": 10,
      "comments": 0
     },
@@ -40,7 +40,7 @@
      "thumb": "https://i.ytimg.com/vi/IxczxWFSKA8/maxresdefault.jpg",
      "seconds": 91,
      "short": true,
-     "views": 1147,
+     "views": 1148,
      "likes": 10,
      "comments": 0
     },
@@ -84,7 +84,7 @@
      "thumb": "https://i.ytimg.com/vi/XZn9goSWzaQ/sddefault.jpg",
      "seconds": 630,
      "short": false,
-     "views": 335,
+     "views": 336,
      "likes": 2,
      "comments": 4
     },
@@ -157,17 +157,28 @@
    "started": "2022-12-16T08:38:25.853753Z",
    "avatar": "https://yt3.ggpht.com/YLyCZpaqImpUqiok2AtbHBOs8i5QoR9SWKC0InCURlir0qFFcWBOJ-GgfAhT54F66W7JohUH4A=s800-c-k-c0x00ffffff-no-rj",
    "banner": "https://yt3.googleusercontent.com/Dx8DcQtmxOLtv9p1_PG_gy5mnaMzttsXvwFGf8mAG3MIOGTlTPldBsdINN4VcsvRB8ivPi6yEA",
-   "subs": 64,
+   "subs": 65,
    "subs_hidden": false,
    "views": 36753,
-   "videos": 129,
+   "videos": 130,
    "sampled": 50,
-   "avg_views": 328,
+   "avg_views": 330,
    "uploads_30d": 50,
-   "views_30d_uploads": 16405,
+   "views_30d_uploads": 16514,
    "shorts": 50,
    "longs": 0,
    "latest": [
+    {
+     "id": "GlAPP3xyK3c",
+     "title": "They can't see your nerves as much as you think",
+     "published": "2026-12-24T01:00:09Z",
+     "thumb": "https://i.ytimg.com/vi/GlAPP3xyK3c/maxresdefault.jpg",
+     "seconds": 71,
+     "short": true,
+     "views": 32,
+     "likes": 3,
+     "comments": 0
+    },
     {
      "id": "3kicecWjaPw",
      "title": "Is it normal to feel embarrassed for someone else?",
@@ -175,8 +186,8 @@
      "thumb": "https://i.ytimg.com/vi/3kicecWjaPw/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 105,
-     "likes": 4,
+     "views": 175,
+     "likes": 9,
      "comments": 0
     },
     {
@@ -186,7 +197,7 @@
      "thumb": "https://i.ytimg.com/vi/bvAF16CqfYI/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 27,
+     "views": 32,
      "likes": 1,
      "comments": 0
     },
@@ -197,8 +208,8 @@
      "thumb": "https://i.ytimg.com/vi/ohzKlFb5fuw/maxresdefault.jpg",
      "seconds": 69,
      "short": true,
-     "views": 304,
-     "likes": 10,
+     "views": 334,
+     "likes": 11,
      "comments": 0
     },
     {
@@ -208,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/JyTJkktwpgg/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 199,
+     "views": 205,
      "likes": 9,
      "comments": 0
     },
@@ -219,7 +230,7 @@
      "thumb": "https://i.ytimg.com/vi/7u7m_X0ABGk/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 90,
+     "views": 94,
      "likes": 1,
      "comments": 0
     },
@@ -243,17 +254,6 @@
      "short": true,
      "views": 53,
      "likes": 1,
-     "comments": 0
-    },
-    {
-     "id": "hwlQczlIKTY",
-     "title": "The psychology of people who rewatch the same show",
-     "published": "2026-12-20T18:00:38Z",
-     "thumb": "https://i.ytimg.com/vi/hwlQczlIKTY/maxresdefault.jpg",
-     "seconds": 73,
-     "short": true,
-     "views": 542,
-     "likes": 13,
      "comments": 0
     }
    ],
