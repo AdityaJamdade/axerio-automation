@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:47:37Z",
+ "updated": "2026-12-24T23:00:24Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -13,12 +13,12 @@
    "banner": "https://yt3.googleusercontent.com/Tnc9qNEYbCS_S96ht11OTjRCYKLmX1M4SKt3ehYxWopIjUI0CXPZCYYcsEvxAUXkkU8UlZLEEw",
    "subs": 72,
    "subs_hidden": false,
-   "views": 60930,
+   "views": 61029,
    "videos": 90,
    "sampled": 50,
-   "avg_views": 823,
+   "avg_views": 824,
    "uploads_30d": 31,
-   "views_30d_uploads": 29925,
+   "views_30d_uploads": 29985,
    "shorts": 47,
    "longs": 3,
    "latest": [
@@ -29,8 +29,8 @@
      "thumb": "https://i.ytimg.com/vi/tWV_oAzwlFY/maxresdefault.jpg",
      "seconds": 89,
      "short": true,
-     "views": 1189,
-     "likes": 18,
+     "views": 1231,
+     "likes": 20,
      "comments": 0
     },
     {
@@ -51,7 +51,7 @@
      "thumb": "https://i.ytimg.com/vi/IxczxWFSKA8/maxresdefault.jpg",
      "seconds": 91,
      "short": true,
-     "views": 1158,
+     "views": 1163,
      "likes": 10,
      "comments": 0
     },
@@ -84,7 +84,7 @@
      "thumb": "https://i.ytimg.com/vi/qCOVuSj8wgg/maxresdefault.jpg",
      "seconds": 63,
      "short": true,
-     "views": 1354,
+     "views": 1357,
      "likes": 4,
      "comments": 0
     },
@@ -95,7 +95,7 @@
      "thumb": "https://i.ytimg.com/vi/XZn9goSWzaQ/sddefault.jpg",
      "seconds": 630,
      "short": false,
-     "views": 349,
+     "views": 358,
      "likes": 2,
      "comments": 4
     },
@@ -159,12 +159,12 @@
    "banner": "https://yt3.googleusercontent.com/Dx8DcQtmxOLtv9p1_PG_gy5mnaMzttsXvwFGf8mAG3MIOGTlTPldBsdINN4VcsvRB8ivPi6yEA",
    "subs": 66,
    "subs_hidden": false,
-   "views": 37026,
+   "views": 37640,
    "videos": 130,
    "sampled": 50,
-   "avg_views": 342,
+   "avg_views": 345,
    "uploads_30d": 50,
-   "views_30d_uploads": 17111,
+   "views_30d_uploads": 17238,
    "shorts": 50,
    "longs": 0,
    "latest": [
@@ -175,7 +175,7 @@
      "thumb": "https://i.ytimg.com/vi/GlAPP3xyK3c/maxresdefault.jpg",
      "seconds": 71,
      "short": true,
-     "views": 352,
+     "views": 441,
      "likes": 6,
      "comments": 0
     },
@@ -186,7 +186,7 @@
      "thumb": "https://i.ytimg.com/vi/3kicecWjaPw/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 348,
+     "views": 376,
      "likes": 11,
      "comments": 0
     },
@@ -208,7 +208,7 @@
      "thumb": "https://i.ytimg.com/vi/ohzKlFb5fuw/maxresdefault.jpg",
      "seconds": 69,
      "short": true,
-     "views": 401,
+     "views": 409,
      "likes": 12,
      "comments": 0
     },
