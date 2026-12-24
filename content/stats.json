@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:42:19Z",
+ "updated": "2026-12-24T17:02:45Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -13,15 +13,26 @@
    "banner": "https://yt3.googleusercontent.com/Tnc9qNEYbCS_S96ht11OTjRCYKLmX1M4SKt3ehYxWopIjUI0CXPZCYYcsEvxAUXkkU8UlZLEEw",
    "subs": 72,
    "subs_hidden": false,
-   "views": 60930,
-   "videos": 89,
+   "views": 61029,
+   "videos": 90,
    "sampled": 50,
-   "avg_views": 799,
+   "avg_views": 820,
    "uploads_30d": 31,
-   "views_30d_uploads": 29940,
+   "views_30d_uploads": 29798,
    "shorts": 47,
    "longs": 3,
    "latest": [
+    {
+     "id": "tWV_oAzwlFY",
+     "title": "Secret Santa, Budget Sau Rupaye 🎁 | Parchi Kiski Aayi? #shorts",
+     "published": "2026-12-24T13:30:12Z",
+     "thumb": "https://i.ytimg.com/vi/tWV_oAzwlFY/maxresdefault.jpg",
+     "seconds": 89,
+     "short": true,
+     "views": 1064,
+     "likes": 18,
+     "comments": 0
+    },
     {
      "id": "bFzFm-Ka48A",
      "title": "Ek Geyser, Paanch Log 🚿 | Paanch Minute Milenge #shorts",
@@ -29,7 +40,7 @@
      "thumb": "https://i.ytimg.com/vi/bFzFm-Ka48A/maxresdefault.jpg",
      "seconds": 93,
      "short": true,
-     "views": 1384,
+     "views": 1431,
      "likes": 10,
      "comments": 0
     },
@@ -40,7 +51,7 @@
      "thumb": "https://i.ytimg.com/vi/IxczxWFSKA8/maxresdefault.jpg",
      "seconds": 91,
      "short": true,
-     "views": 1154,
+     "views": 1156,
      "likes": 10,
      "comments": 0
     },
@@ -51,7 +62,7 @@
      "thumb": "https://i.ytimg.com/vi/PyKQnP2o7fM/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 1318,
+     "views": 1320,
      "likes": 19,
      "comments": 0
     },
@@ -73,7 +84,7 @@
      "thumb": "https://i.ytimg.com/vi/qCOVuSj8wgg/maxresdefault.jpg",
      "seconds": 63,
      "short": true,
-     "views": 1351,
+     "views": 1354,
      "likes": 4,
      "comments": 0
     },
@@ -84,7 +95,7 @@
      "thumb": "https://i.ytimg.com/vi/XZn9goSWzaQ/sddefault.jpg",
      "seconds": 630,
      "short": false,
-     "views": 338,
+     "views": 349,
      "likes": 2,
      "comments": 4
     },
@@ -97,17 +108,6 @@
      "short": true,
      "views": 1535,
      "likes": 13,
-     "comments": 0
-    },
-    {
-     "id": "L4pv8qwAsm0",
-     "title": "Papa Ka Birthday 🎂 | Apne Hi Wallet Se Surprise #shorts",
-     "published": "2026-12-17T13:30:34Z",
-     "thumb": "https://i.ytimg.com/vi/L4pv8qwAsm0/maxresdefault.jpg",
-     "seconds": 73,
-     "short": true,
-     "views": 1065,
-     "likes": 6,
      "comments": 0
     }
    ],
@@ -130,7 +130,7 @@
      "thumb": "https://i.ytimg.com/vi/mg2qgLWG5SU/maxresdefault.jpg",
      "seconds": 17,
      "short": true,
-     "views": 1596,
+     "views": 1597,
      "likes": 14,
      "comments": 0
     },
@@ -159,12 +159,12 @@
    "banner": "https://yt3.googleusercontent.com/Dx8DcQtmxOLtv9p1_PG_gy5mnaMzttsXvwFGf8mAG3MIOGTlTPldBsdINN4VcsvRB8ivPi6yEA",
    "subs": 66,
    "subs_hidden": false,
-   "views": 37026,
+   "views": 37640,
    "videos": 130,
    "sampled": 50,
-   "avg_views": 338,
+   "avg_views": 343,
    "uploads_30d": 50,
-   "views_30d_uploads": 16909,
+   "views_30d_uploads": 17165,
    "shorts": 50,
    "longs": 0,
    "latest": [
@@ -175,8 +175,8 @@
      "thumb": "https://i.ytimg.com/vi/GlAPP3xyK3c/maxresdefault.jpg",
      "seconds": 71,
      "short": true,
-     "views": 275,
-     "likes": 5,
+     "views": 406,
+     "likes": 6,
      "comments": 0
     },
     {
@@ -186,8 +186,8 @@
      "thumb": "https://i.ytimg.com/vi/3kicecWjaPw/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 279,
-     "likes": 10,
+     "views": 348,
+     "likes": 11,
      "comments": 0
     },
     {
@@ -197,7 +197,7 @@
      "thumb": "https://i.ytimg.com/vi/bvAF16CqfYI/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 39,
+     "views": 42,
      "likes": 1,
      "comments": 0
     },
@@ -208,8 +208,8 @@
      "thumb": "https://i.ytimg.com/vi/ohzKlFb5fuw/maxresdefault.jpg",
      "seconds": 69,
      "short": true,
-     "views": 361,
-     "likes": 11,
+     "views": 401,
+     "likes": 12,
      "comments": 0
     },
     {
@@ -219,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/JyTJkktwpgg/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 217,
+     "views": 229,
      "likes": 9,
      "comments": 0
     },
