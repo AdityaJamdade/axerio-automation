@@ -113,6 +113,47 @@
       "avatar": "/assets/img/channels/turns-out-youre-fine.png"
     },
     {
+      "id": "teo-priya-and-bash",
+      "status": "live",
+      "name": "Teo, Priya & Bash",
+      "handle": "",
+      "youtube": {
+        "handle": "",
+        "channel_id": "UCwQz9NnT84VlnvphJcbad9w"
+      },
+      "language": "English",
+      "niche": "Animated sitcom",
+      "tagline": "Three flatmates, no good decisions.",
+      "summary": "An animated British sitcom. Teo over-explains, Priya says the quiet part out loud, and Bash has a cousin for every situation. Each episode comes as a full 16:9 episode and a Short.",
+      "accent": "#F6C443",
+      "accent_2": "#9CC3E6",
+      "platforms": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/channel/UCwQz9NnT84VlnvphJcbad9w"
+        }
+      ],
+      "blueprint": {
+        "name": "The Teo, Priya & Bash blueprint",
+        "status": "soon",
+        "price_in": "",
+        "price_intl": "",
+        "razorpay": "",
+        "gumroad": "",
+        "pitch": "The studio behind an animated sitcom that makes itself: from the idea to the scheduled upload, with you approving the idea, the script and the final video from your phone.",
+        "for": "Creators who want to run an animated comedy series on a schedule without animating every frame by hand.",
+        "includes": [
+          "Idea and script stage: writers draft, a punch-up pass sharpens the jokes, and a cold read catches lines that don't land",
+          "A separate AI voice for every character",
+          "Blocking: who stands where, poses, props and shots, worked out from the script",
+          "Animation assembled in code, with captions and a laugh track",
+          "An automatic quality check of the finished video, plus your approval before anything goes out",
+          "One render, two formats (a 16:9 episode and a 9:16 Short), with thumbnail, title, description and scheduled upload",
+          "A daily scoreboard (views, % viewed, swipe-away rate) that feeds back into what gets made next"
+        ]
+      }
+    },
+    {
       "id": "example-next-channel",
       "status": "draft",
       "_note": "Copy this block to add a channel. Set status to 'live' to publish it. channel_id is optional if handle is set.",

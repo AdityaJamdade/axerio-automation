@@ -220,6 +220,12 @@ def avatar(a, size=64, cls="av"):
     return f'<span class="{cls} {cls}--letter" aria-hidden="true">{e(a["name"][:1])}</span>'
 
 
+def handle(a):
+    """The channel's handle as YouTube reports it, falling back to the one in data.json."""
+    h = (stat(a) or {}).get("handle") or a.get("handle") or ""
+    return h if not h or h.startswith("@") else "@" + h
+
+
 def chips(a):
     return ('<p class="chips">' + "".join(f'<span>{e(x)}</span>' for x in (a.get("language"), a.get("niche")) if x)
             + "</p>")
@@ -282,7 +288,7 @@ def channel_card(a):
     nums = f'<dl class="nums">{nums}</dl>' if nums else '<p class="muted">Numbers coming soon.</p>'
     return f"""
 <article class="ch" style="{accent(a)}">
-  <div class="ch__hd">{avatar(a, 72)}<div><h3><a href="/{a["id"]}/">{e(a["name"])}</a></h3><p>{e(a["handle"])}</p></div></div>
+  <div class="ch__hd">{avatar(a, 72)}<div><h3><a href="/{a["id"]}/">{e(a["name"])}</a></h3><p>{e(handle(a))}</p></div></div>
   <div class="ch__body">
     {chips(a)}
     <p class="ch__sum">{e(a["summary"])}</p>
@@ -344,12 +350,13 @@ def channel_body(a):
         cells = "".join(f'<div><dt>{e(lab)}</dt><dd>{num(metric(s, k), k, a["id"])}</dd></div>' for k, lab in metrics(s, 6))
         board = f'<div class="board"><dl class="board__grid">{cells}</dl>{updated_line("board__upd")}</div>'
     else:
-        board = f'<div class="board board--empty">{updated_line("board__upd")}</div>'
+        board = ('<div class="board board--empty"><p class="board__upd"><span class="live__dot live__dot--off" aria-hidden="true">'
+                 '</span><span>Numbers appear after the next update from YouTube.</span></p></div>')
     out = [f"""
 <section class="ahero" style="{accent(a)}">
   <div class="wrap ahero__grid">
     <div>
-      <div class="ch__id">{avatar(a, 96)}<div><h1 class="ahero__h">{e(a["name"])}</h1><p>{e(a["handle"])}</p></div></div>
+      <div class="ch__id">{avatar(a, 96)}<div><h1 class="ahero__h">{e(a["name"])}</h1><p>{e(handle(a))}</p></div></div>
       <p class="ahero__tag">{e(a["tagline"])}</p>
       {chips(a)}
       <p class="ahero__p">{e(a["summary"])}</p>
@@ -475,7 +482,7 @@ def contact_body():
     opts += ['<option value="question">A question</option>']
     wa = (f'<button class="btn btn--b" type="submit" data-via="whatsapp">Send on WhatsApp</button>'
           if S.get("whatsapp") else "")
-    accts = "".join(f'<li><a href="{e(a["platforms"][0]["url"])}" rel="noopener">{e(a["handle"])}</a> '
+    accts = "".join(f'<li><a href="{e(a["platforms"][0]["url"])}" rel="noopener">{e(handle(a) or a["name"])}</a> '
                     f'({e(a["name"])})</li>' for a in ACCOUNTS if a.get("platforms"))
     return f"""
 <section class="page-head">
