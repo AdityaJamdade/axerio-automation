@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:11:22Z",
+ "updated": "2026-12-25T10:42:20Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -18,7 +18,7 @@
    "sampled": 50,
    "avg_views": 825,
    "uploads_30d": 31,
-   "views_30d_uploads": 30034,
+   "views_30d_uploads": 30053,
    "shorts": 47,
    "longs": 3,
    "latest": [
@@ -29,7 +29,7 @@
      "thumb": "https://i.ytimg.com/vi/tWV_oAzwlFY/maxresdefault.jpg",
      "seconds": 89,
      "short": true,
-     "views": 1280,
+     "views": 1285,
      "likes": 21,
      "comments": 0
     },
@@ -40,7 +40,7 @@
      "thumb": "https://i.ytimg.com/vi/bFzFm-Ka48A/maxresdefault.jpg",
      "seconds": 93,
      "short": true,
-     "views": 1431,
+     "views": 1434,
      "likes": 10,
      "comments": 0
     },
@@ -51,7 +51,7 @@
      "thumb": "https://i.ytimg.com/vi/IxczxWFSKA8/maxresdefault.jpg",
      "seconds": 91,
      "short": true,
-     "views": 1163,
+     "views": 1165,
      "likes": 10,
      "comments": 0
     },
@@ -95,7 +95,7 @@
      "thumb": "https://i.ytimg.com/vi/XZn9goSWzaQ/sddefault.jpg",
      "seconds": 630,
      "short": false,
-     "views": 358,
+     "views": 362,
      "likes": 2,
      "comments": 4
     },
@@ -157,14 +157,14 @@
    "started": "2022-12-16T08:38:25.853753Z",
    "avatar": "https://yt3.ggpht.com/YLyCZpaqImpUqiok2AtbHBOs8i5QoR9SWKC0InCURlir0qFFcWBOJ-GgfAhT54F66W7JohUH4A=s800-c-k-c0x00ffffff-no-rj",
    "banner": "https://yt3.googleusercontent.com/Dx8DcQtmxOLtv9p1_PG_gy5mnaMzttsXvwFGf8mAG3MIOGTlTPldBsdINN4VcsvRB8ivPi6yEA",
-   "subs": 66,
+   "subs": 67,
    "subs_hidden": false,
-   "views": 37640,
+   "views": 37883,
    "videos": 130,
    "sampled": 50,
-   "avg_views": 345,
+   "avg_views": 346,
    "uploads_30d": 50,
-   "views_30d_uploads": 17255,
+   "views_30d_uploads": 17301,
    "shorts": 50,
    "longs": 0,
    "latest": [
@@ -175,8 +175,8 @@
      "thumb": "https://i.ytimg.com/vi/GlAPP3xyK3c/maxresdefault.jpg",
      "seconds": 71,
      "short": true,
-     "views": 450,
-     "likes": 6,
+     "views": 467,
+     "likes": 7,
      "comments": 0
     },
     {
@@ -186,8 +186,8 @@
      "thumb": "https://i.ytimg.com/vi/3kicecWjaPw/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 379,
-     "likes": 12,
+     "views": 402,
+     "likes": 13,
      "comments": 0
     },
     {
@@ -208,7 +208,7 @@
      "thumb": "https://i.ytimg.com/vi/ohzKlFb5fuw/maxresdefault.jpg",
      "seconds": 69,
      "short": true,
-     "views": 411,
+     "views": 415,
      "likes": 12,
      "comments": 0
     },
