@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:18:23Z",
+ "updated": "2026-12-25T17:49:18Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -13,12 +13,12 @@
    "banner": "https://yt3.googleusercontent.com/Tnc9qNEYbCS_S96ht11OTjRCYKLmX1M4SKt3ehYxWopIjUI0CXPZCYYcsEvxAUXkkU8UlZLEEw",
    "subs": 72,
    "subs_hidden": false,
-   "views": 62461,
+   "views": 62425,
    "videos": 91,
    "sampled": 50,
-   "avg_views": 830,
+   "avg_views": 833,
    "uploads_30d": 31,
-   "views_30d_uploads": 28904,
+   "views_30d_uploads": 29044,
    "shorts": 47,
    "longs": 3,
    "latest": [
@@ -29,7 +29,7 @@
      "thumb": "https://i.ytimg.com/vi/mGa79pZVafM/maxresdefault.jpg",
      "seconds": 83,
      "short": true,
-     "views": 433,
+     "views": 573,
      "likes": 9,
      "comments": 0
     },
@@ -164,7 +164,7 @@
    "sampled": 50,
    "avg_views": 342,
    "uploads_30d": 50,
-   "views_30d_uploads": 17075,
+   "views_30d_uploads": 17111,
    "shorts": 50,
    "longs": 0,
    "latest": [
@@ -175,7 +175,7 @@
      "thumb": "https://i.ytimg.com/vi/WTxNElA0REM/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 82,
+     "views": 112,
      "likes": 2,
      "comments": 0
     },
@@ -186,8 +186,8 @@
      "thumb": "https://i.ytimg.com/vi/GlAPP3xyK3c/maxresdefault.jpg",
      "seconds": 71,
      "short": true,
-     "views": 476,
-     "likes": 8,
+     "views": 482,
+     "likes": 9,
      "comments": 0
     },
     {
@@ -219,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/ohzKlFb5fuw/maxresdefault.jpg",
      "seconds": 69,
      "short": true,
-     "views": 417,
+     "views": 416,
      "likes": 12,
      "comments": 0
     },
@@ -308,9 +308,9 @@
    "views": 16888,
    "videos": 20,
    "sampled": 20,
-   "avg_views": 886,
+   "avg_views": 900,
    "uploads_30d": 20,
-   "views_30d_uploads": 17717,
+   "views_30d_uploads": 17997,
    "shorts": 20,
    "longs": 0,
    "latest": [
@@ -321,7 +321,7 @@
      "thumb": "https://i.ytimg.com/vi/rP14WNhvfHo/maxresdefault.jpg",
      "seconds": 31,
      "short": true,
-     "views": 817,
+     "views": 1097,
      "likes": 12,
      "comments": 0
     },
