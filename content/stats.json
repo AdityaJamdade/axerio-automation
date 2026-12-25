@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:42:20Z",
+ "updated": "2026-12-25T15:54:16Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -13,15 +13,26 @@
    "banner": "https://yt3.googleusercontent.com/Tnc9qNEYbCS_S96ht11OTjRCYKLmX1M4SKt3ehYxWopIjUI0CXPZCYYcsEvxAUXkkU8UlZLEEw",
    "subs": 72,
    "subs_hidden": false,
-   "views": 62425,
-   "videos": 90,
+   "views": 62461,
+   "videos": 91,
    "sampled": 50,
-   "avg_views": 825,
+   "avg_views": 829,
    "uploads_30d": 31,
-   "views_30d_uploads": 30053,
+   "views_30d_uploads": 28855,
    "shorts": 47,
    "longs": 3,
    "latest": [
+    {
+     "id": "mGa79pZVafM",
+     "title": "Dadi Aur Santa Claus 🎅 | Santa Hai Ki Chor? #shorts",
+     "published": "2026-12-25T13:30:02Z",
+     "thumb": "https://i.ytimg.com/vi/mGa79pZVafM/maxresdefault.jpg",
+     "seconds": 83,
+     "short": true,
+     "views": 380,
+     "likes": 8,
+     "comments": 0
+    },
     {
      "id": "tWV_oAzwlFY",
      "title": "Secret Santa, Budget Sau Rupaye 🎁 | Parchi Kiski Aayi? #shorts",
@@ -30,7 +41,7 @@
      "seconds": 89,
      "short": true,
      "views": 1285,
-     "likes": 21,
+     "likes": 20,
      "comments": 0
     },
     {
@@ -51,7 +62,7 @@
      "thumb": "https://i.ytimg.com/vi/IxczxWFSKA8/maxresdefault.jpg",
      "seconds": 91,
      "short": true,
-     "views": 1165,
+     "views": 1175,
      "likes": 10,
      "comments": 0
     },
@@ -62,7 +73,7 @@
      "thumb": "https://i.ytimg.com/vi/PyKQnP2o7fM/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 1320,
+     "views": 1322,
      "likes": 19,
      "comments": 0
     },
@@ -95,20 +106,9 @@
      "thumb": "https://i.ytimg.com/vi/XZn9goSWzaQ/sddefault.jpg",
      "seconds": 630,
      "short": false,
-     "views": 362,
+     "views": 367,
      "likes": 2,
      "comments": 4
-    },
-    {
-     "id": "K2fzLl0Q7iM",
-     "title": "Monty Aur Skincare 🧴 | Glow Chahiye #shorts",
-     "published": "2026-12-18T13:30:08Z",
-     "thumb": "https://i.ytimg.com/vi/K2fzLl0Q7iM/maxresdefault.jpg",
-     "seconds": 74,
-     "short": true,
-     "views": 1535,
-     "likes": 13,
-     "comments": 0
     }
    ],
    "top": [
@@ -157,17 +157,28 @@
    "started": "2022-12-16T08:38:25.853753Z",
    "avatar": "https://yt3.ggpht.com/YLyCZpaqImpUqiok2AtbHBOs8i5QoR9SWKC0InCURlir0qFFcWBOJ-GgfAhT54F66W7JohUH4A=s800-c-k-c0x00ffffff-no-rj",
    "banner": "https://yt3.googleusercontent.com/Dx8DcQtmxOLtv9p1_PG_gy5mnaMzttsXvwFGf8mAG3MIOGTlTPldBsdINN4VcsvRB8ivPi6yEA",
-   "subs": 67,
+   "subs": 68,
    "subs_hidden": false,
    "views": 37883,
-   "videos": 130,
+   "videos": 131,
    "sampled": 50,
-   "avg_views": 346,
+   "avg_views": 342,
    "uploads_30d": 50,
-   "views_30d_uploads": 17301,
+   "views_30d_uploads": 17090,
    "shorts": 50,
    "longs": 0,
    "latest": [
+    {
+     "id": "WTxNElA0REM",
+     "title": "The psychology of people who talk to their dog like a baby",
+     "published": "2026-12-25T11:00:05Z",
+     "thumb": "https://i.ytimg.com/vi/WTxNElA0REM/maxresdefault.jpg",
+     "seconds": 74,
+     "short": true,
+     "views": 89,
+     "likes": 2,
+     "comments": 0
+    },
     {
      "id": "GlAPP3xyK3c",
      "title": "They can't see your nerves as much as you think",
@@ -175,8 +186,8 @@
      "thumb": "https://i.ytimg.com/vi/GlAPP3xyK3c/maxresdefault.jpg",
      "seconds": 71,
      "short": true,
-     "views": 467,
-     "likes": 7,
+     "views": 484,
+     "likes": 9,
      "comments": 0
     },
     {
@@ -186,7 +197,7 @@
      "thumb": "https://i.ytimg.com/vi/3kicecWjaPw/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 402,
+     "views": 408,
      "likes": 13,
      "comments": 0
     },
@@ -208,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/ohzKlFb5fuw/maxresdefault.jpg",
      "seconds": 69,
      "short": true,
-     "views": 415,
+     "views": 416,
      "likes": 12,
      "comments": 0
     },
@@ -243,17 +254,6 @@
      "short": true,
      "views": 61,
      "likes": 2,
-     "comments": 0
-    },
-    {
-     "id": "yYQTnGfizas",
-     "title": "Your thank-you means more than you think",
-     "published": "2026-12-21T01:00:31Z",
-     "thumb": "https://i.ytimg.com/vi/yYQTnGfizas/maxresdefault.jpg",
-     "seconds": 73,
-     "short": true,
-     "views": 53,
-     "likes": 1,
      "comments": 0
     }
    ],
@@ -293,6 +293,152 @@
     }
    ],
    "best_views": 1214
+  },
+  "teo-priya-and-bash": {
+   "channel_id": "UCwQz9NnT84VlnvphJcbad9w",
+   "title": "Teo, Priya & Bash. 9.7M",
+   "handle": "@teopriyabash-9.7m",
+   "description": "Three flatmates. One kitchen. No good decisions.\nTeo over-explains, Priya says the quiet part out loud, and Bash has a cousin for every situation.\nNew animated comedy Shorts every week, about the stuff you've definitely done: answering the wrong number,\npretending you're sick, liking a 2019 photo at 2am.\nNot for kids. Mild swearing. Made by Axerio Automation.\n\n\n\nGoal - 9.7 Million subscribers till 18 Dec 2027.\n",
+   "country": "IN",
+   "started": "2026-12-10T06:20:59.932006Z",
+   "avatar": "https://yt3.ggpht.com/mABAMsx9cEWM-311n1TRcuSN0d0vh3GN22RnuNBiiNlMr9Ov4iA9yP_jpp5X3mK3WUVGVcsCtVQ=s800-c-k-c0x00ffffff-no-rj",
+   "banner": "https://yt3.googleusercontent.com/zojxHV7zn0aIPq2Iy442jHToVemwcK2ZGss3rexSdOsLmGoI1yCWb92rZaRK3cYTFzTZKXH8",
+   "subs": 7,
+   "subs_hidden": false,
+   "views": 16888,
+   "videos": 20,
+   "sampled": 20,
+   "avg_views": 884,
+   "uploads_30d": 20,
+   "views_30d_uploads": 17674,
+   "shorts": 20,
+   "longs": 0,
+   "latest": [
+    {
+     "id": "rP14WNhvfHo",
+     "title": "When the delivery guy asks \"which left?\"",
+     "published": "2026-12-25T14:00:21Z",
+     "thumb": "https://i.ytimg.com/vi/rP14WNhvfHo/maxresdefault.jpg",
+     "seconds": 31,
+     "short": true,
+     "views": 774,
+     "likes": 12,
+     "comments": 0
+    },
+    {
+     "id": "SnPcZUnZ5wY",
+     "title": "Meal prep on Sunday, takeaway by Monday 🍛",
+     "published": "2026-12-25T11:00:01Z",
+     "thumb": "https://i.ytimg.com/vi/SnPcZUnZ5wY/maxresdefault.jpg",
+     "seconds": 170,
+     "short": true,
+     "views": 9,
+     "likes": 1,
+     "comments": 0
+    },
+    {
+     "id": "nyA1TCGRg-Y",
+     "title": "When you're \"amazing under pressure\"",
+     "published": "2026-12-24T14:00:32Z",
+     "thumb": "https://i.ytimg.com/vi/nyA1TCGRg-Y/maxresdefault.jpg",
+     "seconds": 36,
+     "short": true,
+     "views": 117,
+     "likes": 1,
+     "comments": 0
+    },
+    {
+     "id": "iMDtoRHPVYE",
+     "title": "When your phone has one job left",
+     "published": "2026-12-23T14:00:39Z",
+     "thumb": "https://i.ytimg.com/vi/iMDtoRHPVYE/maxresdefault.jpg",
+     "seconds": 33,
+     "short": true,
+     "views": 1316,
+     "likes": 11,
+     "comments": 0
+    },
+    {
+     "id": "atcOJcJhje0",
+     "title": "Two Hours Tidying. One Sock Binned. 🧦",
+     "published": "2026-12-23T08:00:06Z",
+     "thumb": "https://i.ytimg.com/vi/atcOJcJhje0/maxresdefault.jpg",
+     "seconds": 37,
+     "short": true,
+     "views": 273,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "id": "DT9j_A9qe9U",
+     "title": "Sending a \"quick\" voice note",
+     "published": "2026-12-22T14:00:12Z",
+     "thumb": "https://i.ytimg.com/vi/DT9j_A9qe9U/maxresdefault.jpg",
+     "seconds": 33,
+     "short": true,
+     "views": 737,
+     "likes": 4,
+     "comments": 2
+    },
+    {
+     "id": "7iO2VQHbt6Y",
+     "title": "When the food knows the address",
+     "published": "2026-12-21T14:00:16Z",
+     "thumb": "https://i.ytimg.com/vi/7iO2VQHbt6Y/maxresdefault.jpg",
+     "seconds": 37,
+     "short": true,
+     "views": 759,
+     "likes": 7,
+     "comments": 0
+    },
+    {
+     "id": "67KrZBmzNKU",
+     "title": "When the neighbour knocks at 9pm 😶",
+     "published": "2026-12-21T11:00:10Z",
+     "thumb": "https://i.ytimg.com/vi/67KrZBmzNKU/maxresdefault.jpg",
+     "seconds": 138,
+     "short": true,
+     "views": 95,
+     "likes": 3,
+     "comments": 1
+    }
+   ],
+   "top": [
+    {
+     "id": "eJ0LKp2qfV0",
+     "title": "Replying \"haha\" to a voice note you didn't listen to",
+     "published": "2026-12-13T14:00:00Z",
+     "thumb": "https://i.ytimg.com/vi/eJ0LKp2qfV0/maxresdefault.jpg",
+     "seconds": 36,
+     "short": true,
+     "views": 2014,
+     "likes": 20,
+     "comments": 0
+    },
+    {
+     "id": "C6XGf6R0UMw",
+     "title": "When your friend \"won't spoil\" the finale",
+     "published": "2026-12-14T14:00:19Z",
+     "thumb": "https://i.ytimg.com/vi/C6XGf6R0UMw/maxresdefault.jpg",
+     "seconds": 38,
+     "short": true,
+     "views": 1820,
+     "likes": 21,
+     "comments": 1
+    },
+    {
+     "id": "zrNo4iIZyUI",
+     "title": "When the delivery guy asks which building 💀",
+     "published": "2026-12-11T14:00:54Z",
+     "thumb": "https://i.ytimg.com/vi/zrNo4iIZyUI/maxresdefault.jpg",
+     "seconds": 34,
+     "short": true,
+     "views": 1751,
+     "likes": 8,
+     "comments": 0
+    }
+   ],
+   "best_views": 2014
   }
  }
 }

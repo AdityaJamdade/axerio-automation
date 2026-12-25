@@ -99,8 +99,8 @@
   {
    "d": "2026-12-25",
    "subs": 72,
-   "views": 62425,
-   "videos": 90
+   "views": 62461,
+   "videos": 91
   }
  ],
  "turns-out-youre-fine": [
@@ -202,9 +202,17 @@
   },
   {
    "d": "2026-12-25",
-   "subs": 67,
+   "subs": 68,
    "views": 37883,
-   "videos": 130
+   "videos": 131
+  }
+ ],
+ "teo-priya-and-bash": [
+  {
+   "d": "2026-12-25",
+   "subs": 7,
+   "views": 16888,
+   "videos": 20
   }
  ]
 }
