@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T15:54:16Z",
+ "updated": "2026-12-25T16:18:23Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -16,9 +16,9 @@
    "views": 62461,
    "videos": 91,
    "sampled": 50,
-   "avg_views": 829,
+   "avg_views": 830,
    "uploads_30d": 31,
-   "views_30d_uploads": 28855,
+   "views_30d_uploads": 28904,
    "shorts": 47,
    "longs": 3,
    "latest": [
@@ -29,8 +29,8 @@
      "thumb": "https://i.ytimg.com/vi/mGa79pZVafM/maxresdefault.jpg",
      "seconds": 83,
      "short": true,
-     "views": 380,
-     "likes": 8,
+     "views": 433,
+     "likes": 9,
      "comments": 0
     },
     {
@@ -51,7 +51,7 @@
      "thumb": "https://i.ytimg.com/vi/bFzFm-Ka48A/maxresdefault.jpg",
      "seconds": 93,
      "short": true,
-     "views": 1434,
+     "views": 1433,
      "likes": 10,
      "comments": 0
     },
@@ -106,7 +106,7 @@
      "thumb": "https://i.ytimg.com/vi/XZn9goSWzaQ/sddefault.jpg",
      "seconds": 630,
      "short": false,
-     "views": 367,
+     "views": 364,
      "likes": 2,
      "comments": 4
     }
@@ -164,7 +164,7 @@
    "sampled": 50,
    "avg_views": 342,
    "uploads_30d": 50,
-   "views_30d_uploads": 17090,
+   "views_30d_uploads": 17075,
    "shorts": 50,
    "longs": 0,
    "latest": [
@@ -175,7 +175,7 @@
      "thumb": "https://i.ytimg.com/vi/WTxNElA0REM/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 89,
+     "views": 82,
      "likes": 2,
      "comments": 0
     },
@@ -186,8 +186,8 @@
      "thumb": "https://i.ytimg.com/vi/GlAPP3xyK3c/maxresdefault.jpg",
      "seconds": 71,
      "short": true,
-     "views": 484,
-     "likes": 9,
+     "views": 476,
+     "likes": 8,
      "comments": 0
     },
     {
@@ -219,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/ohzKlFb5fuw/maxresdefault.jpg",
      "seconds": 69,
      "short": true,
-     "views": 416,
+     "views": 417,
      "likes": 12,
      "comments": 0
     },
@@ -308,9 +308,9 @@
    "views": 16888,
    "videos": 20,
    "sampled": 20,
-   "avg_views": 884,
+   "avg_views": 886,
    "uploads_30d": 20,
-   "views_30d_uploads": 17674,
+   "views_30d_uploads": 17717,
    "shorts": 20,
    "longs": 0,
    "latest": [
@@ -321,7 +321,7 @@
      "thumb": "https://i.ytimg.com/vi/rP14WNhvfHo/maxresdefault.jpg",
      "seconds": 31,
      "short": true,
-     "views": 774,
+     "views": 817,
      "likes": 12,
      "comments": 0
     },
