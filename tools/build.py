@@ -544,8 +544,19 @@ def write(slug, title, desc, body, nav=None, body_class=""):
         ctx["nav_" + k] = ' aria-current="page"' if nav == k else ""
     out = OUT / "404.html" if slug == "404" else (OUT / slug / "index.html" if slug else OUT / "index.html")
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(fill(LAYOUT, ctx, "layout"), encoding="utf-8")
+    out.write_text(new_tab(fill(LAYOUT, ctx, "layout")), encoding="utf-8")
     return slug
+
+
+def new_tab(page):
+    """Links to other sites (YouTube, Instagram, payment pages) open in a new tab; links within this site stay put."""
+    def fix(m):
+        tag = m.group(0)
+        if "target=" in tag:
+            return tag
+        tag = tag.replace(' rel="noopener"', "")
+        return tag[:-1] + ' target="_blank" rel="noopener noreferrer">'
+    return re.sub(r'<a\b[^>]*\bhref="https?://(?!(?:www\.)?' + re.escape(S["domain"]) + r')[^"]*"[^>]*>', fix, page)
 
 
 def redirect(old, new):
