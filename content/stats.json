@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:49:18Z",
+ "updated": "2026-12-25T23:00:21Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -13,12 +13,12 @@
    "banner": "https://yt3.googleusercontent.com/Tnc9qNEYbCS_S96ht11OTjRCYKLmX1M4SKt3ehYxWopIjUI0CXPZCYYcsEvxAUXkkU8UlZLEEw",
    "subs": 72,
    "subs_hidden": false,
-   "views": 62425,
+   "views": 62461,
    "videos": 91,
    "sampled": 50,
-   "avg_views": 833,
+   "avg_views": 838,
    "uploads_30d": 31,
-   "views_30d_uploads": 29044,
+   "views_30d_uploads": 29305,
    "shorts": 47,
    "longs": 3,
    "latest": [
@@ -29,8 +29,8 @@
      "thumb": "https://i.ytimg.com/vi/mGa79pZVafM/maxresdefault.jpg",
      "seconds": 83,
      "short": true,
-     "views": 573,
-     "likes": 9,
+     "views": 811,
+     "likes": 10,
      "comments": 0
     },
     {
@@ -40,7 +40,7 @@
      "thumb": "https://i.ytimg.com/vi/tWV_oAzwlFY/maxresdefault.jpg",
      "seconds": 89,
      "short": true,
-     "views": 1285,
+     "views": 1287,
      "likes": 20,
      "comments": 0
     },
@@ -51,7 +51,7 @@
      "thumb": "https://i.ytimg.com/vi/bFzFm-Ka48A/maxresdefault.jpg",
      "seconds": 93,
      "short": true,
-     "views": 1433,
+     "views": 1435,
      "likes": 10,
      "comments": 0
     },
@@ -62,7 +62,7 @@
      "thumb": "https://i.ytimg.com/vi/IxczxWFSKA8/maxresdefault.jpg",
      "seconds": 91,
      "short": true,
-     "views": 1175,
+     "views": 1180,
      "likes": 10,
      "comments": 0
     },
@@ -95,7 +95,7 @@
      "thumb": "https://i.ytimg.com/vi/qCOVuSj8wgg/maxresdefault.jpg",
      "seconds": 63,
      "short": true,
-     "views": 1357,
+     "views": 1358,
      "likes": 4,
      "comments": 0
     },
@@ -106,7 +106,7 @@
      "thumb": "https://i.ytimg.com/vi/XZn9goSWzaQ/sddefault.jpg",
      "seconds": 630,
      "short": false,
-     "views": 364,
+     "views": 367,
      "likes": 2,
      "comments": 4
     }
@@ -157,17 +157,28 @@
    "started": "2022-12-16T08:38:25.853753Z",
    "avatar": "https://yt3.ggpht.com/YLyCZpaqImpUqiok2AtbHBOs8i5QoR9SWKC0InCURlir0qFFcWBOJ-GgfAhT54F66W7JohUH4A=s800-c-k-c0x00ffffff-no-rj",
    "banner": "https://yt3.googleusercontent.com/Dx8DcQtmxOLtv9p1_PG_gy5mnaMzttsXvwFGf8mAG3MIOGTlTPldBsdINN4VcsvRB8ivPi6yEA",
-   "subs": 68,
+   "subs": 67,
    "subs_hidden": false,
-   "views": 37883,
-   "videos": 131,
+   "views": 37954,
+   "videos": 132,
    "sampled": 50,
    "avg_views": 342,
    "uploads_30d": 50,
-   "views_30d_uploads": 17111,
+   "views_30d_uploads": 17102,
    "shorts": 50,
    "longs": 0,
    "latest": [
+    {
+     "id": "CjXjrS8vaFo",
+     "title": "The psychology of people who hate small talk",
+     "published": "2026-12-25T18:00:36Z",
+     "thumb": "https://i.ytimg.com/vi/CjXjrS8vaFo/maxresdefault.jpg",
+     "seconds": 70,
+     "short": true,
+     "views": 105,
+     "likes": 4,
+     "comments": 0
+    },
     {
      "id": "WTxNElA0REM",
      "title": "The psychology of people who talk to their dog like a baby",
@@ -175,7 +186,7 @@
      "thumb": "https://i.ytimg.com/vi/WTxNElA0REM/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 112,
+     "views": 114,
      "likes": 2,
      "comments": 0
     },
@@ -186,8 +197,8 @@
      "thumb": "https://i.ytimg.com/vi/GlAPP3xyK3c/maxresdefault.jpg",
      "seconds": 71,
      "short": true,
-     "views": 482,
-     "likes": 9,
+     "views": 494,
+     "likes": 11,
      "comments": 0
     },
     {
@@ -197,7 +208,7 @@
      "thumb": "https://i.ytimg.com/vi/3kicecWjaPw/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 408,
+     "views": 409,
      "likes": 13,
      "comments": 0
     },
@@ -219,7 +230,7 @@
      "thumb": "https://i.ytimg.com/vi/ohzKlFb5fuw/maxresdefault.jpg",
      "seconds": 69,
      "short": true,
-     "views": 416,
+     "views": 418,
      "likes": 12,
      "comments": 0
     },
@@ -243,17 +254,6 @@
      "short": true,
      "views": 95,
      "likes": 1,
-     "comments": 0
-    },
-    {
-     "id": "bcC4ftzjEhg",
-     "title": "Why your brain forgets what you photographed",
-     "published": "2026-12-21T18:00:18Z",
-     "thumb": "https://i.ytimg.com/vi/bcC4ftzjEhg/maxresdefault.jpg",
-     "seconds": 74,
-     "short": true,
-     "views": 61,
-     "likes": 2,
      "comments": 0
     }
    ],
@@ -308,9 +308,9 @@
    "views": 16888,
    "videos": 20,
    "sampled": 20,
-   "avg_views": 900,
+   "avg_views": 906,
    "uploads_30d": 20,
-   "views_30d_uploads": 17997,
+   "views_30d_uploads": 18113,
    "shorts": 20,
    "longs": 0,
    "latest": [
@@ -321,7 +321,7 @@
      "thumb": "https://i.ytimg.com/vi/rP14WNhvfHo/maxresdefault.jpg",
      "seconds": 31,
      "short": true,
-     "views": 1097,
+     "views": 1169,
      "likes": 12,
      "comments": 0
     },
@@ -332,7 +332,7 @@
      "thumb": "https://i.ytimg.com/vi/SnPcZUnZ5wY/maxresdefault.jpg",
      "seconds": 170,
      "short": true,
-     "views": 9,
+     "views": 52,
      "likes": 1,
      "comments": 0
     },
