@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:28:04Z",
+ "updated": "2026-12-26T20:56:38Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -16,9 +16,9 @@
    "views": 63463,
    "videos": 92,
    "sampled": 50,
-   "avg_views": 857,
+   "avg_views": 866,
    "uploads_30d": 32,
-   "views_30d_uploads": 30287,
+   "views_30d_uploads": 30705,
    "shorts": 47,
    "longs": 3,
    "latest": [
@@ -29,8 +29,8 @@
      "thumb": "https://i.ytimg.com/vi/1HsvHYP00UU/maxresdefault.jpg",
      "seconds": 89,
      "short": true,
-     "views": 796,
-     "likes": 12,
+     "views": 1160,
+     "likes": 13,
      "comments": 0
     },
     {
@@ -40,7 +40,7 @@
      "thumb": "https://i.ytimg.com/vi/mGa79pZVafM/maxresdefault.jpg",
      "seconds": 83,
      "short": true,
-     "views": 961,
+     "views": 963,
      "likes": 11,
      "comments": 0
     },
@@ -51,7 +51,7 @@
      "thumb": "https://i.ytimg.com/vi/tWV_oAzwlFY/maxresdefault.jpg",
      "seconds": 89,
      "short": true,
-     "views": 1294,
+     "views": 1306,
      "likes": 20,
      "comments": 0
     },
@@ -62,7 +62,7 @@
      "thumb": "https://i.ytimg.com/vi/bFzFm-Ka48A/maxresdefault.jpg",
      "seconds": 93,
      "short": true,
-     "views": 1442,
+     "views": 1455,
      "likes": 10,
      "comments": 0
     },
@@ -73,7 +73,7 @@
      "thumb": "https://i.ytimg.com/vi/IxczxWFSKA8/maxresdefault.jpg",
      "seconds": 91,
      "short": true,
-     "views": 1199,
+     "views": 1201,
      "likes": 9,
      "comments": 0
     },
@@ -95,7 +95,7 @@
      "thumb": "https://i.ytimg.com/vi/MLhk-m3GoBE/maxresdefault.jpg",
      "seconds": 65,
      "short": true,
-     "views": 1209,
+     "views": 1212,
      "likes": 14,
      "comments": 0
     },
@@ -106,7 +106,7 @@
      "thumb": "https://i.ytimg.com/vi/qCOVuSj8wgg/maxresdefault.jpg",
      "seconds": 63,
      "short": true,
-     "views": 1358,
+     "views": 1363,
      "likes": 4,
      "comments": 0
     }
@@ -141,7 +141,7 @@
      "thumb": "https://i.ytimg.com/vi/K2fzLl0Q7iM/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 1536,
+     "views": 1541,
      "likes": 13,
      "comments": 0
     }
@@ -159,15 +159,26 @@
    "banner": "https://yt3.googleusercontent.com/Dx8DcQtmxOLtv9p1_PG_gy5mnaMzttsXvwFGf8mAG3MIOGTlTPldBsdINN4VcsvRB8ivPi6yEA",
    "subs": 68,
    "subs_hidden": false,
-   "views": 38249,
-   "videos": 134,
+   "views": 38548,
+   "videos": 135,
    "sampled": 50,
-   "avg_views": 322,
+   "avg_views": 303,
    "uploads_30d": 50,
-   "views_30d_uploads": 16093,
+   "views_30d_uploads": 15141,
    "shorts": 50,
    "longs": 0,
    "latest": [
+    {
+     "id": "bHTdpzSjpWA",
+     "title": "Why your brain isn't sure you locked the door",
+     "published": "2026-12-26T18:00:09Z",
+     "thumb": "https://i.ytimg.com/vi/bHTdpzSjpWA/maxresdefault.jpg",
+     "seconds": 75,
+     "short": true,
+     "views": 0,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "hwaUy1O0-FA",
      "title": "The psychology of people who love spicy food",
@@ -175,7 +186,7 @@
      "thumb": "https://i.ytimg.com/vi/hwaUy1O0-FA/maxresdefault.jpg",
      "seconds": 71,
      "short": true,
-     "views": 20,
+     "views": 21,
      "likes": 2,
      "comments": 0
     },
@@ -186,7 +197,7 @@
      "thumb": "https://i.ytimg.com/vi/y8AxQD0TtgM/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 360,
+     "views": 392,
      "likes": 11,
      "comments": 1
     },
@@ -197,8 +208,8 @@
      "thumb": "https://i.ytimg.com/vi/CjXjrS8vaFo/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 447,
-     "likes": 12,
+     "views": 472,
+     "likes": 13,
      "comments": 0
     },
     {
@@ -208,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/WTxNElA0REM/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 156,
+     "views": 165,
      "likes": 3,
      "comments": 0
     },
@@ -243,17 +254,6 @@
      "short": true,
      "views": 43,
      "likes": 1,
-     "comments": 0
-    },
-    {
-     "id": "ohzKlFb5fuw",
-     "title": "The psychology of people who swear when they get hurt",
-     "published": "2026-12-22T18:00:32Z",
-     "thumb": "https://i.ytimg.com/vi/ohzKlFb5fuw/maxresdefault.jpg",
-     "seconds": 69,
-     "short": true,
-     "views": 418,
-     "likes": 12,
      "comments": 0
     }
    ],
@@ -308,9 +308,9 @@
    "views": 18149,
    "videos": 20,
    "sampled": 20,
-   "avg_views": 908,
+   "avg_views": 909,
    "uploads_30d": 20,
-   "views_30d_uploads": 18163,
+   "views_30d_uploads": 18178,
    "shorts": 20,
    "longs": 0,
    "latest": [
@@ -321,7 +321,7 @@
      "thumb": "https://i.ytimg.com/vi/rP14WNhvfHo/maxresdefault.jpg",
      "seconds": 31,
      "short": true,
-     "views": 1173,
+     "views": 1169,
      "likes": 12,
      "comments": 0
     },
@@ -332,7 +332,7 @@
      "thumb": "https://i.ytimg.com/vi/SnPcZUnZ5wY/maxresdefault.jpg",
      "seconds": 170,
      "short": true,
-     "views": 97,
+     "views": 117,
      "likes": 1,
      "comments": 0
     },
