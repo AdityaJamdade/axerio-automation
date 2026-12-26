@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:00:21Z",
+ "updated": "2026-12-26T03:05:40Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -13,12 +13,12 @@
    "banner": "https://yt3.googleusercontent.com/Tnc9qNEYbCS_S96ht11OTjRCYKLmX1M4SKt3ehYxWopIjUI0CXPZCYYcsEvxAUXkkU8UlZLEEw",
    "subs": 72,
    "subs_hidden": false,
-   "views": 62461,
+   "views": 63305,
    "videos": 91,
    "sampled": 50,
    "avg_views": 838,
    "uploads_30d": 31,
-   "views_30d_uploads": 29305,
+   "views_30d_uploads": 29311,
    "shorts": 47,
    "longs": 3,
    "latest": [
@@ -29,8 +29,8 @@
      "thumb": "https://i.ytimg.com/vi/mGa79pZVafM/maxresdefault.jpg",
      "seconds": 83,
      "short": true,
-     "views": 811,
-     "likes": 10,
+     "views": 816,
+     "likes": 11,
      "comments": 0
     },
     {
@@ -51,7 +51,7 @@
      "thumb": "https://i.ytimg.com/vi/bFzFm-Ka48A/maxresdefault.jpg",
      "seconds": 93,
      "short": true,
-     "views": 1435,
+     "views": 1436,
      "likes": 10,
      "comments": 0
     },
@@ -160,14 +160,25 @@
    "subs": 67,
    "subs_hidden": false,
    "views": 37954,
-   "videos": 132,
+   "videos": 133,
    "sampled": 50,
-   "avg_views": 342,
+   "avg_views": 328,
    "uploads_30d": 50,
-   "views_30d_uploads": 17102,
+   "views_30d_uploads": 16417,
    "shorts": 50,
    "longs": 0,
    "latest": [
+    {
+     "id": "y8AxQD0TtgM",
+     "title": "Why you can feel lonely in a full room at Christmas",
+     "published": "2026-12-26T01:00:12Z",
+     "thumb": "https://i.ytimg.com/vi/y8AxQD0TtgM/maxresdefault.jpg",
+     "seconds": 75,
+     "short": true,
+     "views": 26,
+     "likes": 2,
+     "comments": 0
+    },
     {
      "id": "CjXjrS8vaFo",
      "title": "The psychology of people who hate small talk",
@@ -175,8 +186,8 @@
      "thumb": "https://i.ytimg.com/vi/CjXjrS8vaFo/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 105,
-     "likes": 4,
+     "views": 216,
+     "likes": 7,
      "comments": 0
     },
     {
@@ -186,7 +197,7 @@
      "thumb": "https://i.ytimg.com/vi/WTxNElA0REM/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 114,
+     "views": 119,
      "likes": 2,
      "comments": 0
     },
@@ -197,8 +208,8 @@
      "thumb": "https://i.ytimg.com/vi/GlAPP3xyK3c/maxresdefault.jpg",
      "seconds": 71,
      "short": true,
-     "views": 494,
-     "likes": 11,
+     "views": 503,
+     "likes": 10,
      "comments": 0
     },
     {
@@ -243,17 +254,6 @@
      "short": true,
      "views": 229,
      "likes": 9,
-     "comments": 0
-    },
-    {
-     "id": "7u7m_X0ABGk",
-     "title": "Why you feel like you'll never get over it",
-     "published": "2026-12-22T01:00:18Z",
-     "thumb": "https://i.ytimg.com/vi/7u7m_X0ABGk/maxresdefault.jpg",
-     "seconds": 73,
-     "short": true,
-     "views": 95,
-     "likes": 1,
      "comments": 0
     }
    ],
@@ -310,7 +310,7 @@
    "sampled": 20,
    "avg_views": 906,
    "uploads_30d": 20,
-   "views_30d_uploads": 18113,
+   "views_30d_uploads": 18122,
    "shorts": 20,
    "longs": 0,
    "latest": [
@@ -321,7 +321,7 @@
      "thumb": "https://i.ytimg.com/vi/rP14WNhvfHo/maxresdefault.jpg",
      "seconds": 31,
      "short": true,
-     "views": 1169,
+     "views": 1170,
      "likes": 12,
      "comments": 0
     },
@@ -332,7 +332,7 @@
      "thumb": "https://i.ytimg.com/vi/SnPcZUnZ5wY/maxresdefault.jpg",
      "seconds": 170,
      "short": true,
-     "views": 52,
+     "views": 60,
      "likes": 1,
      "comments": 0
     },
