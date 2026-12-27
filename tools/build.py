@@ -197,7 +197,10 @@ def duration(sec):
 # ---------- shared bits ----------
 
 def contact_lines():
-    rows = [("Business name", e(S["legal_name"])),
+    rows = [("Business name", e(S["legal_name"]))]
+    if S.get("owner_name"):
+        rows.append(("Run by", e(S["owner_name"]) + ", an individual"))
+    rows += [
             ("Email", f'<a href="mailto:{e(S["email"])}">{e(S["email"])}</a>')]
     if S.get("phone"):
         rows.append(("Phone", f'<a href="tel:{e(S["phone"])}">{e(S["phone"])}</a>'))
@@ -209,12 +212,13 @@ def contact_lines():
 
 
 def grievance():
-    who = e(S["grievance_officer"]) + ", " if S.get("grievance_officer") else ""
+    name = S.get("grievance_officer") or S.get("owner_name")
+    who = e(name) + ", " if name else ""
     return f'{who}Grievance Officer, {e(S["legal_name"])}, <a href="mailto:{e(S["email"])}">{e(S["email"])}</a>'
 
 
 def item_state(it):
-    if it["status"] == "soon" and (it.get("razorpay") or it.get("gumroad")):
+    if it["status"] == "soon" and it.get("gumroad"):
         return "live"
     return it["status"]
 
@@ -364,7 +368,7 @@ def home_body():
     <ol class="steps">
       <li><h3>Check the numbers</h3><p>Every channel page shows its YouTube numbers, so you know what you're buying into.</p></li>
       <li><h3>Pick a channel</h3><p>Each blueprint covers one channel's niche, language and format.</p></li>
-      <li><h3>Pay</h3><p>Razorpay in India (UPI, cards, netbanking) or Gumroad everywhere else.</p></li>
+      <li><h3>Pay</h3><p>Through Gumroad: UPI in India, cards and other local ways to pay elsewhere.</p></li>
       <li><h3>Get the blueprint</h3><p>Delivered digitally to your email. <a href="/refunds/">Refund terms</a> are clear before you pay.</p></li>
     </ol>
   </div>
@@ -447,12 +451,7 @@ def buy_buttons(it):
     if st == "apply":
         return button("Apply", "/contact/?want=" + it["id"], "b")
     if st == "live":
-        rz, gr = it.get("razorpay"), it.get("gumroad")
-        act = (button("Pay with UPI or card", rz, "a", ' data-r="in" rel="noopener"') if rz
-               else '<span class="btn btn--off" data-r="in" aria-disabled="true">Opens soon in India</span>')
-        act += (button("Buy now", gr, "a", ' data-r="intl" rel="noopener"') if gr
-                else '<span class="btn btn--off" data-r="intl" aria-disabled="true">Opens soon outside India</span>')
-        return act
+        return button("Buy now", it["gumroad"], "a", ' rel="noopener"')
     return ('<span class="btn btn--off" aria-disabled="true">Opens soon</span>'
             + button("Tell me when it opens", "/contact/?want=" + it["id"], "ghost"))
 
@@ -519,7 +518,7 @@ def shop_body():
   <div class="wrap shop">{''.join(arts)}
     <aside class="paynote">
       <h2>How payment works</h2>
-      <p>In India you pay through Razorpay: UPI, cards or netbanking. Everywhere else you pay through Gumroad, which acts as the seller and handles sales tax. We never see your card or UPI details.</p>
+      <p>You pay through Gumroad, which sells to you on our behalf, adds any tax due where you live, and emails your download straight away. In India you can pay by UPI; elsewhere by card or your country's usual way to pay. We never see your card or UPI details.</p>
       <p>Custom work is paid by invoice after we send a written quote.</p>
     </aside>
   </div>
@@ -666,16 +665,11 @@ def main():
         f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>',
         encoding="utf-8")
 
-    for k, why in [("address", "Razorpay needs a full business address on the Contact page."),
-                   ("phone", "Razorpay needs a phone number on the Contact page."),
-                   ("grievance_officer", "India's DPDP rules expect a named contact for privacy complaints.")]:
-        if not S.get(k):
-            WARN.append(f"site.{k} is empty. {why}")
     for a in ACCOUNTS:
         if a.get("youtube") and not stat(a):
             WARN.append(f'No live numbers for "{a["id"]}" yet. Run tools/fetch_stats.py (needs YOUTUBE_API_KEY).')
     for it in ITEMS:
-        if it["status"] == "soon" and not (it.get("razorpay") or it.get("gumroad")):
+        if it["status"] == "soon" and not it.get("gumroad"):
             WARN.append(f'"{it["id"]}" has no payment link yet, so it shows "Opens soon".')
     print(f"Built {len(slugs)} pages + 404 into {OUT.relative_to(ROOT)}/ (assets v{VER})")
     for w in WARN:

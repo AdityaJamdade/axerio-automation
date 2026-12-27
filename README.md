@@ -63,6 +63,6 @@ Razorpay checks the website for these pages, all linked in the footer: About us,
 
 - [ ] Fill `site.address` (full address), `site.phone` and `site.grievance_officer` in `data.json`.
 - [ ] Set `site.legal_name` to the name on your PAN/GST registration if "Axerio Automation" isn't registered.
-- [ ] Make sure `hello@axerioautomation.com` receives mail (the old site used `phase-one@`). Change `site.email` if needed.
+- [ ] Make sure `axerioautomation@gmail.com` receives mail (the old site used `phase-one@`). Change `site.email` if needed.
 - [ ] Optional: add `site.whatsapp` (country code + number, digits only, e.g. `919800000000`) to get a WhatsApp button on the contact form.
 - [ ] Have a CA or lawyer read the policy pages once. They were written for this business but not by a lawyer.
