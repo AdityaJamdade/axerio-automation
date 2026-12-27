@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:53:35Z",
+ "updated": "2026-12-27T07:05:03Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -13,12 +13,12 @@
    "banner": "https://yt3.googleusercontent.com/Tnc9qNEYbCS_S96ht11OTjRCYKLmX1M4SKt3ehYxWopIjUI0CXPZCYYcsEvxAUXkkU8UlZLEEw",
    "subs": 72,
    "subs_hidden": false,
-   "views": 63463,
+   "views": 64809,
    "videos": 92,
    "sampled": 50,
    "avg_views": 868,
    "uploads_30d": 32,
-   "views_30d_uploads": 30807,
+   "views_30d_uploads": 30811,
    "shorts": 47,
    "longs": 3,
    "latest": [
@@ -29,7 +29,7 @@
      "thumb": "https://i.ytimg.com/vi/1HsvHYP00UU/maxresdefault.jpg",
      "seconds": 89,
      "short": true,
-     "views": 1258,
+     "views": 1262,
      "likes": 13,
      "comments": 0
     },
@@ -160,14 +160,25 @@
    "subs": 68,
    "subs_hidden": false,
    "views": 38548,
-   "videos": 135,
+   "videos": 136,
    "sampled": 50,
-   "avg_views": 304,
+   "avg_views": 293,
    "uploads_30d": 50,
-   "views_30d_uploads": 15209,
+   "views_30d_uploads": 14656,
    "shorts": 50,
    "longs": 0,
    "latest": [
+    {
+     "id": "ERrdJ_qFvsg",
+     "title": "Why you feel like you can't just sit and do nothing",
+     "published": "2026-12-27T01:00:26Z",
+     "thumb": "https://i.ytimg.com/vi/ERrdJ_qFvsg/maxresdefault.jpg",
+     "seconds": 74,
+     "short": true,
+     "views": 36,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "bHTdpzSjpWA",
      "title": "Why your brain isn't sure you locked the door",
@@ -175,7 +186,7 @@
      "thumb": "https://i.ytimg.com/vi/bHTdpzSjpWA/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 32,
+     "views": 50,
      "likes": 0,
      "comments": 0
     },
@@ -186,7 +197,7 @@
      "thumb": "https://i.ytimg.com/vi/hwaUy1O0-FA/maxresdefault.jpg",
      "seconds": 71,
      "short": true,
-     "views": 23,
+     "views": 25,
      "likes": 2,
      "comments": 0
     },
@@ -197,7 +208,7 @@
      "thumb": "https://i.ytimg.com/vi/y8AxQD0TtgM/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 399,
+     "views": 405,
      "likes": 11,
      "comments": 1
     },
@@ -208,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/CjXjrS8vaFo/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 492,
+     "views": 510,
      "likes": 13,
      "comments": 0
     },
@@ -219,8 +230,8 @@
      "thumb": "https://i.ytimg.com/vi/WTxNElA0REM/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 171,
-     "likes": 3,
+     "views": 178,
+     "likes": 4,
      "comments": 0
     },
     {
@@ -243,17 +254,6 @@
      "short": true,
      "views": 410,
      "likes": 13,
-     "comments": 0
-    },
-    {
-     "id": "bvAF16CqfYI",
-     "title": "Why you can eat dessert after you were \"full\"",
-     "published": "2026-12-23T01:00:01Z",
-     "thumb": "https://i.ytimg.com/vi/bvAF16CqfYI/maxresdefault.jpg",
-     "seconds": 73,
-     "short": true,
-     "views": 43,
-     "likes": 1,
      "comments": 0
     }
    ],
@@ -303,14 +303,14 @@
    "started": "2026-12-10T06:20:59.932006Z",
    "avatar": "https://yt3.ggpht.com/mABAMsx9cEWM-311n1TRcuSN0d0vh3GN22RnuNBiiNlMr9Ov4iA9yP_jpp5X3mK3WUVGVcsCtVQ=s800-c-k-c0x00ffffff-no-rj",
    "banner": "https://yt3.googleusercontent.com/zojxHV7zn0aIPq2Iy442jHToVemwcK2ZGss3rexSdOsLmGoI1yCWb92rZaRK3cYTFzTZKXH8",
-   "subs": 7,
+   "subs": 8,
    "subs_hidden": false,
-   "views": 18149,
+   "views": 18181,
    "videos": 22,
    "sampled": 22,
-   "avg_views": 840,
+   "avg_views": 862,
    "uploads_30d": 22,
-   "views_30d_uploads": 18487,
+   "views_30d_uploads": 18965,
    "shorts": 22,
    "longs": 0,
    "latest": [
@@ -321,8 +321,8 @@
      "thumb": "https://i.ytimg.com/vi/v4QT7xdeXUE/maxresdefault.jpg",
      "seconds": 39,
      "short": true,
-     "views": 40,
-     "likes": 1,
+     "views": 387,
+     "likes": 3,
      "comments": 0
     },
     {
@@ -332,8 +332,8 @@
      "thumb": "https://i.ytimg.com/vi/LDcm0jTsuR0/maxresdefault.jpg",
      "seconds": 37,
      "short": true,
-     "views": 264,
-     "likes": 2,
+     "views": 392,
+     "likes": 3,
      "comments": 0
     },
     {
@@ -354,7 +354,7 @@
      "thumb": "https://i.ytimg.com/vi/SnPcZUnZ5wY/maxresdefault.jpg",
      "seconds": 170,
      "short": true,
-     "views": 121,
+     "views": 124,
      "likes": 1,
      "comments": 0
     },
