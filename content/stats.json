@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:56:38Z",
+ "updated": "2026-12-27T00:53:35Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -16,9 +16,9 @@
    "views": 63463,
    "videos": 92,
    "sampled": 50,
-   "avg_views": 866,
+   "avg_views": 868,
    "uploads_30d": 32,
-   "views_30d_uploads": 30705,
+   "views_30d_uploads": 30807,
    "shorts": 47,
    "longs": 3,
    "latest": [
@@ -29,7 +29,7 @@
      "thumb": "https://i.ytimg.com/vi/1HsvHYP00UU/maxresdefault.jpg",
      "seconds": 89,
      "short": true,
-     "views": 1160,
+     "views": 1258,
      "likes": 13,
      "comments": 0
     },
@@ -84,7 +84,7 @@
      "thumb": "https://i.ytimg.com/vi/PyKQnP2o7fM/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 1322,
+     "views": 1324,
      "likes": 19,
      "comments": 0
     },
@@ -162,9 +162,9 @@
    "views": 38548,
    "videos": 135,
    "sampled": 50,
-   "avg_views": 303,
+   "avg_views": 304,
    "uploads_30d": 50,
-   "views_30d_uploads": 15141,
+   "views_30d_uploads": 15209,
    "shorts": 50,
    "longs": 0,
    "latest": [
@@ -175,7 +175,7 @@
      "thumb": "https://i.ytimg.com/vi/bHTdpzSjpWA/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 0,
+     "views": 32,
      "likes": 0,
      "comments": 0
     },
@@ -186,7 +186,7 @@
      "thumb": "https://i.ytimg.com/vi/hwaUy1O0-FA/maxresdefault.jpg",
      "seconds": 71,
      "short": true,
-     "views": 21,
+     "views": 23,
      "likes": 2,
      "comments": 0
     },
@@ -197,7 +197,7 @@
      "thumb": "https://i.ytimg.com/vi/y8AxQD0TtgM/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 392,
+     "views": 399,
      "likes": 11,
      "comments": 1
     },
@@ -208,7 +208,7 @@
      "thumb": "https://i.ytimg.com/vi/CjXjrS8vaFo/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 472,
+     "views": 492,
      "likes": 13,
      "comments": 0
     },
@@ -219,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/WTxNElA0REM/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 165,
+     "views": 171,
      "likes": 3,
      "comments": 0
     },
@@ -241,7 +241,7 @@
      "thumb": "https://i.ytimg.com/vi/3kicecWjaPw/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 409,
+     "views": 410,
      "likes": 13,
      "comments": 0
     },
@@ -306,14 +306,36 @@
    "subs": 7,
    "subs_hidden": false,
    "views": 18149,
-   "videos": 20,
-   "sampled": 20,
-   "avg_views": 909,
-   "uploads_30d": 20,
-   "views_30d_uploads": 18178,
-   "shorts": 20,
+   "videos": 22,
+   "sampled": 22,
+   "avg_views": 840,
+   "uploads_30d": 22,
+   "views_30d_uploads": 18487,
+   "shorts": 22,
    "longs": 0,
    "latest": [
+    {
+     "id": "v4QT7xdeXUE",
+     "title": "Watching the delivery map be like",
+     "published": "2026-12-27T00:00:02Z",
+     "thumb": "https://i.ytimg.com/vi/v4QT7xdeXUE/maxresdefault.jpg",
+     "seconds": 39,
+     "short": true,
+     "views": 40,
+     "likes": 1,
+     "comments": 0
+    },
+    {
+     "id": "LDcm0jTsuR0",
+     "title": "Wrote my name on the milk. It's mine now.",
+     "published": "2026-12-26T21:00:36Z",
+     "thumb": "https://i.ytimg.com/vi/LDcm0jTsuR0/maxresdefault.jpg",
+     "seconds": 37,
+     "short": true,
+     "views": 264,
+     "likes": 2,
+     "comments": 0
+    },
     {
      "id": "rP14WNhvfHo",
      "title": "When the delivery guy asks \"which left?\"",
@@ -332,7 +354,7 @@
      "thumb": "https://i.ytimg.com/vi/SnPcZUnZ5wY/maxresdefault.jpg",
      "seconds": 170,
      "short": true,
-     "views": 117,
+     "views": 121,
      "likes": 1,
      "comments": 0
     },
@@ -379,28 +401,6 @@
      "views": 737,
      "likes": 4,
      "comments": 2
-    },
-    {
-     "id": "7iO2VQHbt6Y",
-     "title": "When the food knows the address",
-     "published": "2026-12-21T14:00:16Z",
-     "thumb": "https://i.ytimg.com/vi/7iO2VQHbt6Y/maxresdefault.jpg",
-     "seconds": 37,
-     "short": true,
-     "views": 759,
-     "likes": 7,
-     "comments": 0
-    },
-    {
-     "id": "67KrZBmzNKU",
-     "title": "When the neighbour knocks at 9pm 😶",
-     "published": "2026-12-21T11:00:10Z",
-     "thumb": "https://i.ytimg.com/vi/67KrZBmzNKU/maxresdefault.jpg",
-     "seconds": 138,
-     "short": true,
-     "views": 95,
-     "likes": 3,
-     "comments": 1
     }
    ],
    "top": [
