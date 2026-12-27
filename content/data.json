@@ -50,19 +50,20 @@
       "blueprint": {
         "name": "The Maine Kar Diya blueprint",
         "status": "soon",
-        "price_in": "",
-        "price_intl": "",
+        "price_in": "$22",
+        "price_intl": "$22",
         "razorpay": "",
         "gumroad": "",
-        "pitch": "The complete system behind a Hindi animated family-comedy channel: the cast, the joke rules, the voices, the animation checks and the publishing routine, ready to run on your own channel.",
+        "pitch": "The method behind a Hindi animated family-comedy channel: how ideas are found, how scripts are written and reviewed, how voices and pictures are checked, and how results turn into rules. You build your own cast; ours stays ours.",
         "for": "Creators who want to start a Hindi or Hinglish animated comedy channel without working the format out from zero.",
         "includes": [
-          "Cast bible template, with our six characters as the worked example",
-          "Script rules for 45 to 75 second Shorts and 8 to 10 minute episodes, with examples",
-          "Voice setup: model, language and settings that keep every character's voice consistent",
-          "Visual checklist that catches the animation faults viewers notice",
-          "Title, description, tag and thumbnail formulas in Roman Hinglish",
-          "Upload settings, posting schedule and the Instagram Reels version"
+          "The core guide: 16 chapters on the whole system, from finding an idea to learning from the numbers",
+          "12 prompts, one for each stage, with blanks to fill in",
+          "8 templates, including the settings file, an idea scorecard and a daily scoreboard",
+          "Format pack for the animated family sketch: writing rules, three real scripts before and after review, voice settings and a visual style guide",
+          "Thirty starting points for episodes of your own",
+          "A dated page of the channel's real numbers",
+          "Everything as PDF, plus plain-text copies to search or paste into an AI assistant"
         ]
       },
       "avatar": "/assets/img/channels/maine-kar-diya.png"
@@ -95,19 +96,20 @@
       "blueprint": {
         "name": "The Turns Out You're Fine blueprint",
         "status": "soon",
-        "price_in": "",
-        "price_intl": "",
+        "price_in": "$12",
+        "price_intl": "$12",
         "razorpay": "",
         "gumroad": "",
-        "pitch": "The system behind a faceless psychology explainer channel: research-backed topics, a script format that lands in under a minute, a fixed stickman look, and a scheduler that posts two to three Shorts a day.",
+        "pitch": "The method behind a faceless psychology explainer channel: a real study behind every video, a script shape that holds for about eighty seconds, careful wording, and a figure style anyone can draw.",
         "for": "Creators who want a faceless English explainer channel that runs on research and a repeatable format.",
         "includes": [
-          "Topic engine: recurring series formats and how to find the study behind each video",
-          "Script template that turns one study into a 45-second Short",
-          "Stickman style guide: palette, fonts and layouts",
-          "AI narration setup and disclosure wording",
-          "Scheduler setup for two to three Shorts a day on YouTube and Instagram",
-          "Title and thumbnail formulas, plus the long-video plan"
+          "The core guide: 16 chapters on the whole system, from finding an idea to learning from the numbers",
+          "12 prompts, one for each stage, with blanks to fill in",
+          "8 templates, including the settings file, an idea scorecard and a daily scoreboard",
+          "Format pack for the drawn psychology explainer: writing rules, three real scripts before and after review, narrator casting and settings, and a figure style guide",
+          "Thirty starter topics, each with what to look up",
+          "A dated page of the channel's real numbers",
+          "Everything as PDF, plus plain-text copies to search or paste into an AI assistant"
         ]
       },
       "avatar": "/assets/img/channels/turns-out-youre-fine.png"
@@ -136,20 +138,20 @@
       "blueprint": {
         "name": "The Teo, Priya & Bash blueprint",
         "status": "soon",
-        "price_in": "",
-        "price_intl": "",
+        "price_in": "$17",
+        "price_intl": "$17",
         "razorpay": "",
         "gumroad": "",
-        "pitch": "The studio behind an animated sitcom that makes itself: from the idea to the scheduled upload, with you approving the idea, the script and the final video from your phone.",
-        "for": "Creators who want to run an animated comedy series on a schedule without animating every frame by hand.",
+        "pitch": "The method behind a three-flatmate animated sitcom: a cast of three who never agree, scenes where nobody tries to be funny, voices and laughs, and a picture style that works when people mostly stand and talk.",
+        "for": "Creators who want to run an animated sitcom on a schedule, with a small cast and a picture style simple enough to keep up.",
         "includes": [
-          "Idea and script stage: writers draft, a punch-up pass sharpens the jokes, and a cold read catches lines that don't land",
-          "A separate AI voice for every character",
-          "Blocking: who stands where, poses, props and shots, worked out from the script",
-          "Animation assembled in code, with captions and a laugh track",
-          "An automatic quality check of the finished video, plus your approval before anything goes out",
-          "One render, two formats (a 16:9 episode and a 9:16 Short), with thumbnail, title, description and scheduled upload",
-          "A daily scoreboard (views, % viewed, swipe-away rate) that feeds back into what gets made next"
+          "The core guide: 16 chapters on the whole system, from finding an idea to learning from the numbers",
+          "12 prompts, one for each stage, with blanks to fill in",
+          "8 templates, including the settings file, an idea scorecard and a daily scoreboard",
+          "Format pack for the three-flatmate sitcom: the cast triangle, ten writing rules, three real scripts with what the numbers said, voice and laugh setup, and a visual style guide",
+          "Thirty starter ideas",
+          "A dated page of the channel's real numbers",
+          "Everything as PDF, plus plain-text copies to search or paste into an AI assistant"
         ]
       }
     },
@@ -206,5 +208,22 @@
     "onboarding.html": "/contact/",
     "mobplot/index.html": "/",
     "prompt/index.html": "/"
-  }
+  },
+  "bundles": [
+    {
+      "id": "all-blueprints",
+      "name": "All three blueprints",
+      "status": "soon",
+      "price": "$37",
+      "razorpay": "",
+      "gumroad": "",
+      "accounts": [
+        "maine-kar-diya",
+        "turns-out-youre-fine",
+        "teo-priya-and-bash"
+      ],
+      "pitch": "Every system behind our channels in one download, for less than buying them one by one.",
+      "_note": "List the channels in accounts. The full price and the saving are worked out from each blueprint's own price at build time."
+    }
+  ]
 }

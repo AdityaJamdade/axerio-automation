@@ -311,3 +311,16 @@ strong, b { font-weight: 700; }
 @media (prefers-reduced-motion: reduce){.sp{animation:none!important}}
 
 
+
+/* bundle */
+.bundle { border: 2px solid var(--sun); padding: 28px; margin-bottom: 8px; background: linear-gradient(160deg, var(--night-3), var(--night-2)); }
+.bundle .item__head h2 { color: var(--sun); }
+.bundle__price { text-align: right; }
+.bundle__was { display: block; font: 700 .9rem var(--mono); color: var(--pink); margin-top: 6px; }
+.bundle__was s { color: var(--dim); margin-right: 6px; }
+.bundle__list { list-style: none; padding: 0; margin: 16px 0 20px; max-width: 64ch; }
+.bundle__list li { display: flex; justify-content: space-between; gap: 16px; padding: 8px 0; border-bottom: 1px dashed var(--line); }
+.bundle__list span { color: var(--dim); }
+.bp__bundle { margin-top: 14px; font-size: .9rem; color: var(--dim); }
+.bp__bundle a { color: var(--sun); }
+@media (max-width: 640px) { .bundle { padding: 20px; } .bundle__price { text-align: left; } }

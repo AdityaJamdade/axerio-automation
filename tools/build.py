@@ -54,6 +54,39 @@ ITEMS += [i for i in DATA.get("items", []) if i.get("status") != "hidden"
 ITEM = {i["id"]: i for i in ITEMS}
 
 
+def money(p):
+    try:
+        return float(re.sub(r"[^0-9.]", "", p))
+    except ValueError:
+        return None
+
+
+def fmt_money(sym, v):
+    return sym + (f"{v:,.0f}" if v == int(v) else f"{v:,.2f}")
+
+
+def bundle_item(b):
+    parts = [ITEM[a + "-blueprint"] for a in b.get("accounts", []) if a + "-blueprint" in ITEM]
+    if len(parts) < 2:
+        return None
+    sym = re.match(r"\D*", b.get("price", "")).group(0) or "$"
+    singles = [money(p.get("price_intl", "")) for p in parts]
+    price = money(b.get("price", ""))
+    full = sum(singles) if None not in singles else None
+    save = full - price if full is not None and price is not None and full > price else None
+    if b.get("price") and save is None:
+        WARN.append(f"Bundle {b['id']}: price is not below the single prices added up")
+    return {"id": b["id"], "name": b["name"], "desc": b.get("pitch", ""), "status": b.get("status", "soon"),
+            "price_in": b.get("price", ""), "price_intl": b.get("price", ""), "razorpay": b.get("razorpay", ""),
+            "gumroad": b.get("gumroad", ""), "parts": parts, "accounts": [p["account"] for p in parts],
+            "full": fmt_money(sym, full) if full is not None else "",
+            "save": fmt_money(sym, save) if save is not None else "",
+            "pct": round(save / full * 100) if save is not None else 0}
+
+
+BUNDLES = [x for x in (bundle_item(b) for b in DATA.get("bundles", []) if b.get("status") != "hidden") if x]
+
+
 def e(s):
     return html.escape(str(s if s is not None else ""), quote=True)
 
@@ -400,6 +433,7 @@ def channel_body(a):
       <ul class="ticks">{inc}</ul>
       <div class="bp__buy">{price_html(it)}</div>
       <div class="btns">{buy_buttons(it)}</div>
+      {bundle_line(a["id"])}
     </div>
   </div>
 </section>""")
@@ -423,6 +457,27 @@ def buy_buttons(it):
             + button("Tell me when it opens", "/contact/?want=" + it["id"], "ghost"))
 
 
+def bundle_html(b):
+    names = "".join(f'<li><a href="/{e(p["account"])}/">{e(p["name"])}</a> <span>{e(p["price_intl"])}</span></li>'
+                    for p in b["parts"])
+    was = (f'<span class="bundle__was"><s>{e(b["full"])}</s> You save {e(b["save"])} ({b["pct"]}%)</span>'
+           if b["save"] else "")
+    return (f'<article class="item bundle" id="{e(b["id"])}"><div class="item__head"><div><h2>{e(b["name"])}</h2>'
+            f'<p class="item__from">{e(b["desc"])}</p></div><div class="bundle__price">{price_html(b)}{was}</div></div>'
+            f'<ul class="bundle__list">{names}</ul><div class="btns">{buy_buttons(b)}</div>'
+            '<p class="fine">By paying you agree to the <a href="/terms/">terms</a>. '
+            'See <a href="/refunds/">cancellation and refunds</a> and <a href="/delivery/">delivery</a>.</p></article>')
+
+
+def bundle_line(account_id):
+    for b in BUNDLES:
+        if account_id in b["accounts"]:
+            extra = f', and save {e(b["save"])}' if b["save"] else ""
+            return (f'<p class="bp__bundle">Or get <a href="/shop/#{e(b["id"])}">all {len(b["parts"])} blueprints '
+                    f'for {e(b["price_intl"])}</a>{extra}.</p>')
+    return ""
+
+
 def shop_body():
     arts = []
     for it in ITEMS:
@@ -444,17 +499,20 @@ def shop_body():
         arts.append(
             f'<article class="item" id="{e(it["id"])}"{style}><div class="item__head"><div><h2>{e(it["name"])}</h2>{frm}</div>'
             f'{price_html(it)}</div><p>{e(it["desc"])}</p>{inc}{tiers}<div class="btns">{buy_buttons(it)}</div>{legal}</article>')
+    arts = [bundle_html(b) for b in BUNDLES] + arts
     if not arts:
         arts.append('<p class="muted">Nothing is on sale yet.</p>')
+    split = any(i.get("price_in") != i.get("price_intl") for i in ITEMS + BUNDLES)
+    region_toggle = """<div class="region" role="group" aria-label="Show prices for">
+      <button type="button" data-region="in" aria-pressed="true">India, in ₹</button>
+      <button type="button" data-region="intl" aria-pressed="false">Everywhere else, in $</button>
+    </div>"""
     return f"""
 <section class="page-head">
   <div class="wrap">
     <h1>Blueprints and prices</h1>
     <p>Everything we sell, with prices. Each blueprint is the system behind one of <a href="/#channels">our channels</a>.</p>
-    <div class="region" role="group" aria-label="Show prices for">
-      <button type="button" data-region="in" aria-pressed="true">India, in ₹</button>
-      <button type="button" data-region="intl" aria-pressed="false">Everywhere else, in $</button>
-    </div>
+    {region_toggle if split else ""}
   </div>
 </section>
 <section class="sec sec--tight">
