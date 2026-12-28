@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T14:39:55Z",
+ "updated": "2026-12-27T23:58:56Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -11,14 +11,14 @@
    "started": "2026-09-23T06:55:36.237298Z",
    "avatar": "https://yt3.ggpht.com/7LRNuMlbgB5_MpMxVQrkra8pU92B20jOeuhPmPXaSbhiPymoDoMATJmTION2_phTBbEepoGeup4=s800-c-k-c0x00ffffff-no-rj",
    "banner": "https://yt3.googleusercontent.com/Tnc9qNEYbCS_S96ht11OTjRCYKLmX1M4SKt3ehYxWopIjUI0CXPZCYYcsEvxAUXkkU8UlZLEEw",
-   "subs": 72,
+   "subs": 73,
    "subs_hidden": false,
-   "views": 64809,
+   "views": 64872,
    "videos": 92,
    "sampled": 50,
-   "avg_views": 875,
+   "avg_views": 891,
    "uploads_30d": 32,
-   "views_30d_uploads": 31115,
+   "views_30d_uploads": 31907,
    "shorts": 47,
    "longs": 3,
    "latest": [
@@ -29,8 +29,8 @@
      "thumb": "https://i.ytimg.com/vi/wYNfcnI94r4/maxresdefault.jpg",
      "seconds": 95,
      "short": true,
-     "views": 289,
-     "likes": 5,
+     "views": 1053,
+     "likes": 24,
      "comments": 0
     },
     {
@@ -40,7 +40,7 @@
      "thumb": "https://i.ytimg.com/vi/1HsvHYP00UU/maxresdefault.jpg",
      "seconds": 89,
      "short": true,
-     "views": 1269,
+     "views": 1271,
      "likes": 13,
      "comments": 0
     },
@@ -51,7 +51,7 @@
      "thumb": "https://i.ytimg.com/vi/mGa79pZVafM/maxresdefault.jpg",
      "seconds": 83,
      "short": true,
-     "views": 1003,
+     "views": 1007,
      "likes": 12,
      "comments": 0
     },
@@ -62,7 +62,7 @@
      "thumb": "https://i.ytimg.com/vi/tWV_oAzwlFY/maxresdefault.jpg",
      "seconds": 89,
      "short": true,
-     "views": 1319,
+     "views": 1334,
      "likes": 21,
      "comments": 0
     },
@@ -73,7 +73,7 @@
      "thumb": "https://i.ytimg.com/vi/bFzFm-Ka48A/maxresdefault.jpg",
      "seconds": 93,
      "short": true,
-     "views": 1458,
+     "views": 1460,
      "likes": 11,
      "comments": 0
     },
@@ -95,7 +95,7 @@
      "thumb": "https://i.ytimg.com/vi/PyKQnP2o7fM/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 1324,
+     "views": 1325,
      "likes": 19,
      "comments": 0
     },
@@ -159,15 +159,26 @@
    "banner": "https://yt3.googleusercontent.com/Dx8DcQtmxOLtv9p1_PG_gy5mnaMzttsXvwFGf8mAG3MIOGTlTPldBsdINN4VcsvRB8ivPi6yEA",
    "subs": 69,
    "subs_hidden": false,
-   "views": 39140,
-   "videos": 136,
+   "views": 39260,
+   "videos": 137,
    "sampled": 50,
-   "avg_views": 295,
+   "avg_views": 299,
    "uploads_30d": 50,
-   "views_30d_uploads": 14759,
+   "views_30d_uploads": 14951,
    "shorts": 50,
    "longs": 0,
    "latest": [
+    {
+     "id": "XZmdq2HoHcQ",
+     "title": "They trust you more when you blush",
+     "published": "2026-12-27T18:00:23Z",
+     "thumb": "https://i.ytimg.com/vi/XZmdq2HoHcQ/maxresdefault.jpg",
+     "seconds": 75,
+     "short": true,
+     "views": 179,
+     "likes": 2,
+     "comments": 0
+    },
     {
      "id": "ERrdJ_qFvsg",
      "title": "Why you feel like you can't just sit and do nothing",
@@ -175,8 +186,8 @@
      "thumb": "https://i.ytimg.com/vi/ERrdJ_qFvsg/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 69,
-     "likes": 0,
+     "views": 117,
+     "likes": 1,
      "comments": 0
     },
     {
@@ -186,8 +197,8 @@
      "thumb": "https://i.ytimg.com/vi/bHTdpzSjpWA/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 70,
-     "likes": 1,
+     "views": 91,
+     "likes": 2,
      "comments": 0
     },
     {
@@ -197,7 +208,7 @@
      "thumb": "https://i.ytimg.com/vi/hwaUy1O0-FA/maxresdefault.jpg",
      "seconds": 71,
      "short": true,
-     "views": 29,
+     "views": 30,
      "likes": 2,
      "comments": 0
     },
@@ -208,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/y8AxQD0TtgM/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 409,
+     "views": 413,
      "likes": 11,
      "comments": 1
     },
@@ -219,8 +230,8 @@
      "thumb": "https://i.ytimg.com/vi/CjXjrS8vaFo/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 538,
-     "likes": 14,
+     "views": 546,
+     "likes": 15,
      "comments": 0
     },
     {
@@ -243,17 +254,6 @@
      "short": true,
      "views": 503,
      "likes": 10,
-     "comments": 0
-    },
-    {
-     "id": "3kicecWjaPw",
-     "title": "Is it normal to feel embarrassed for someone else?",
-     "published": "2026-12-23T18:00:00Z",
-     "thumb": "https://i.ytimg.com/vi/3kicecWjaPw/maxresdefault.jpg",
-     "seconds": 74,
-     "short": true,
-     "views": 411,
-     "likes": 13,
      "comments": 0
     }
    ],
@@ -303,17 +303,39 @@
    "started": "2026-12-10T06:20:59.932006Z",
    "avatar": "https://yt3.ggpht.com/mABAMsx9cEWM-311n1TRcuSN0d0vh3GN22RnuNBiiNlMr9Ov4iA9yP_jpp5X3mK3WUVGVcsCtVQ=s800-c-k-c0x00ffffff-no-rj",
    "banner": "https://yt3.googleusercontent.com/zojxHV7zn0aIPq2Iy442jHToVemwcK2ZGss3rexSdOsLmGoI1yCWb92rZaRK3cYTFzTZKXH8",
-   "subs": 8,
+   "subs": 10,
    "subs_hidden": false,
-   "views": 18181,
-   "videos": 23,
-   "sampled": 23,
-   "avg_views": 868,
-   "uploads_30d": 23,
-   "views_30d_uploads": 19971,
-   "shorts": 23,
+   "views": 18437,
+   "videos": 24,
+   "sampled": 25,
+   "avg_views": 861,
+   "uploads_30d": 25,
+   "views_30d_uploads": 21518,
+   "shorts": 25,
    "longs": 0,
    "latest": [
+    {
+     "id": "T7wAPCq1GVw",
+     "title": "When the website thinks you're a robot",
+     "published": "2026-12-27T21:00:12Z",
+     "thumb": "https://i.ytimg.com/vi/T7wAPCq1GVw/maxresdefault.jpg",
+     "seconds": 48,
+     "short": true,
+     "views": 100,
+     "likes": 1,
+     "comments": 0
+    },
+    {
+     "id": "uRUuHFXIVV4",
+     "title": "When your phone is on 1%",
+     "published": "2026-12-27T18:00:28Z",
+     "thumb": "https://i.ytimg.com/vi/uRUuHFXIVV4/maxresdefault.jpg",
+     "seconds": 40,
+     "short": true,
+     "views": 144,
+     "likes": 3,
+     "comments": 0
+    },
     {
      "id": "aTsttSmVk5g",
      "title": "When a wrong number asks for Dave",
@@ -321,8 +343,8 @@
      "thumb": "https://i.ytimg.com/vi/aTsttSmVk5g/maxresdefault.jpg",
      "seconds": 34,
      "short": true,
-     "views": 192,
-     "likes": 0,
+     "views": 1203,
+     "likes": 7,
      "comments": 0
     },
     {
@@ -332,7 +354,7 @@
      "thumb": "https://i.ytimg.com/vi/v4QT7xdeXUE/maxresdefault.jpg",
      "seconds": 39,
      "short": true,
-     "views": 633,
+     "views": 635,
      "likes": 6,
      "comments": 0
     },
@@ -343,7 +365,7 @@
      "thumb": "https://i.ytimg.com/vi/LDcm0jTsuR0/maxresdefault.jpg",
      "seconds": 37,
      "short": true,
-     "views": 709,
+     "views": 998,
      "likes": 4,
      "comments": 0
     },
@@ -365,7 +387,7 @@
      "thumb": "https://i.ytimg.com/vi/SnPcZUnZ5wY/maxresdefault.jpg",
      "seconds": 170,
      "short": true,
-     "views": 129,
+     "views": 130,
      "likes": 1,
      "comments": 0
     },
@@ -378,28 +400,6 @@
      "short": true,
      "views": 117,
      "likes": 1,
-     "comments": 0
-    },
-    {
-     "id": "iMDtoRHPVYE",
-     "title": "When your phone has one job left",
-     "published": "2026-12-23T14:00:39Z",
-     "thumb": "https://i.ytimg.com/vi/iMDtoRHPVYE/maxresdefault.jpg",
-     "seconds": 33,
-     "short": true,
-     "views": 1316,
-     "likes": 11,
-     "comments": 0
-    },
-    {
-     "id": "atcOJcJhje0",
-     "title": "Two Hours Tidying. One Sock Binned. 🧦",
-     "published": "2026-12-23T08:00:06Z",
-     "thumb": "https://i.ytimg.com/vi/atcOJcJhje0/maxresdefault.jpg",
-     "seconds": 37,
-     "short": true,
-     "views": 273,
-     "likes": 0,
      "comments": 0
     }
    ],
