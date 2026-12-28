@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:58:56Z",
+ "updated": "2026-12-28T02:32:56Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -18,7 +18,7 @@
    "sampled": 50,
    "avg_views": 891,
    "uploads_30d": 32,
-   "views_30d_uploads": 31907,
+   "views_30d_uploads": 31909,
    "shorts": 47,
    "longs": 3,
    "latest": [
@@ -29,7 +29,7 @@
      "thumb": "https://i.ytimg.com/vi/wYNfcnI94r4/maxresdefault.jpg",
      "seconds": 95,
      "short": true,
-     "views": 1053,
+     "views": 1055,
      "likes": 24,
      "comments": 0
     },
@@ -160,14 +160,25 @@
    "subs": 69,
    "subs_hidden": false,
    "views": 39260,
-   "videos": 137,
+   "videos": 138,
    "sampled": 50,
-   "avg_views": 299,
+   "avg_views": 277,
    "uploads_30d": 50,
-   "views_30d_uploads": 14951,
+   "views_30d_uploads": 13828,
    "shorts": 50,
    "longs": 0,
    "latest": [
+    {
+     "id": "e5mG5sbGB7Q",
+     "title": "Why winter makes you so tired",
+     "published": "2026-12-28T01:00:19Z",
+     "thumb": "https://i.ytimg.com/vi/e5mG5sbGB7Q/maxresdefault.jpg",
+     "seconds": 71,
+     "short": true,
+     "views": 0,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "XZmdq2HoHcQ",
      "title": "They trust you more when you blush",
@@ -175,7 +186,7 @@
      "thumb": "https://i.ytimg.com/vi/XZmdq2HoHcQ/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 179,
+     "views": 188,
      "likes": 2,
      "comments": 0
     },
@@ -208,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/hwaUy1O0-FA/maxresdefault.jpg",
      "seconds": 71,
      "short": true,
-     "views": 30,
+     "views": 32,
      "likes": 2,
      "comments": 0
     },
@@ -219,7 +230,7 @@
      "thumb": "https://i.ytimg.com/vi/y8AxQD0TtgM/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 413,
+     "views": 416,
      "likes": 11,
      "comments": 1
     },
@@ -230,7 +241,7 @@
      "thumb": "https://i.ytimg.com/vi/CjXjrS8vaFo/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 546,
+     "views": 547,
      "likes": 15,
      "comments": 0
     },
@@ -241,19 +252,8 @@
      "thumb": "https://i.ytimg.com/vi/WTxNElA0REM/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 186,
+     "views": 187,
      "likes": 4,
-     "comments": 0
-    },
-    {
-     "id": "GlAPP3xyK3c",
-     "title": "They can't see your nerves as much as you think",
-     "published": "2026-12-24T01:00:09Z",
-     "thumb": "https://i.ytimg.com/vi/GlAPP3xyK3c/maxresdefault.jpg",
-     "seconds": 71,
-     "short": true,
-     "views": 503,
-     "likes": 10,
      "comments": 0
     }
    ],
@@ -270,17 +270,6 @@
      "comments": 2
     },
     {
-     "id": "BU63wAiC-1U",
-     "title": "The psychology of people who say sorry for everything",
-     "published": "2026-12-06T18:00:33Z",
-     "thumb": "https://i.ytimg.com/vi/BU63wAiC-1U/maxresdefault.jpg",
-     "seconds": 73,
-     "short": true,
-     "views": 1139,
-     "likes": 24,
-     "comments": 0
-    },
-    {
      "id": "NIQdR2ciIdA",
      "title": "Is it normal to not hear a voice in your head?",
      "published": "2026-12-13T01:00:37Z",
@@ -289,6 +278,17 @@
      "short": true,
      "views": 1060,
      "likes": 13,
+     "comments": 0
+    },
+    {
+     "id": "PQxA2dh60Ts",
+     "title": "The stranger wants to talk more than you think",
+     "published": "2026-12-17T01:00:32Z",
+     "thumb": "https://i.ytimg.com/vi/PQxA2dh60Ts/maxresdefault.jpg",
+     "seconds": 78,
+     "short": true,
+     "views": 944,
+     "likes": 19,
      "comments": 0
     }
    ],
@@ -306,14 +306,25 @@
    "subs": 10,
    "subs_hidden": false,
    "views": 18437,
-   "videos": 24,
-   "sampled": 25,
-   "avg_views": 861,
-   "uploads_30d": 25,
-   "views_30d_uploads": 21518,
-   "shorts": 25,
+   "videos": 26,
+   "sampled": 26,
+   "avg_views": 844,
+   "uploads_30d": 26,
+   "views_30d_uploads": 21934,
+   "shorts": 26,
    "longs": 0,
    "latest": [
+    {
+     "id": "TMwSc0bNoaQ",
+     "title": "When the delivery guy asks \"which left?\"",
+     "published": "2026-12-28T00:00:01Z",
+     "thumb": "https://i.ytimg.com/vi/TMwSc0bNoaQ/maxresdefault.jpg",
+     "seconds": 31,
+     "short": true,
+     "views": 402,
+     "likes": 4,
+     "comments": 0
+    },
     {
      "id": "T7wAPCq1GVw",
      "title": "When the website thinks you're a robot",
@@ -321,7 +332,7 @@
      "thumb": "https://i.ytimg.com/vi/T7wAPCq1GVw/maxresdefault.jpg",
      "seconds": 48,
      "short": true,
-     "views": 100,
+     "views": 99,
      "likes": 1,
      "comments": 0
     },
@@ -332,7 +343,7 @@
      "thumb": "https://i.ytimg.com/vi/uRUuHFXIVV4/maxresdefault.jpg",
      "seconds": 40,
      "short": true,
-     "views": 144,
+     "views": 159,
      "likes": 3,
      "comments": 0
     },
@@ -388,17 +399,6 @@
      "seconds": 170,
      "short": true,
      "views": 130,
-     "likes": 1,
-     "comments": 0
-    },
-    {
-     "id": "nyA1TCGRg-Y",
-     "title": "When you're \"amazing under pressure\"",
-     "published": "2026-12-24T14:00:32Z",
-     "thumb": "https://i.ytimg.com/vi/nyA1TCGRg-Y/maxresdefault.jpg",
-     "seconds": 36,
-     "short": true,
-     "views": 117,
      "likes": 1,
      "comments": 0
     }
