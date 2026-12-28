@@ -368,7 +368,7 @@ def home_body():
     <ol class="steps">
       <li><h3>Check the numbers</h3><p>Every channel page shows its YouTube numbers, so you know what you're buying into.</p></li>
       <li><h3>Pick a channel</h3><p>Each blueprint covers one channel's niche, language and format.</p></li>
-      <li><h3>Pay</h3><p>Through Gumroad: UPI in India, cards and other local ways to pay elsewhere.</p></li>
+      <li><h3>Pay</h3><p>One checkout through Gumroad, in your own currency, wherever you are.</p></li>
       <li><h3>Get the blueprint</h3><p>Delivered digitally to your email. <a href="/refunds/">Refund terms</a> are clear before you pay.</p></li>
     </ol>
   </div>
@@ -518,7 +518,7 @@ def shop_body():
   <div class="wrap shop">{''.join(arts)}
     <aside class="paynote">
       <h2>How payment works</h2>
-      <p>You pay through Gumroad, which sells to you on our behalf, adds any tax due where you live, and emails your download straight away. In India you can pay by UPI; elsewhere by card or your country's usual way to pay. We never see your card or UPI details.</p>
+      <p>You pay through Gumroad, which sells to you on our behalf, shows the price in your own currency, adds any tax due where you live, and emails your download straight away. We never see your payment details.</p>
       <p>Custom work is paid by invoice after we send a written quote.</p>
     </aside>
   </div>

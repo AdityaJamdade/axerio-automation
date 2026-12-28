@@ -241,6 +241,9 @@ strong, b { font-weight: 700; }
 .foot__base { margin-top: 44px; color: var(--dim); font-size: .82rem; }
 .foot__base p { padding-top: 20px; border-top: 1px solid var(--line); }
 
+/* keep decorations from widening the page on phones */
+html, body { overflow-x: clip; }
+
 /* responsive */
 @media (max-width: 1000px) {
   .steps { grid-template-columns: repeat(2, 1fr); }
