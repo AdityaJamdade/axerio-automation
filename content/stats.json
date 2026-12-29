@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:07:22Z",
+ "updated": "2026-12-29T23:43:55Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -16,9 +16,9 @@
    "views": 67252,
    "videos": 94,
    "sampled": 50,
-   "avg_views": 937,
+   "avg_views": 939,
    "uploads_30d": 32,
-   "views_30d_uploads": 31625,
+   "views_30d_uploads": 31722,
    "shorts": 47,
    "longs": 3,
    "latest": [
@@ -29,8 +29,8 @@
      "thumb": "https://i.ytimg.com/vi/Z0O0bRPSkvU/maxresdefault.jpg",
      "seconds": 80,
      "short": true,
-     "views": 1069,
-     "likes": 9,
+     "views": 1164,
+     "likes": 8,
      "comments": 0
     },
     {
@@ -40,7 +40,7 @@
      "thumb": "https://i.ytimg.com/vi/S8tmkzm6PNQ/maxresdefault.jpg",
      "seconds": 88,
      "short": true,
-     "views": 1223,
+     "views": 1224,
      "likes": 14,
      "comments": 0
     },
@@ -157,14 +157,14 @@
    "started": "2022-12-16T08:38:25.853753Z",
    "avatar": "https://yt3.ggpht.com/YLyCZpaqImpUqiok2AtbHBOs8i5QoR9SWKC0InCURlir0qFFcWBOJ-GgfAhT54F66W7JohUH4A=s800-c-k-c0x00ffffff-no-rj",
    "banner": "https://yt3.googleusercontent.com/Dx8DcQtmxOLtv9p1_PG_gy5mnaMzttsXvwFGf8mAG3MIOGTlTPldBsdINN4VcsvRB8ivPi6yEA",
-   "subs": 69,
+   "subs": 70,
    "subs_hidden": false,
    "views": 39930,
    "videos": 142,
    "sampled": 50,
-   "avg_views": 255,
+   "avg_views": 256,
    "uploads_30d": 50,
-   "views_30d_uploads": 12763,
+   "views_30d_uploads": 12805,
    "shorts": 50,
    "longs": 0,
    "latest": [
@@ -175,8 +175,8 @@
      "thumb": "https://i.ytimg.com/vi/ocTm5-jtXWA/maxresdefault.jpg",
      "seconds": 72,
      "short": true,
-     "views": 0,
-     "likes": 0,
+     "views": 24,
+     "likes": 1,
      "comments": 0
     },
     {
@@ -186,7 +186,7 @@
      "thumb": "https://i.ytimg.com/vi/d08jSMmfAcg/maxresdefault.jpg",
      "seconds": 79,
      "short": true,
-     "views": 15,
+     "views": 17,
      "likes": 0,
      "comments": 0
     },
@@ -197,7 +197,7 @@
      "thumb": "https://i.ytimg.com/vi/49L3zwm1510/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 22,
+     "views": 27,
      "likes": 1,
      "comments": 0
     },
@@ -208,8 +208,8 @@
      "thumb": "https://i.ytimg.com/vi/KFBq9ZfnL3M/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 14,
-     "likes": 0,
+     "views": 15,
+     "likes": 1,
      "comments": 0
     },
     {
@@ -219,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/e5mG5sbGB7Q/maxresdefault.jpg",
      "seconds": 71,
      "short": true,
-     "views": 64,
+     "views": 67,
      "likes": 0,
      "comments": 0
     },
@@ -230,7 +230,7 @@
      "thumb": "https://i.ytimg.com/vi/XZmdq2HoHcQ/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 284,
+     "views": 286,
      "likes": 5,
      "comments": 0
     },
@@ -303,17 +303,28 @@
    "started": "2026-12-10T06:20:59.932006Z",
    "avatar": "https://yt3.ggpht.com/mABAMsx9cEWM-311n1TRcuSN0d0vh3GN22RnuNBiiNlMr9Ov4iA9yP_jpp5X3mK3WUVGVcsCtVQ=s800-c-k-c0x00ffffff-no-rj",
    "banner": "https://yt3.googleusercontent.com/zojxHV7zn0aIPq2Iy442jHToVemwcK2ZGss3rexSdOsLmGoI1yCWb92rZaRK3cYTFzTZKXH8",
-   "subs": 15,
+   "subs": 17,
    "subs_hidden": false,
    "views": 24793,
-   "videos": 35,
-   "sampled": 35,
-   "avg_views": 743,
-   "uploads_30d": 35,
-   "views_30d_uploads": 26007,
-   "shorts": 33,
+   "videos": 36,
+   "sampled": 36,
+   "avg_views": 749,
+   "uploads_30d": 36,
+   "views_30d_uploads": 26976,
+   "shorts": 34,
    "longs": 2,
    "latest": [
+    {
+     "id": "FQM9Mn5Bz70",
+     "title": "Replying \"haha\" to a voice note you didn't listen to",
+     "published": "2026-12-29T21:00:14Z",
+     "thumb": "https://i.ytimg.com/vi/FQM9Mn5Bz70/maxresdefault.jpg",
+     "seconds": 36,
+     "short": true,
+     "views": 13,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "FsIEmd4a-rk",
      "title": "When your friend \"won't spoil\" the finale 🤐",
@@ -321,8 +332,8 @@
      "thumb": "https://i.ytimg.com/vi/FsIEmd4a-rk/maxresdefault.jpg",
      "seconds": 38,
      "short": true,
-     "views": 4,
-     "likes": 0,
+     "views": 359,
+     "likes": 4,
      "comments": 0
     },
     {
@@ -332,7 +343,7 @@
      "thumb": "https://i.ytimg.com/vi/VKpfdA-5sto/maxresdefault.jpg",
      "seconds": 173,
      "short": true,
-     "views": 51,
+     "views": 129,
      "likes": 1,
      "comments": 0
     },
@@ -343,7 +354,7 @@
      "thumb": "https://i.ytimg.com/vi/fv1h4PVhSMQ/maxresdefault.jpg",
      "seconds": 33,
      "short": true,
-     "views": 815,
+     "views": 1068,
      "likes": 17,
      "comments": 1
     },
@@ -354,8 +365,8 @@
      "thumb": "https://i.ytimg.com/vi/FjBCIF6OFnU/maxresdefault.jpg",
      "seconds": 169,
      "short": true,
-     "views": 115,
-     "likes": 2,
+     "views": 125,
+     "likes": 3,
      "comments": 0
     },
     {
@@ -365,7 +376,7 @@
      "thumb": "https://i.ytimg.com/vi/vU1WzbexW7A/maxresdefault.jpg",
      "seconds": 41,
      "short": true,
-     "views": 301,
+     "views": 368,
      "likes": 5,
      "comments": 0
     },
@@ -376,7 +387,7 @@
      "thumb": "https://i.ytimg.com/vi/iiiUmVxNoBk/maxresdefault.jpg",
      "seconds": 35,
      "short": true,
-     "views": 744,
+     "views": 748,
      "likes": 3,
      "comments": 0
     },
@@ -389,17 +400,6 @@
      "short": false,
      "views": 1,
      "likes": 0,
-     "comments": 0
-    },
-    {
-     "id": "cQ8_7ELV7tw",
-     "title": "Sending a \"quick\" voice note",
-     "published": "2026-12-28T14:00:32Z",
-     "thumb": "https://i.ytimg.com/vi/cQ8_7ELV7tw/maxresdefault.jpg",
-     "seconds": 33,
-     "short": true,
-     "views": 482,
-     "likes": 2,
      "comments": 0
     }
    ],
