@@ -227,5 +227,11 @@
       "pitch": "Every system behind our channels in one download, for less than buying them one by one.",
       "_note": "List the channels in accounts. The full price and the saving are worked out from each blueprint's own price at build time."
     }
-  ]
+  ],
+  "tracking": {
+    "_note": "Visitor tracking. Leave an ID empty to switch that tool off. Nothing loads until a visitor taps Accept on the cookie notice (consent: \"ask\"). Set consent to \"off\" only if every visitor is in India and you have checked that's allowed.",
+    "ga4_id": "",
+    "clarity_id": "",
+    "consent": "ask"
+  }
 }

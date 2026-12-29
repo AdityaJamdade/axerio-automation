@@ -1,4 +1,4 @@
-// Axerio Automation: region prices, vote-bar reveal, enquiry form. No tracking, no storage beyond the price region.
+// Axerio Automation: region prices, vote-bar reveal, enquiry form, and visit tracking that loads only after consent.
 (function () {
   var doc = document.documentElement;
   doc.classList.add("js");
@@ -253,4 +253,90 @@ for(var i=0;i<9;i++){var d=(Math.random()*18+16).toFixed(1);h+='<div class="sh" 
   }
   function loop() { setTimeout(function () { if (!play()) loop(); }, 1400 + Math.random() * 1800); }
   loop();
+})();
+
+
+// Visit tracking. Off unless content/data.json has a tracking ID; then nothing loads until the visitor taps Accept.
+(function () {
+  var el = document.getElementById("track-cfg");
+  var cfg = {};
+  try { cfg = el ? JSON.parse(el.textContent) : {}; } catch (e) {}
+
+  // Ad tags (utm_*) from the landing page ride along to Gumroad, so its sales report shows which ad sold.
+  var UTM = "axerio-utm", tags = "";
+  try {
+    var q = new URLSearchParams(location.search), keep = new URLSearchParams();
+    q.forEach(function (v, k) { if (/^utm_/.test(k)) keep.set(k, v); });
+    tags = keep.toString();
+    if (tags) sessionStorage.setItem(UTM, tags); else tags = sessionStorage.getItem(UTM) || "";
+  } catch (e) {}
+  if (tags) {
+    document.querySelectorAll('a[href*="gumroad.com"]').forEach(function (a) {
+      try { var u = new URL(a.href); new URLSearchParams(tags).forEach(function (v, k) { u.searchParams.set(k, v); }); a.href = u.toString(); } catch (e) {}
+    });
+  }
+
+  if (!cfg.ga4 && !cfg.clarity) return;
+  var on = false;
+
+  function load() {
+    if (on) return;
+    on = true;
+    if (cfg.ga4) {
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag("js", new Date());
+      gtag("config", cfg.ga4, { linker: { domains: ["axerioautomation.com", "axerioautomation.gumroad.com", "gumroad.com"] } });
+      var g = document.createElement("script");
+      g.async = true; g.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(cfg.ga4);
+      document.head.appendChild(g);
+    }
+    if (cfg.clarity) {
+      (function (c, l, a, r, i, t, y) {
+        c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+        t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i;
+        y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+      })(window, document, "clarity", "script", cfg.clarity);
+      window.clarity("consent");
+    }
+  }
+
+  // One name per action, sent to both tools.
+  function track(name, params) {
+    if (!on) return;
+    params = params || {};
+    params.page = location.pathname;
+    if (window.gtag) gtag("event", name, params);
+    if (window.clarity) { clarity("event", name); if (params.product) clarity("set", "product", params.product); }
+  }
+
+  document.addEventListener("click", function (ev) {
+    var a = ev.target.closest && ev.target.closest("a, button");
+    if (!a) return;
+    var href = a.getAttribute("href") || "";
+    if (a.hasAttribute("data-buy")) {
+      var v = parseFloat(a.getAttribute("data-price") || "0");
+      track("buy_click", { product: a.getAttribute("data-buy"), value: v, currency: "USD" });
+    } else if (/youtube\.com|youtu\.be/.test(href)) track("visit_youtube", { link: href });
+    else if (/instagram\.com/.test(href)) track("visit_instagram", { link: href });
+    else if (/^mailto:/.test(href)) track("email_click");
+    else if (/\/contact\/\?want=/.test(href)) track("notify_click", { product: href.split("want=")[1] });
+  }, true);
+  document.addEventListener("submit", function () { track("contact_submit"); }, true);
+
+  // Consent. The answer is kept so the notice doesn't come back on every page.
+  var KEY = "axerio-consent", said = null;
+  try { said = localStorage.getItem(KEY); } catch (e) {}
+  if (cfg.consent === "off" || said === "yes") { load(); return; }
+  var box = document.getElementById("consent");
+  if (!box || said === "no") return;
+  box.hidden = false;
+  box.addEventListener("click", function (ev) {
+    var b = ev.target.closest("[data-consent]");
+    if (!b) return;
+    var yes = b.getAttribute("data-consent") === "yes";
+    try { localStorage.setItem(KEY, yes ? "yes" : "no"); } catch (e) {}
+    box.hidden = true;
+    if (yes) load();
+  });
 })();

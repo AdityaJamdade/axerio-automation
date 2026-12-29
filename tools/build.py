@@ -444,6 +444,12 @@ def channel_body(a):
     return "".join(out)
 
 
+def buy_attrs(it):
+    """Labels a Buy button so the site can count which product was clicked, and at what price."""
+    v = money(it.get("price_intl") or it.get("price", ""))
+    return f' data-buy="{e(it["id"])}"' + (f' data-price="{v:g}"' if v else "")
+
+
 def buy_buttons(it):
     st = item_state(it)
     if st == "free":
@@ -451,7 +457,7 @@ def buy_buttons(it):
     if st == "apply":
         return button("Apply", "/contact/?want=" + it["id"], "b")
     if st == "live":
-        return button("Buy now", it["gumroad"], "a", ' rel="noopener"')
+        return button("Buy now", it["gumroad"], "a", ' rel="noopener"' + buy_attrs(it))
     return ('<span class="btn btn--off" aria-disabled="true">Opens soon</span>'
             + button("Tell me when it opens", "/contact/?want=" + it["id"], "ghost"))
 
@@ -572,8 +578,54 @@ def contact_body():
 def prose(name):
     raw = (SRC / "pages" / f"{name}.html").read_text(encoding="utf-8")
     ctx = dict(S)
-    ctx.update(contact_lines=contact_lines(), grievance=grievance())
+    ctx.update(contact_lines=contact_lines(), grievance=grievance(), tracking_policy=tracking_policy())
     return fill(raw, ctx, name)
+
+
+# ---------- tracking ----------
+
+T = DATA.get("tracking", {})
+
+
+def tracking_on():
+    return bool(T.get("ga4_id") or T.get("clarity_id"))
+
+
+def tracking_html():
+    """Config for site.js plus the cookie notice. Empty when no tracking ID is set, so the site stays tracker-free."""
+    if not tracking_on():
+        return ""
+    cfg = {"ga4": T.get("ga4_id", ""), "clarity": T.get("clarity_id", ""), "consent": T.get("consent", "ask")}
+    note = ""
+    if cfg["consent"] != "off":
+        note = ('<div class="consent" id="consent" role="region" aria-label="Cookie notice" hidden>'
+                '<p>We\'d like to count visits and see which pages help, using Google Analytics and Microsoft Clarity. '
+                'They set cookies. Nothing loads unless you say yes. <a href="/privacy/#tracking">Details</a></p>'
+                '<div class="consent__btns"><button type="button" class="btn btn--a" data-consent="yes">Accept</button>'
+                '<button type="button" class="btn btn--ghost" data-consent="no">No thanks</button></div></div>')
+    return f'<script type="application/json" id="track-cfg">{json.dumps(cfg)}</script>{note}'
+
+
+def tracking_policy():
+    if not tracking_on():
+        return ("<p>Nothing on its own. This site has no cookies, no analytics, no ad trackers and no forms that store data. "
+                "Our fonts and images are served from this site. Our host, GitHub Pages, may keep standard server logs "
+                "(such as IP addresses) for security; see GitHub's privacy statement.</p>")
+    tools = []
+    if T.get("ga4_id"):
+        tools.append("<strong>Google Analytics</strong> counts visits: which pages you open, how you arrived (for example an ad), "
+                     "roughly where you are, your device and browser, and which buttons you click.")
+    if T.get("clarity_id"):
+        tools.append("<strong>Microsoft Clarity</strong> records how pages are used: clicks, taps, scrolling and mouse movement, "
+                     "which we watch as replays and heatmaps. It hides anything typed into forms.")
+    items = "".join(f"<li>{t}</li>" for t in tools)
+    ask = (" They load only if you tap Accept on the cookie notice, and set cookies only then. "
+           "To change your mind, clear this site's cookies and storage in your browser and the notice comes back."
+           if T.get("consent", "ask") != "off" else "")
+    return (f'<p id="tracking">We use these tools to see how visitors use the site, so we can improve it and our ads:</p>'
+            f"<ul>{items}</ul><p>{ask.strip()} We don't see your name or email through them, and we don't sell this data. "
+            "Google and Microsoft handle it under their own privacy policies and may store it outside India. "
+            "Our host, GitHub Pages, may keep standard server logs (such as IP addresses) for security.</p>")
 
 
 # ---------- writer ----------
@@ -596,7 +648,7 @@ def write(slug, title, desc, body, nav=None, body_class=""):
     ctx = dict(title=e(title), desc=e(desc), canonical=canonical, og_image=S["url"] + "/assets/img/og.jpg",
                version=VER, body_class=body_class, body=body, email=e(S["email"]), city=e(S["city"]),
                year=e(S["year"]), legal_name=e(S["legal_name"]), footer_accounts=footer_accounts,
-               footer_phone=phone)
+               footer_phone=phone, tracking=tracking_html())
     for k in ("channels", "shop", "about", "contact"):
         ctx["nav_" + k] = ' aria-current="page"' if nav == k else ""
     out = OUT / "404.html" if slug == "404" else (OUT / slug / "index.html" if slug else OUT / "index.html")
