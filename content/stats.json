@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:48:15Z",
+ "updated": "2026-12-29T01:58:01Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -13,15 +13,26 @@
    "banner": "https://yt3.googleusercontent.com/Tnc9qNEYbCS_S96ht11OTjRCYKLmX1M4SKt3ehYxWopIjUI0CXPZCYYcsEvxAUXkkU8UlZLEEw",
    "subs": 73,
    "subs_hidden": false,
-   "views": 65934,
-   "videos": 92,
+   "views": 65973,
+   "videos": 93,
    "sampled": 50,
-   "avg_views": 891,
+   "avg_views": 915,
    "uploads_30d": 32,
-   "views_30d_uploads": 31920,
+   "views_30d_uploads": 31973,
    "shorts": 47,
    "longs": 3,
    "latest": [
+    {
+     "id": "S8tmkzm6PNQ",
+     "title": "Dopu Shehar Chhod Ke Ja Raha Hai 🎒 | Hamesha Ke Liye? #shorts",
+     "published": "2026-12-28T13:30:28Z",
+     "thumb": "https://i.ytimg.com/vi/S8tmkzm6PNQ/maxresdefault.jpg",
+     "seconds": 88,
+     "short": true,
+     "views": 1209,
+     "likes": 13,
+     "comments": 0
+    },
     {
      "id": "wYNfcnI94r4",
      "title": "Papa Ka Saal Bhar Ka Hisaab 📒 | Family Report 2026 #shorts",
@@ -29,7 +40,7 @@
      "thumb": "https://i.ytimg.com/vi/wYNfcnI94r4/maxresdefault.jpg",
      "seconds": 95,
      "short": true,
-     "views": 1063,
+     "views": 1079,
      "likes": 24,
      "comments": 0
     },
@@ -40,7 +51,7 @@
      "thumb": "https://i.ytimg.com/vi/1HsvHYP00UU/maxresdefault.jpg",
      "seconds": 89,
      "short": true,
-     "views": 1272,
+     "views": 1276,
      "likes": 13,
      "comments": 0
     },
@@ -51,7 +62,7 @@
      "thumb": "https://i.ytimg.com/vi/mGa79pZVafM/maxresdefault.jpg",
      "seconds": 83,
      "short": true,
-     "views": 1007,
+     "views": 1011,
      "likes": 12,
      "comments": 0
     },
@@ -62,7 +73,7 @@
      "thumb": "https://i.ytimg.com/vi/tWV_oAzwlFY/maxresdefault.jpg",
      "seconds": 89,
      "short": true,
-     "views": 1335,
+     "views": 1348,
      "likes": 21,
      "comments": 0
     },
@@ -95,19 +106,8 @@
      "thumb": "https://i.ytimg.com/vi/PyKQnP2o7fM/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 1325,
+     "views": 1326,
      "likes": 19,
-     "comments": 0
-    },
-    {
-     "id": "MLhk-m3GoBE",
-     "title": "Simran Ghar Aa Rahi Hai 🏠 | Aadha Ghanta Bacha Hai #shorts",
-     "published": "2026-12-20T13:30:38Z",
-     "thumb": "https://i.ytimg.com/vi/MLhk-m3GoBE/maxresdefault.jpg",
-     "seconds": 65,
-     "short": true,
-     "views": 1212,
-     "likes": 14,
      "comments": 0
     }
    ],
@@ -159,15 +159,48 @@
    "banner": "https://yt3.googleusercontent.com/Dx8DcQtmxOLtv9p1_PG_gy5mnaMzttsXvwFGf8mAG3MIOGTlTPldBsdINN4VcsvRB8ivPi6yEA",
    "subs": 69,
    "subs_hidden": false,
-   "views": 39640,
-   "videos": 138,
+   "views": 39777,
+   "videos": 141,
    "sampled": 50,
-   "avg_views": 278,
+   "avg_views": 257,
    "uploads_30d": 50,
-   "views_30d_uploads": 13901,
+   "views_30d_uploads": 12838,
    "shorts": 50,
    "longs": 0,
    "latest": [
+    {
+     "id": "d08jSMmfAcg",
+     "title": "Why you feel like your phone buzzed when it didn't",
+     "published": "2026-12-29T01:00:24Z",
+     "thumb": "https://i.ytimg.com/vi/d08jSMmfAcg/maxresdefault.jpg",
+     "seconds": 79,
+     "short": true,
+     "views": 3,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "id": "49L3zwm1510",
+     "title": "Why your brain smells its way back to childhood",
+     "published": "2026-12-28T18:00:11Z",
+     "thumb": "https://i.ytimg.com/vi/49L3zwm1510/maxresdefault.jpg",
+     "seconds": 75,
+     "short": true,
+     "views": 16,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "id": "KFBq9ZfnL3M",
+     "title": "Why your brain makes the holidays look better afterwards",
+     "published": "2026-12-28T11:00:06Z",
+     "thumb": "https://i.ytimg.com/vi/KFBq9ZfnL3M/maxresdefault.jpg",
+     "seconds": 74,
+     "short": true,
+     "views": 14,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "e5mG5sbGB7Q",
      "title": "Why winter makes you so tired",
@@ -175,7 +208,7 @@
      "thumb": "https://i.ytimg.com/vi/e5mG5sbGB7Q/maxresdefault.jpg",
      "seconds": 71,
      "short": true,
-     "views": 18,
+     "views": 51,
      "likes": 0,
      "comments": 0
     },
@@ -186,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/XZmdq2HoHcQ/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 211,
+     "views": 275,
      "likes": 4,
      "comments": 0
     },
@@ -197,8 +230,8 @@
      "thumb": "https://i.ytimg.com/vi/ERrdJ_qFvsg/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 131,
-     "likes": 1,
+     "views": 174,
+     "likes": 4,
      "comments": 0
     },
     {
@@ -208,7 +241,7 @@
      "thumb": "https://i.ytimg.com/vi/bHTdpzSjpWA/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 108,
+     "views": 130,
      "likes": 2,
      "comments": 0
     },
@@ -221,39 +254,6 @@
      "short": true,
      "views": 32,
      "likes": 2,
-     "comments": 0
-    },
-    {
-     "id": "y8AxQD0TtgM",
-     "title": "Why you can feel lonely in a full room at Christmas",
-     "published": "2026-12-26T01:00:12Z",
-     "thumb": "https://i.ytimg.com/vi/y8AxQD0TtgM/maxresdefault.jpg",
-     "seconds": 75,
-     "short": true,
-     "views": 416,
-     "likes": 11,
-     "comments": 1
-    },
-    {
-     "id": "CjXjrS8vaFo",
-     "title": "The psychology of people who hate small talk",
-     "published": "2026-12-25T18:00:36Z",
-     "thumb": "https://i.ytimg.com/vi/CjXjrS8vaFo/maxresdefault.jpg",
-     "seconds": 70,
-     "short": true,
-     "views": 547,
-     "likes": 15,
-     "comments": 0
-    },
-    {
-     "id": "WTxNElA0REM",
-     "title": "The psychology of people who talk to their dog like a baby",
-     "published": "2026-12-25T11:00:05Z",
-     "thumb": "https://i.ytimg.com/vi/WTxNElA0REM/maxresdefault.jpg",
-     "seconds": 74,
-     "short": true,
-     "views": 188,
-     "likes": 4,
      "comments": 0
     }
    ],
@@ -305,15 +305,81 @@
    "banner": "https://yt3.googleusercontent.com/zojxHV7zn0aIPq2Iy442jHToVemwcK2ZGss3rexSdOsLmGoI1yCWb92rZaRK3cYTFzTZKXH8",
    "subs": 10,
    "subs_hidden": false,
-   "views": 21448,
-   "videos": 26,
-   "sampled": 26,
-   "avg_views": 869,
-   "uploads_30d": 26,
-   "views_30d_uploads": 22593,
-   "shorts": 26,
-   "longs": 0,
+   "views": 22805,
+   "videos": 32,
+   "sampled": 32,
+   "avg_views": 752,
+   "uploads_30d": 32,
+   "views_30d_uploads": 24078,
+   "shorts": 30,
+   "longs": 2,
    "latest": [
+    {
+     "id": "FjBCIF6OFnU",
+     "title": "Meal prep on Sunday, takeaway by Monday 🍛",
+     "published": "2026-12-29T00:00:22Z",
+     "thumb": "https://i.ytimg.com/vi/FjBCIF6OFnU/maxresdefault.jpg",
+     "seconds": 169,
+     "short": true,
+     "views": 3,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "id": "vU1WzbexW7A",
+     "title": "He Rang Mum to Boil Rice. The Bag Was Right There",
+     "published": "2026-12-28T21:00:08Z",
+     "thumb": "https://i.ytimg.com/vi/vU1WzbexW7A/maxresdefault.jpg",
+     "seconds": 41,
+     "short": true,
+     "views": 129,
+     "likes": 1,
+     "comments": 0
+    },
+    {
+     "id": "iiiUmVxNoBk",
+     "title": "When \"haha\" means yes",
+     "published": "2026-12-28T18:00:04Z",
+     "thumb": "https://i.ytimg.com/vi/iiiUmVxNoBk/maxresdefault.jpg",
+     "seconds": 35,
+     "short": true,
+     "views": 488,
+     "likes": 2,
+     "comments": 0
+    },
+    {
+     "id": "bwiJRiek4tQ",
+     "title": "That one friend with 9,000 screenshots",
+     "published": "2026-12-28T15:00:37Z",
+     "thumb": "https://i.ytimg.com/vi/bwiJRiek4tQ/maxresdefault.jpg",
+     "seconds": 220,
+     "short": false,
+     "views": 0,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "id": "cQ8_7ELV7tw",
+     "title": "Sending a \"quick\" voice note",
+     "published": "2026-12-28T14:00:32Z",
+     "thumb": "https://i.ytimg.com/vi/cQ8_7ELV7tw/maxresdefault.jpg",
+     "seconds": 33,
+     "short": true,
+     "views": 408,
+     "likes": 2,
+     "comments": 0
+    },
+    {
+     "id": "iUix23cM65c",
+     "title": "Twenty Minutes of Typing After Jess's Big News",
+     "published": "2026-12-28T08:00:25Z",
+     "thumb": "https://i.ytimg.com/vi/iUix23cM65c/sddefault.jpg",
+     "seconds": 181,
+     "short": false,
+     "views": 1,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "TMwSc0bNoaQ",
      "title": "When the delivery guy asks \"which left?\"",
@@ -321,8 +387,8 @@
      "thumb": "https://i.ytimg.com/vi/TMwSc0bNoaQ/maxresdefault.jpg",
      "seconds": 31,
      "short": true,
-     "views": 904,
-     "likes": 6,
+     "views": 909,
+     "likes": 7,
      "comments": 0
     },
     {
@@ -332,74 +398,8 @@
      "thumb": "https://i.ytimg.com/vi/T7wAPCq1GVw/maxresdefault.jpg",
      "seconds": 48,
      "short": true,
-     "views": 144,
-     "likes": 1,
-     "comments": 0
-    },
-    {
-     "id": "uRUuHFXIVV4",
-     "title": "When your phone is on 1%",
-     "published": "2026-12-27T18:00:28Z",
-     "thumb": "https://i.ytimg.com/vi/uRUuHFXIVV4/maxresdefault.jpg",
-     "seconds": 40,
-     "short": true,
-     "views": 218,
-     "likes": 4,
-     "comments": 0
-    },
-    {
-     "id": "aTsttSmVk5g",
-     "title": "When a wrong number asks for Dave",
-     "published": "2026-12-27T14:00:17Z",
-     "thumb": "https://i.ytimg.com/vi/aTsttSmVk5g/maxresdefault.jpg",
-     "seconds": 34,
-     "short": true,
-     "views": 1203,
-     "likes": 7,
-     "comments": 0
-    },
-    {
-     "id": "v4QT7xdeXUE",
-     "title": "Watching the delivery map be like",
-     "published": "2026-12-27T00:00:02Z",
-     "thumb": "https://i.ytimg.com/vi/v4QT7xdeXUE/maxresdefault.jpg",
-     "seconds": 39,
-     "short": true,
-     "views": 635,
-     "likes": 6,
-     "comments": 0
-    },
-    {
-     "id": "LDcm0jTsuR0",
-     "title": "Wrote my name on the milk. It's mine now.",
-     "published": "2026-12-26T21:00:36Z",
-     "thumb": "https://i.ytimg.com/vi/LDcm0jTsuR0/maxresdefault.jpg",
-     "seconds": 37,
-     "short": true,
-     "views": 1045,
-     "likes": 5,
-     "comments": 0
-    },
-    {
-     "id": "rP14WNhvfHo",
-     "title": "When the delivery guy asks \"which left?\"",
-     "published": "2026-12-25T14:00:21Z",
-     "thumb": "https://i.ytimg.com/vi/rP14WNhvfHo/maxresdefault.jpg",
-     "seconds": 31,
-     "short": true,
-     "views": 1419,
-     "likes": 12,
-     "comments": 0
-    },
-    {
-     "id": "SnPcZUnZ5wY",
-     "title": "Meal prep on Sunday, takeaway by Monday 🍛",
-     "published": "2026-12-25T11:00:01Z",
-     "thumb": "https://i.ytimg.com/vi/SnPcZUnZ5wY/maxresdefault.jpg",
-     "seconds": 170,
-     "short": true,
-     "views": 130,
-     "likes": 1,
+     "views": 224,
+     "likes": 2,
      "comments": 0
     }
    ],
