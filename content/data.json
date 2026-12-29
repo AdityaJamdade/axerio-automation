@@ -229,9 +229,9 @@
     }
   ],
   "tracking": {
-    "_note": "Visitor tracking. Leave an ID empty to switch that tool off. Nothing loads until a visitor taps Accept on the cookie notice (consent: \"ask\"). Set consent to \"off\" only if every visitor is in India and you have checked that's allowed.",
+    "_note": "Visitor tracking. Leave an ID empty to switch that tool off. consent \"off\" = tracking starts for every visitor, no cookie notice (fine for India-only traffic until India's consent rules apply in May 2027). Set \"ask\" to show the Accept / No thanks notice: needed before ads reach the EU or UK, and in India from May 2027.",
     "ga4_id": "",
     "clarity_id": "",
-    "consent": "ask"
+    "consent": "off"
   }
 }
