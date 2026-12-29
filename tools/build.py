@@ -599,10 +599,9 @@ def tracking_html():
     note = ""
     if cfg["consent"] != "off":
         note = ('<div class="consent" id="consent" role="region" aria-label="Cookie notice" hidden>'
-                '<p>We\'d like to count visits and see which pages help, using Google Analytics and Microsoft Clarity. '
-                'They set cookies. Nothing loads unless you say yes. <a href="/privacy/#tracking">Details</a></p>'
+                '<p>This site uses cookies to understand how it\'s used. <a href="/privacy/#tracking">Learn more</a></p>'
                 '<div class="consent__btns"><button type="button" class="btn btn--a" data-consent="yes">Accept</button>'
-                '<button type="button" class="btn btn--ghost" data-consent="no">No thanks</button></div></div>')
+                '<button type="button" class="btn btn--ghost" data-consent="no">Decline</button></div></div>')
     return f'<script type="application/json" id="track-cfg">{json.dumps(cfg)}</script>{note}'
 
 
