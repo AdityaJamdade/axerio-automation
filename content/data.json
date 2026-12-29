@@ -230,7 +230,7 @@
   ],
   "tracking": {
     "_note": "Visitor tracking. Leave an ID empty to switch that tool off. consent \"ask\" shows the short cookie notice and loads nothing until Accept (needed for EU/UK visitors, and in India from May 2027). \"off\" tracks everyone with no notice: only for India-only traffic before May 2027.",
-    "ga4_id": "",
+    "ga4_id": "G-R1LS4TN7T3",
     "clarity_id": "",
     "consent": "ask"
   }
