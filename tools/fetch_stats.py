@@ -73,14 +73,23 @@ def channel(acct):
 
     ids = []
     try:
-        pl = get("playlistItems", part="contentDetails", playlistId=uploads, maxResults=50)
-        ids = [i["contentDetails"]["videoId"] for i in pl.get("items", [])]
+        # every upload, not just the newest 50: "best video" must stay all-time as the channel grows
+        token = None
+        for _ in range(40):                       # up to 2,000 uploads
+            kw = {"pageToken": token} if token else {}
+            pl = get("playlistItems", part="contentDetails", playlistId=uploads, maxResults=50, **kw)
+            ids += [i["contentDetails"]["videoId"] for i in pl.get("items", [])]
+            token = pl.get("nextPageToken")
+            if not token:
+                break
     except RuntimeError as err:  # a channel with no public uploads has no playlist
         print("  ! " + str(err))
     vids = []
     if ids:
-        vr = get("videos", part="snippet,statistics,contentDetails", id=",".join(ids))
-        for v in vr.get("items", []):
+        items = []
+        for k in range(0, len(ids), 50):
+            items += get("videos", part="snippet,statistics,contentDetails", id=",".join(ids[k:k + 50])).get("items", [])
+        for v in items:
             vs, vst = v["snippet"], v.get("statistics", {})
             secs = seconds(v["contentDetails"].get("duration"))
             vids.append({
