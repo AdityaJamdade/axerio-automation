@@ -343,27 +343,25 @@ def home_body():
               'and its blueprint once the system behind it is proven.</p></div></article>')
     return f"""
 <section class="hero">
+  <div class="hero__fx" aria-hidden="true"><div class="hero__blob"></div><div class="hero__dots"></div><div class="hero__streaks"></div></div>
   <div class="wrap">
-    <h1 class="hero__h">Channels on autopilot</h1>
-    <p class="hero__p">We run YouTube channels on AI pipelines and show you their real numbers. Like what a channel is doing? Buy its blueprint and run the same system yourself.</p>
-  </div>
-  <div class="horizon" aria-hidden="true"><div class="sun"></div><div class="floor"></div></div>
-  <div class="wrap">
-    <div class="tots">{tots}</div>
     {updated_line("hero__upd")}
-    <div class="btns btns--c">{button("See the channels", "#channels")}{button("How blueprints work", "#how", "ghost")}</div>
+    <h1 class="hero__h">Three channels, <em>every number public.</em></h1>
+    <p class="hero__p">We run YouTube channels on AI pipelines and show you their real numbers. Like what a channel is doing? Buy its blueprint and run the same system yourself.</p>
+    <div class="btns">{button("See the channels", "#channels")}{button("How blueprints work", "#how", "ghost")}</div>
+    <div class="tots">{tots}</div>
   </div>
 </section>
 <section class="sec" id="channels">
   <div class="wrap">
-    <h2 class="sec__h">Our channels</h2>
+    <h2 class="sec__h">Our <em>channels</em></h2>
     <p class="sec__lede">Pick a channel to see its numbers, its latest videos and what its blueprint includes.</p>
     <div class="chs">{cards}</div>
   </div>
 </section>
 <section class="sec sec--deep" id="how">
   <div class="wrap">
-    <h2 class="sec__h">How blueprints work</h2>
+    <h2 class="sec__h">How blueprints <em>work</em></h2>
     <p class="sec__lede">A blueprint is the complete system behind one of our channels: the format, the writing rules, the tools and settings, and the publishing routine. You run it on your own channel.</p>
     <ol class="steps">
       <li><h3>Check the numbers</h3><p>Every channel page shows its YouTube numbers, so you know what you're buying into.</p></li>
