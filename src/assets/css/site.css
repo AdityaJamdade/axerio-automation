@@ -368,6 +368,7 @@ h1 em, h2 em { font: italic 400 1.08em/1 "Instrument Serif", Georgia, serif; let
 /* header */
 .top { border-bottom: 0; }
 .brand { color: var(--text); font: 600 .8rem/1 var(--label); letter-spacing: .16em; text-transform: uppercase; gap: 12px; }
+.brand img { width: 36px; height: 36px; border-radius: 50%; box-shadow: 0 0 0 1px var(--line); }
 .brand__mark { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: radial-gradient(circle at 30% 30%, #22306A, #0B1028); box-shadow: 0 0 0 1px var(--line); font: italic 400 21px/1 "Instrument Serif", serif; color: #8FB0FF; letter-spacing: 0; text-transform: none; }
 .nav a { color: var(--dim); font-size: .95rem; border-radius: 99px; padding: 8px 14px; }
 .nav a:hover { color: var(--text); }
