@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:15:43Z",
+ "updated": "2026-12-30T21:28:17Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -16,9 +16,9 @@
    "views": 68470,
    "videos": 96,
    "sampled": 50,
-   "avg_views": 917,
+   "avg_views": 925,
    "uploads_30d": 33,
-   "views_30d_uploads": 31413,
+   "views_30d_uploads": 31830,
    "shorts": 47,
    "longs": 3,
    "latest": [
@@ -40,7 +40,7 @@
      "thumb": "https://i.ytimg.com/vi/Gh5a0SgIT9s/maxresdefault.jpg",
      "seconds": 96,
      "short": true,
-     "views": 891,
+     "views": 1297,
      "likes": 17,
      "comments": 0
     },
@@ -51,7 +51,7 @@
      "thumb": "https://i.ytimg.com/vi/Z0O0bRPSkvU/maxresdefault.jpg",
      "seconds": 80,
      "short": true,
-     "views": 1170,
+     "views": 1171,
      "likes": 8,
      "comments": 0
     },
@@ -62,7 +62,7 @@
      "thumb": "https://i.ytimg.com/vi/S8tmkzm6PNQ/maxresdefault.jpg",
      "seconds": 88,
      "short": true,
-     "views": 1224,
+     "views": 1228,
      "likes": 14,
      "comments": 0
     },
@@ -73,7 +73,7 @@
      "thumb": "https://i.ytimg.com/vi/wYNfcnI94r4/maxresdefault.jpg",
      "seconds": 95,
      "short": true,
-     "views": 1080,
+     "views": 1081,
      "likes": 24,
      "comments": 0
     },
@@ -84,7 +84,7 @@
      "thumb": "https://i.ytimg.com/vi/1HsvHYP00UU/maxresdefault.jpg",
      "seconds": 89,
      "short": true,
-     "views": 1280,
+     "views": 1281,
      "likes": 13,
      "comments": 0
     },
@@ -160,14 +160,25 @@
    "subs": 71,
    "subs_hidden": false,
    "views": 40267,
-   "videos": 144,
+   "videos": 145,
    "sampled": 50,
    "avg_views": 261,
    "uploads_30d": 50,
-   "views_30d_uploads": 13040,
+   "views_30d_uploads": 13056,
    "shorts": 50,
    "longs": 0,
    "latest": [
+    {
+     "id": "Plsj1Ub53o8",
+     "title": "Why you feel like you've stopped changing",
+     "published": "2026-12-30T18:00:10Z",
+     "thumb": "https://i.ytimg.com/vi/Plsj1Ub53o8/maxresdefault.jpg",
+     "seconds": 75,
+     "short": true,
+     "views": 2,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "yoHJFj2mC0M",
      "title": "Why you feel let down by New Year's Eve",
@@ -175,7 +186,7 @@
      "thumb": "https://i.ytimg.com/vi/yoHJFj2mC0M/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 6,
+     "views": 14,
      "likes": 0,
      "comments": 0
     },
@@ -186,7 +197,7 @@
      "thumb": "https://i.ytimg.com/vi/AsIWZjn5KIQ/maxresdefault.jpg",
      "seconds": 80,
      "short": true,
-     "views": 11,
+     "views": 12,
      "likes": 0,
      "comments": 0
     },
@@ -197,8 +208,8 @@
      "thumb": "https://i.ytimg.com/vi/ocTm5-jtXWA/maxresdefault.jpg",
      "seconds": 72,
      "short": true,
-     "views": 249,
-     "likes": 7,
+     "views": 306,
+     "likes": 9,
      "comments": 0
     },
     {
@@ -208,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/d08jSMmfAcg/maxresdefault.jpg",
      "seconds": 79,
      "short": true,
-     "views": 29,
+     "views": 49,
      "likes": 2,
      "comments": 0
     },
@@ -219,7 +230,7 @@
      "thumb": "https://i.ytimg.com/vi/49L3zwm1510/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 36,
+     "views": 39,
      "likes": 2,
      "comments": 0
     },
@@ -243,17 +254,6 @@
      "short": true,
      "views": 68,
      "likes": 0,
-     "comments": 0
-    },
-    {
-     "id": "XZmdq2HoHcQ",
-     "title": "They trust you more when you blush",
-     "published": "2026-12-27T18:00:23Z",
-     "thumb": "https://i.ytimg.com/vi/XZmdq2HoHcQ/maxresdefault.jpg",
-     "seconds": 75,
-     "short": true,
-     "views": 286,
-     "likes": 5,
      "comments": 0
     }
    ],
@@ -306,14 +306,36 @@
    "subs": 16,
    "subs_hidden": false,
    "views": 27881,
-   "videos": 38,
-   "sampled": 38,
-   "avg_views": 741,
-   "uploads_30d": 38,
-   "views_30d_uploads": 28155,
-   "shorts": 36,
+   "videos": 40,
+   "sampled": 40,
+   "avg_views": 719,
+   "uploads_30d": 40,
+   "views_30d_uploads": 28767,
+   "shorts": 38,
    "longs": 2,
    "latest": [
+    {
+     "id": "JvOqAD21pgM",
+     "title": "pov: you left her on read on purpose",
+     "published": "2026-12-30T21:00:29Z",
+     "thumb": "https://i.ytimg.com/vi/JvOqAD21pgM/maxresdefault.jpg",
+     "seconds": 37,
+     "short": true,
+     "views": 24,
+     "likes": 1,
+     "comments": 0
+    },
+    {
+     "id": "6uHXRWL--jk",
+     "title": "When you ask the delivery driver for a password",
+     "published": "2026-12-30T18:00:14Z",
+     "thumb": "https://i.ytimg.com/vi/6uHXRWL--jk/maxresdefault.jpg",
+     "seconds": 34,
+     "short": true,
+     "views": 325,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "5Ag_DG0jjmA",
      "title": "Amazing under pressure",
@@ -321,7 +343,7 @@
      "thumb": "https://i.ytimg.com/vi/5Ag_DG0jjmA/maxresdefault.jpg",
      "seconds": 36,
      "short": true,
-     "views": 176,
+     "views": 196,
      "likes": 1,
      "comments": 1
     },
@@ -332,7 +354,7 @@
      "thumb": "https://i.ytimg.com/vi/uOzQX5oPmW0/maxresdefault.jpg",
      "seconds": 37,
      "short": true,
-     "views": 174,
+     "views": 247,
      "likes": 2,
      "comments": 0
     },
@@ -343,7 +365,7 @@
      "thumb": "https://i.ytimg.com/vi/FQM9Mn5Bz70/maxresdefault.jpg",
      "seconds": 36,
      "short": true,
-     "views": 75,
+     "views": 92,
      "likes": 0,
      "comments": 0
     },
@@ -354,7 +376,7 @@
      "thumb": "https://i.ytimg.com/vi/FsIEmd4a-rk/maxresdefault.jpg",
      "seconds": 38,
      "short": true,
-     "views": 895,
+     "views": 925,
      "likes": 8,
      "comments": 0
     },
@@ -365,7 +387,7 @@
      "thumb": "https://i.ytimg.com/vi/VKpfdA-5sto/maxresdefault.jpg",
      "seconds": 173,
      "short": true,
-     "views": 212,
+     "views": 221,
      "likes": 1,
      "comments": 0
     },
@@ -376,31 +398,9 @@
      "thumb": "https://i.ytimg.com/vi/fv1h4PVhSMQ/maxresdefault.jpg",
      "seconds": 33,
      "short": true,
-     "views": 1081,
+     "views": 1086,
      "likes": 17,
      "comments": 1
-    },
-    {
-     "id": "FjBCIF6OFnU",
-     "title": "Meal prep on Sunday, takeaway by Monday 🍛",
-     "published": "2026-12-29T00:00:22Z",
-     "thumb": "https://i.ytimg.com/vi/FjBCIF6OFnU/maxresdefault.jpg",
-     "seconds": 169,
-     "short": true,
-     "views": 136,
-     "likes": 3,
-     "comments": 0
-    },
-    {
-     "id": "vU1WzbexW7A",
-     "title": "He Rang Mum to Boil Rice. The Bag Was Right There",
-     "published": "2026-12-28T21:00:08Z",
-     "thumb": "https://i.ytimg.com/vi/vU1WzbexW7A/maxresdefault.jpg",
-     "seconds": 41,
-     "short": true,
-     "views": 444,
-     "likes": 5,
-     "comments": 0
     }
    ],
    "top": [
@@ -433,7 +433,7 @@
      "thumb": "https://i.ytimg.com/vi/zrNo4iIZyUI/maxresdefault.jpg",
      "seconds": 34,
      "short": true,
-     "views": 1751,
+     "views": 1752,
      "likes": 8,
      "comments": 0
     }
