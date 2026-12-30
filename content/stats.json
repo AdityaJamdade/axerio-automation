@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:56:40Z",
+ "updated": "2026-12-30T06:40:44Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -164,7 +164,7 @@
    "sampled": 50,
    "avg_views": 259,
    "uploads_30d": 50,
-   "views_30d_uploads": 12951,
+   "views_30d_uploads": 12962,
    "shorts": 50,
    "longs": 0,
    "latest": [
@@ -175,7 +175,7 @@
      "thumb": "https://i.ytimg.com/vi/AsIWZjn5KIQ/maxresdefault.jpg",
      "seconds": 80,
      "short": true,
-     "views": 3,
+     "views": 4,
      "likes": 0,
      "comments": 0
     },
@@ -186,7 +186,7 @@
      "thumb": "https://i.ytimg.com/vi/ocTm5-jtXWA/maxresdefault.jpg",
      "seconds": 72,
      "short": true,
-     "views": 153,
+     "views": 156,
      "likes": 4,
      "comments": 0
     },
@@ -197,7 +197,7 @@
      "thumb": "https://i.ytimg.com/vi/d08jSMmfAcg/maxresdefault.jpg",
      "seconds": 79,
      "short": true,
-     "views": 22,
+     "views": 24,
      "likes": 1,
      "comments": 0
     },
@@ -208,7 +208,7 @@
      "thumb": "https://i.ytimg.com/vi/49L3zwm1510/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 31,
+     "views": 32,
      "likes": 2,
      "comments": 0
     },
@@ -219,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/KFBq9ZfnL3M/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 17,
+     "views": 21,
      "likes": 1,
      "comments": 0
     },
@@ -310,7 +310,7 @@
    "sampled": 37,
    "avg_views": 742,
    "uploads_30d": 37,
-   "views_30d_uploads": 27445,
+   "views_30d_uploads": 27470,
    "shorts": 35,
    "longs": 2,
    "latest": [
@@ -354,7 +354,7 @@
      "thumb": "https://i.ytimg.com/vi/VKpfdA-5sto/maxresdefault.jpg",
      "seconds": 173,
      "short": true,
-     "views": 158,
+     "views": 181,
      "likes": 1,
      "comments": 0
     },
