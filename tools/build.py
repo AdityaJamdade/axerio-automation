@@ -338,9 +338,6 @@ def channel_card(a):
 def home_body():
     tots = "".join(f'<div><b>{num(v, k, "*")}</b><span>{e(lab)}</span></div>' for k, lab, v in totals())
     cards = "".join(channel_card(a) for a in ACCOUNTS)
-    cards += ('<article class="ch ch--next"><div class="ch__body"><h3>Next channel loading</h3>'
-              '<p>Every channel we start lands here with its numbers from day one, '
-              'and its blueprint once the system behind it is proven.</p></div></article>')
     return f"""
 <section class="hero">
   <div class="hero__fx" aria-hidden="true"><div class="hero__blob"></div><div class="hero__dots"></div><div class="hero__streaks"></div></div>
