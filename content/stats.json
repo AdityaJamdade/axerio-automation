@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:43:55Z",
+ "updated": "2026-12-30T06:40:44Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -13,12 +13,12 @@
    "banner": "https://yt3.googleusercontent.com/Tnc9qNEYbCS_S96ht11OTjRCYKLmX1M4SKt3ehYxWopIjUI0CXPZCYYcsEvxAUXkkU8UlZLEEw",
    "subs": 74,
    "subs_hidden": false,
-   "views": 67252,
+   "views": 68452,
    "videos": 94,
    "sampled": 50,
    "avg_views": 939,
    "uploads_30d": 32,
-   "views_30d_uploads": 31722,
+   "views_30d_uploads": 31725,
    "shorts": 47,
    "longs": 3,
    "latest": [
@@ -29,7 +29,7 @@
      "thumb": "https://i.ytimg.com/vi/Z0O0bRPSkvU/maxresdefault.jpg",
      "seconds": 80,
      "short": true,
-     "views": 1164,
+     "views": 1167,
      "likes": 8,
      "comments": 0
     },
@@ -157,17 +157,28 @@
    "started": "2022-12-16T08:38:25.853753Z",
    "avatar": "https://yt3.ggpht.com/YLyCZpaqImpUqiok2AtbHBOs8i5QoR9SWKC0InCURlir0qFFcWBOJ-GgfAhT54F66W7JohUH4A=s800-c-k-c0x00ffffff-no-rj",
    "banner": "https://yt3.googleusercontent.com/Dx8DcQtmxOLtv9p1_PG_gy5mnaMzttsXvwFGf8mAG3MIOGTlTPldBsdINN4VcsvRB8ivPi6yEA",
-   "subs": 70,
+   "subs": 71,
    "subs_hidden": false,
-   "views": 39930,
-   "videos": 142,
+   "views": 40025,
+   "videos": 143,
    "sampled": 50,
-   "avg_views": 256,
+   "avg_views": 259,
    "uploads_30d": 50,
-   "views_30d_uploads": 12805,
+   "views_30d_uploads": 12962,
    "shorts": 50,
    "longs": 0,
    "latest": [
+    {
+     "id": "AsIWZjn5KIQ",
+     "title": "Why New Year's resolutions fail by February",
+     "published": "2026-12-30T01:00:30Z",
+     "thumb": "https://i.ytimg.com/vi/AsIWZjn5KIQ/maxresdefault.jpg",
+     "seconds": 80,
+     "short": true,
+     "views": 4,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "ocTm5-jtXWA",
      "title": "The psychology of people who get chills from music",
@@ -175,8 +186,8 @@
      "thumb": "https://i.ytimg.com/vi/ocTm5-jtXWA/maxresdefault.jpg",
      "seconds": 72,
      "short": true,
-     "views": 24,
-     "likes": 1,
+     "views": 156,
+     "likes": 4,
      "comments": 0
     },
     {
@@ -186,8 +197,8 @@
      "thumb": "https://i.ytimg.com/vi/d08jSMmfAcg/maxresdefault.jpg",
      "seconds": 79,
      "short": true,
-     "views": 17,
-     "likes": 0,
+     "views": 24,
+     "likes": 1,
      "comments": 0
     },
     {
@@ -197,8 +208,8 @@
      "thumb": "https://i.ytimg.com/vi/49L3zwm1510/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 27,
-     "likes": 1,
+     "views": 32,
+     "likes": 2,
      "comments": 0
     },
     {
@@ -208,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/KFBq9ZfnL3M/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 15,
+     "views": 21,
      "likes": 1,
      "comments": 0
     },
@@ -219,7 +230,7 @@
      "thumb": "https://i.ytimg.com/vi/e5mG5sbGB7Q/maxresdefault.jpg",
      "seconds": 71,
      "short": true,
-     "views": 67,
+     "views": 68,
      "likes": 0,
      "comments": 0
     },
@@ -243,17 +254,6 @@
      "short": true,
      "views": 179,
      "likes": 4,
-     "comments": 0
-    },
-    {
-     "id": "bHTdpzSjpWA",
-     "title": "Why your brain isn't sure you locked the door",
-     "published": "2026-12-26T18:00:09Z",
-     "thumb": "https://i.ytimg.com/vi/bHTdpzSjpWA/maxresdefault.jpg",
-     "seconds": 75,
-     "short": true,
-     "views": 130,
-     "likes": 2,
      "comments": 0
     }
    ],
@@ -306,14 +306,25 @@
    "subs": 17,
    "subs_hidden": false,
    "views": 24793,
-   "videos": 36,
-   "sampled": 36,
-   "avg_views": 749,
-   "uploads_30d": 36,
-   "views_30d_uploads": 26976,
-   "shorts": 34,
+   "videos": 37,
+   "sampled": 37,
+   "avg_views": 742,
+   "uploads_30d": 37,
+   "views_30d_uploads": 27470,
+   "shorts": 35,
    "longs": 2,
    "latest": [
+    {
+     "id": "uOzQX5oPmW0",
+     "title": "Two Hours Tidying. One Sock Binned. 🧦",
+     "published": "2026-12-30T00:00:30Z",
+     "thumb": "https://i.ytimg.com/vi/uOzQX5oPmW0/maxresdefault.jpg",
+     "seconds": 37,
+     "short": true,
+     "views": 56,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "FQM9Mn5Bz70",
      "title": "Replying \"haha\" to a voice note you didn't listen to",
@@ -321,7 +332,7 @@
      "thumb": "https://i.ytimg.com/vi/FQM9Mn5Bz70/maxresdefault.jpg",
      "seconds": 36,
      "short": true,
-     "views": 13,
+     "views": 39,
      "likes": 0,
      "comments": 0
     },
@@ -332,8 +343,8 @@
      "thumb": "https://i.ytimg.com/vi/FsIEmd4a-rk/maxresdefault.jpg",
      "seconds": 38,
      "short": true,
-     "views": 359,
-     "likes": 4,
+     "views": 633,
+     "likes": 6,
      "comments": 0
     },
     {
@@ -343,7 +354,7 @@
      "thumb": "https://i.ytimg.com/vi/VKpfdA-5sto/maxresdefault.jpg",
      "seconds": 173,
      "short": true,
-     "views": 129,
+     "views": 181,
      "likes": 1,
      "comments": 0
     },
@@ -354,7 +365,7 @@
      "thumb": "https://i.ytimg.com/vi/fv1h4PVhSMQ/maxresdefault.jpg",
      "seconds": 33,
      "short": true,
-     "views": 1068,
+     "views": 1076,
      "likes": 17,
      "comments": 1
     },
@@ -365,7 +376,7 @@
      "thumb": "https://i.ytimg.com/vi/FjBCIF6OFnU/maxresdefault.jpg",
      "seconds": 169,
      "short": true,
-     "views": 125,
+     "views": 132,
      "likes": 3,
      "comments": 0
     },
@@ -376,7 +387,7 @@
      "thumb": "https://i.ytimg.com/vi/vU1WzbexW7A/maxresdefault.jpg",
      "seconds": 41,
      "short": true,
-     "views": 368,
+     "views": 426,
      "likes": 5,
      "comments": 0
     },
@@ -387,19 +398,8 @@
      "thumb": "https://i.ytimg.com/vi/iiiUmVxNoBk/maxresdefault.jpg",
      "seconds": 35,
      "short": true,
-     "views": 748,
+     "views": 749,
      "likes": 3,
-     "comments": 0
-    },
-    {
-     "id": "bwiJRiek4tQ",
-     "title": "That one friend with 9,000 screenshots",
-     "published": "2026-12-28T15:00:37Z",
-     "thumb": "https://i.ytimg.com/vi/bwiJRiek4tQ/maxresdefault.jpg",
-     "seconds": 220,
-     "short": false,
-     "views": 1,
-     "likes": 0,
      "comments": 0
     }
    ],
