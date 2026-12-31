@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:48:20Z",
+ "updated": "2026-12-31T05:01:54Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -15,12 +15,12 @@
    "subs_hidden": false,
    "views": 68470,
    "videos": 96,
-   "sampled": 50,
-   "avg_views": 925,
+   "sampled": 96,
+   "avg_views": 727,
    "uploads_30d": 33,
    "views_30d_uploads": 31843,
-   "shorts": 47,
-   "longs": 3,
+   "shorts": 88,
+   "longs": 8,
    "latest": [
     {
      "id": "bthGQVx3PHI",
@@ -113,6 +113,17 @@
    ],
    "top": [
     {
+     "id": "-ELIQ1oyfw8",
+     "title": "Sofa Ke Neeche Ek Duniya Hai 🛋️ | Diwali Safai #shorts",
+     "published": "2026-11-10T14:30:26Z",
+     "thumb": "https://i.ytimg.com/vi/-ELIQ1oyfw8/maxresdefault.jpg",
+     "seconds": 23,
+     "short": true,
+     "views": 2021,
+     "likes": 12,
+     "comments": 0
+    },
+    {
      "id": "mg2qgLWG5SU",
      "title": "Bachche Pakadne Wala Baba = Dopu 👻 #shorts",
      "published": "2026-11-25T14:30:10Z",
@@ -133,20 +144,9 @@
      "views": 1541,
      "likes": 13,
      "comments": 0
-    },
-    {
-     "id": "-jczf3Ny1pE",
-     "title": "Monty Ka Kal Paper Hai 📚 | Kitaab Abhi Tak Seal-Pack #shorts",
-     "published": "2026-12-15T13:30:45Z",
-     "thumb": "https://i.ytimg.com/vi/-jczf3Ny1pE/maxresdefault.jpg",
-     "seconds": 70,
-     "short": true,
-     "views": 1516,
-     "likes": 15,
-     "comments": 0
     }
    ],
-   "best_views": 1599
+   "best_views": 2021
   },
   "turns-out-youre-fine": {
    "channel_id": "UCjxXXMWaDE87oWYPh-irTkA",
@@ -161,12 +161,12 @@
    "subs_hidden": false,
    "views": 40267,
    "videos": 146,
-   "sampled": 50,
-   "avg_views": 262,
-   "uploads_30d": 50,
-   "views_30d_uploads": 13110,
-   "shorts": 50,
-   "longs": 0,
+   "sampled": 146,
+   "avg_views": 278,
+   "uploads_30d": 71,
+   "views_30d_uploads": 20927,
+   "shorts": 142,
+   "longs": 4,
    "latest": [
     {
      "id": "nssXbvWIOqA",
@@ -175,8 +175,8 @@
      "thumb": "https://i.ytimg.com/vi/nssXbvWIOqA/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 3,
-     "likes": 0,
+     "views": 76,
+     "likes": 3,
      "comments": 0
     },
     {
@@ -186,7 +186,7 @@
      "thumb": "https://i.ytimg.com/vi/Plsj1Ub53o8/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 49,
+     "views": 61,
      "likes": 0,
      "comments": 0
     },
@@ -197,7 +197,7 @@
      "thumb": "https://i.ytimg.com/vi/yoHJFj2mC0M/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 29,
+     "views": 33,
      "likes": 0,
      "comments": 0
     },
@@ -219,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/ocTm5-jtXWA/maxresdefault.jpg",
      "seconds": 72,
      "short": true,
-     "views": 322,
+     "views": 338,
      "likes": 9,
      "comments": 0
     },
@@ -230,7 +230,7 @@
      "thumb": "https://i.ytimg.com/vi/d08jSMmfAcg/maxresdefault.jpg",
      "seconds": 79,
      "short": true,
-     "views": 51,
+     "views": 52,
      "likes": 2,
      "comments": 0
     },
@@ -259,6 +259,17 @@
    ],
    "top": [
     {
+     "id": "h8YlHP3Iy0I",
+     "title": "Nobody has ever heard the voice you hear",
+     "published": "2026-10-20T14:30:15Z",
+     "thumb": "https://i.ytimg.com/vi/h8YlHP3Iy0I/maxresdefault.jpg",
+     "seconds": 38,
+     "short": true,
+     "views": 1257,
+     "likes": null,
+     "comments": 0
+    },
+    {
      "id": "ZLuQIk8hNDM",
      "title": "The psychology of people who stay quiet in groups",
      "published": "2026-12-16T18:00:08Z",
@@ -270,35 +281,24 @@
      "comments": 2
     },
     {
-     "id": "NIQdR2ciIdA",
-     "title": "Is it normal to not hear a voice in your head?",
-     "published": "2026-12-13T01:00:37Z",
-     "thumb": "https://i.ytimg.com/vi/NIQdR2ciIdA/maxresdefault.jpg",
-     "seconds": 75,
+     "id": "QEwQPVHWeiI",
+     "title": "The first three minutes after waking are worse than an all nighter",
+     "published": "2026-11-02T14:30:20Z",
+     "thumb": "https://i.ytimg.com/vi/QEwQPVHWeiI/maxresdefault.jpg",
+     "seconds": 34,
      "short": true,
-     "views": 1060,
-     "likes": 13,
-     "comments": 0
-    },
-    {
-     "id": "PQxA2dh60Ts",
-     "title": "The stranger wants to talk more than you think",
-     "published": "2026-12-17T01:00:32Z",
-     "thumb": "https://i.ytimg.com/vi/PQxA2dh60Ts/maxresdefault.jpg",
-     "seconds": 78,
-     "short": true,
-     "views": 944,
-     "likes": 19,
+     "views": 1208,
+     "likes": null,
      "comments": 0
     }
    ],
-   "best_views": 1215
+   "best_views": 1257
   },
   "teo-priya-and-bash": {
    "channel_id": "UCwQz9NnT84VlnvphJcbad9w",
    "title": "Teo, Priya & Bash.",
    "handle": "@teopriyabash",
-   "description": "Three flatmates. One kitchen. No good decisions.\nTeo over-explains, Priya says the quiet part out loud, and Bash has a cousin for every situation.\nNew animated comedy Shorts every week, about the stuff you've definitely done: answering the wrong number,\npretending you're sick, liking a 2019 photo at 2am.\nNot for kids. Mild swearing. Made by Axerio Automation.\n\n\n\nGoal - 9.7 Million subscribers till 18 Dec 2027.\n",
+   "description": "Three flatmates. One kitchen. No good decisions.\nTeo over-explains, Priya says the quiet part out loud, and Bash has a cousin for every situation.\nNew animated comedy Shorts every week, about the stuff you've definitely done: answering the wrong number,\npretending you're sick, liking a 2019 photo at 2am.\nNot for kids. Mild swearing. Made by Axerio Automation.\n\n",
    "country": "IN",
    "started": "2026-12-10T06:20:59.932006Z",
    "avatar": "https://yt3.ggpht.com/mABAMsx9cEWM-311n1TRcuSN0d0vh3GN22RnuNBiiNlMr9Ov4iA9yP_jpp5X3mK3WUVGVcsCtVQ=s800-c-k-c0x00ffffff-no-rj",
@@ -308,9 +308,9 @@
    "views": 27881,
    "videos": 41,
    "sampled": 41,
-   "avg_views": 712,
+   "avg_views": 717,
    "uploads_30d": 41,
-   "views_30d_uploads": 29193,
+   "views_30d_uploads": 29399,
    "shorts": 39,
    "longs": 2,
    "latest": [
@@ -321,8 +321,8 @@
      "thumb": "https://i.ytimg.com/vi/lw2WR_fTLlg/maxresdefault.jpg",
      "seconds": 37,
      "short": true,
-     "views": 79,
-     "likes": 1,
+     "views": 181,
+     "likes": 3,
      "comments": 0
     },
     {
@@ -332,8 +332,8 @@
      "thumb": "https://i.ytimg.com/vi/JvOqAD21pgM/maxresdefault.jpg",
      "seconds": 37,
      "short": true,
-     "views": 159,
-     "likes": 3,
+     "views": 235,
+     "likes": 2,
      "comments": 0
     },
     {
@@ -343,8 +343,8 @@
      "thumb": "https://i.ytimg.com/vi/6uHXRWL--jk/maxresdefault.jpg",
      "seconds": 34,
      "short": true,
-     "views": 494,
-     "likes": 2,
+     "views": 512,
+     "likes": 3,
      "comments": 0
     },
     {
@@ -354,7 +354,7 @@
      "thumb": "https://i.ytimg.com/vi/5Ag_DG0jjmA/maxresdefault.jpg",
      "seconds": 36,
      "short": true,
-     "views": 196,
+     "views": 197,
      "likes": 3,
      "comments": 1
     },
@@ -365,7 +365,7 @@
      "thumb": "https://i.ytimg.com/vi/uOzQX5oPmW0/maxresdefault.jpg",
      "seconds": 37,
      "short": true,
-     "views": 267,
+     "views": 268,
      "likes": 2,
      "comments": 0
     },
@@ -398,8 +398,8 @@
      "thumb": "https://i.ytimg.com/vi/VKpfdA-5sto/maxresdefault.jpg",
      "seconds": 173,
      "short": true,
-     "views": 223,
-     "likes": 1,
+     "views": 228,
+     "likes": 2,
      "comments": 0
     }
    ],
