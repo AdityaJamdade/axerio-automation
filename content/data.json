@@ -66,7 +66,9 @@
           "Thirty starting points for episodes of your own",
           "A dated page of the channel's real numbers",
           "Everything as PDF, plus plain-text copies to search or paste into an AI assistant"
-        ]
+        ],
+        "price_full": "$48",
+        "launch_code": "LAUNCHMKD"
       },
       "avatar": "/assets/img/channels/maine-kar-diya.png"
     },
@@ -112,7 +114,9 @@
           "Thirty starter topics, each with what to look up",
           "A dated page of the channel's real numbers",
           "Everything as PDF, plus plain-text copies to search or paste into an AI assistant"
-        ]
+        ],
+        "price_full": "$26",
+        "launch_code": "LAUNCHTOYF"
       },
       "avatar": "/assets/img/channels/turns-out-youre-fine.png"
     },
@@ -154,7 +158,9 @@
           "Thirty starter ideas",
           "A dated page of the channel's real numbers",
           "Everything as PDF, plus plain-text copies to search or paste into an AI assistant"
-        ]
+        ],
+        "price_full": "$37",
+        "launch_code": "LAUNCHTPB"
       }
     },
     {
@@ -225,7 +231,9 @@
         "teo-priya-and-bash"
       ],
       "pitch": "Every system behind our channels in one download, for less than buying them one by one.",
-      "_note": "List the channels in accounts. The full price and the saving are worked out from each blueprint's own price at build time."
+      "_note": "List the channels in accounts. The full price and the saving are worked out from each blueprint's own price at build time.",
+      "price_full": "$81",
+      "launch_code": "LAUNCHALL"
     }
   ],
   "tracking": {
@@ -233,5 +241,10 @@
     "ga4_id": "G-R1LS4TN7T3",
     "clarity_id": "100gdlfw624",
     "consent": "ask"
+  },
+  "launch": {
+    "ends": "2027-01-31",
+    "label": "Launch price until 31 Jan",
+    "_note": "Until 'ends' (IST), prices show struck through at price_full and Buy links carry each product's launch_code (Gumroad discount codes ending 31 Jan 2027 10:30 GMT-8 = 1 Feb 00:00 IST). From the first build after 'ends', price_full becomes the shown price and the codes are dropped. Gumroad's own prices are already the full prices."
   }
 }

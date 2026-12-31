@@ -478,3 +478,10 @@ h1 em, h2 em { font: italic 400 1.08em/1 "Instrument Serif", Georgia, serif; let
   .tots { gap: 22px 30px; }
   .nums dd { font-size: 1.3rem; }
 }
+
+/* launch price: real reduced price until data.json launch.ends, then switches off at the next build */
+.price--launch .was { font-size: .6em; color: var(--dim); text-decoration-thickness: 2px; margin-right: .25em; }
+.launch { display: block; font: 600 .8rem var(--mono); color: var(--dim); margin-top: 4px; letter-spacing: 0; }
+.pricebox { display: inline-flex; flex-direction: column; align-items: flex-end; }
+.bp__buy .pricebox { align-items: flex-start; }
+@media (max-width: 640px) { .pricebox { align-items: flex-start; } }

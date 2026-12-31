@@ -38,6 +38,16 @@ PIPES = DATA.get("pipelines", [])
 LAYOUT = (SRC / "layout.html").read_text(encoding="utf-8")
 IST = timezone(timedelta(hours=5, minutes=30))
 WARN = []
+LAUNCH = DATA.get("launch") or {}
+LAUNCH_ON = bool(LAUNCH.get("ends")) and datetime.now(IST).date().isoformat() <= LAUNCH["ends"]
+if LAUNCH.get("ends") and not LAUNCH_ON:          # launch over: the full price is now the price
+    for _a in DATA.get("accounts", []):
+        _bp = _a.get("blueprint") or {}
+        if _bp.get("price_full"):
+            _bp["price_in"] = _bp["price_intl"] = _bp["price_full"]
+    for _b in DATA.get("bundles", []):
+        if _b.get("price_full"):
+            _b["price"] = _b["price_full"]
 
 
 def blueprint_item(a):
@@ -45,7 +55,7 @@ def blueprint_item(a):
     return {"id": a["id"] + "-blueprint", "account": a["id"], "name": bp["name"], "desc": bp["pitch"],
             "status": bp.get("status", "soon"), "price_in": bp.get("price_in", ""),
             "price_intl": bp.get("price_intl", ""), "razorpay": bp.get("razorpay", ""),
-            "gumroad": bp.get("gumroad", ""), "includes": bp.get("includes", []), "blueprint": True}
+            "gumroad": bp.get("gumroad", ""), "price_full": bp.get("price_full", ""), "launch_code": bp.get("launch_code", ""), "includes": bp.get("includes", []), "blueprint": True}
 
 
 ITEMS = [blueprint_item(a) for a in ACCOUNTS if a.get("blueprint")]
@@ -78,7 +88,7 @@ def bundle_item(b):
         WARN.append(f"Bundle {b['id']}: price is not below the single prices added up")
     return {"id": b["id"], "name": b["name"], "desc": b.get("pitch", ""), "status": b.get("status", "soon"),
             "price_in": b.get("price", ""), "price_intl": b.get("price", ""), "razorpay": b.get("razorpay", ""),
-            "gumroad": b.get("gumroad", ""), "parts": parts, "accounts": [p["account"] for p in parts],
+            "gumroad": b.get("gumroad", ""), "price_full": b.get("price_full", ""), "launch_code": b.get("launch_code", ""), "parts": parts, "accounts": [p["account"] for p in parts],
             "full": fmt_money(sym, full) if full is not None else "",
             "save": fmt_money(sym, save) if save is not None else "",
             "pct": round(save / full * 100) if save is not None else 0}
@@ -234,6 +244,9 @@ def price_html(it, cls="price"):
     a, b = it.get("price_in", ""), it.get("price_intl", "")
     if not a and not b:
         return f'<span class="{cls} {cls}--tba">Price at launch</span>'
+    if a == b and LAUNCH_ON and it.get("price_full"):
+        return (f'<span class="pricebox"><span class="{cls} {cls}--launch"><s class="was">{e(it["price_full"])}</s> {e(a)}</span>'
+                f'<span class="launch">{e(LAUNCH.get("label", "Launch price"))}</span></span>')
     if a == b:
         return f'<span class="{cls}">{e(a)}</span>'
     return (f'<span class="{cls}"><span data-r="in">{e(a)}</span>'
@@ -452,7 +465,8 @@ def buy_buttons(it):
     if st == "apply":
         return button("Apply", "/contact/?want=" + it["id"], "b")
     if st == "live":
-        return button("Buy now", it["gumroad"], "a", ' rel="noopener"' + buy_attrs(it))
+        href = it["gumroad"] + ("/" + it["launch_code"] if LAUNCH_ON and it.get("launch_code") else "")
+        return button("Buy now", href, "a", ' rel="noopener"' + buy_attrs(it))
     return ('<span class="btn btn--off" aria-disabled="true">Opens soon</span>'
             + button("Tell me when it opens", "/contact/?want=" + it["id"], "ghost"))
 
@@ -461,7 +475,7 @@ def bundle_html(b):
     names = "".join(f'<li><a href="/{e(p["account"])}/">{e(p["name"])}</a> <span>{e(p["price_intl"])}</span></li>'
                     for p in b["parts"])
     was = (f'<span class="bundle__was"><s>{e(b["full"])}</s> You save {e(b["save"])} ({b["pct"]}%)</span>'
-           if b["save"] else "")
+           if b["save"] and not (LAUNCH_ON and b.get("price_full")) else "")
     return (f'<article class="item bundle" id="{e(b["id"])}"><div class="item__head"><div><h2>{e(b["name"])}</h2>'
             f'<p class="item__from">{e(b["desc"])}</p></div><div class="bundle__price">{price_html(b)}{was}</div></div>'
             f'<ul class="bundle__list">{names}</ul><div class="btns">{buy_buttons(b)}</div>'
