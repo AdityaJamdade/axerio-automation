@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:40:44Z",
+ "updated": "2026-12-31T02:48:20Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -11,17 +11,39 @@
    "started": "2026-09-23T06:55:36.237298Z",
    "avatar": "https://yt3.ggpht.com/7LRNuMlbgB5_MpMxVQrkra8pU92B20jOeuhPmPXaSbhiPymoDoMATJmTION2_phTBbEepoGeup4=s800-c-k-c0x00ffffff-no-rj",
    "banner": "https://yt3.googleusercontent.com/Tnc9qNEYbCS_S96ht11OTjRCYKLmX1M4SKt3ehYxWopIjUI0CXPZCYYcsEvxAUXkkU8UlZLEEw",
-   "subs": 74,
+   "subs": 78,
    "subs_hidden": false,
-   "views": 68452,
-   "videos": 94,
+   "views": 68470,
+   "videos": 96,
    "sampled": 50,
-   "avg_views": 939,
-   "uploads_30d": 32,
-   "views_30d_uploads": 31725,
+   "avg_views": 925,
+   "uploads_30d": 33,
+   "views_30d_uploads": 31843,
    "shorts": 47,
    "longs": 3,
    "latest": [
+    {
+     "id": "bthGQVx3PHI",
+     "title": "Family Awards 2026 🏆 | Best Bahaana Of The Year #shorts",
+     "published": "2026-12-30T13:30:32Z",
+     "thumb": "https://i.ytimg.com/vi/bthGQVx3PHI/maxresdefault.jpg",
+     "seconds": 96,
+     "short": true,
+     "views": 0,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "id": "Gh5a0SgIT9s",
+     "title": "Kanjoos of the year 😂 #shorts",
+     "published": "2026-12-30T12:30:12Z",
+     "thumb": "https://i.ytimg.com/vi/Gh5a0SgIT9s/maxresdefault.jpg",
+     "seconds": 96,
+     "short": true,
+     "views": 1298,
+     "likes": 17,
+     "comments": 0
+    },
     {
      "id": "Z0O0bRPSkvU",
      "title": "New Year Resolution 📝 | Is Saal Pakka #shorts",
@@ -29,7 +51,7 @@
      "thumb": "https://i.ytimg.com/vi/Z0O0bRPSkvU/maxresdefault.jpg",
      "seconds": 80,
      "short": true,
-     "views": 1167,
+     "views": 1171,
      "likes": 8,
      "comments": 0
     },
@@ -40,7 +62,7 @@
      "thumb": "https://i.ytimg.com/vi/S8tmkzm6PNQ/maxresdefault.jpg",
      "seconds": 88,
      "short": true,
-     "views": 1224,
+     "views": 1228,
      "likes": 14,
      "comments": 0
     },
@@ -51,7 +73,7 @@
      "thumb": "https://i.ytimg.com/vi/wYNfcnI94r4/maxresdefault.jpg",
      "seconds": 95,
      "short": true,
-     "views": 1080,
+     "views": 1082,
      "likes": 24,
      "comments": 0
     },
@@ -62,7 +84,7 @@
      "thumb": "https://i.ytimg.com/vi/1HsvHYP00UU/maxresdefault.jpg",
      "seconds": 89,
      "short": true,
-     "views": 1280,
+     "views": 1281,
      "likes": 13,
      "comments": 0
     },
@@ -87,42 +109,9 @@
      "views": 1348,
      "likes": 21,
      "comments": 0
-    },
-    {
-     "id": "bFzFm-Ka48A",
-     "title": "Ek Geyser, Paanch Log 🚿 | Paanch Minute Milenge #shorts",
-     "published": "2026-12-23T13:30:04Z",
-     "thumb": "https://i.ytimg.com/vi/bFzFm-Ka48A/maxresdefault.jpg",
-     "seconds": 93,
-     "short": true,
-     "views": 1460,
-     "likes": 11,
-     "comments": 0
-    },
-    {
-     "id": "IxczxWFSKA8",
-     "title": "Simran Ke Ghar Kya Hua? 🏠 | Dadi Ne Pol Khol Di #shorts",
-     "published": "2026-12-22T13:30:02Z",
-     "thumb": "https://i.ytimg.com/vi/IxczxWFSKA8/maxresdefault.jpg",
-     "seconds": 91,
-     "short": true,
-     "views": 1202,
-     "likes": 9,
-     "comments": 0
     }
    ],
    "top": [
-    {
-     "id": "-ELIQ1oyfw8",
-     "title": "Sofa Ke Neeche Ek Duniya Hai 🛋️ | Diwali Safai #shorts",
-     "published": "2026-11-10T14:30:26Z",
-     "thumb": "https://i.ytimg.com/vi/-ELIQ1oyfw8/maxresdefault.jpg",
-     "seconds": 23,
-     "short": true,
-     "views": 2021,
-     "likes": 12,
-     "comments": 0
-    },
     {
      "id": "mg2qgLWG5SU",
      "title": "Bachche Pakadne Wala Baba = Dopu 👻 #shorts",
@@ -144,9 +133,20 @@
      "views": 1541,
      "likes": 13,
      "comments": 0
+    },
+    {
+     "id": "-jczf3Ny1pE",
+     "title": "Monty Ka Kal Paper Hai 📚 | Kitaab Abhi Tak Seal-Pack #shorts",
+     "published": "2026-12-15T13:30:45Z",
+     "thumb": "https://i.ytimg.com/vi/-jczf3Ny1pE/maxresdefault.jpg",
+     "seconds": 70,
+     "short": true,
+     "views": 1516,
+     "likes": 15,
+     "comments": 0
     }
    ],
-   "best_views": 2021
+   "best_views": 1599
   },
   "turns-out-youre-fine": {
    "channel_id": "UCjxXXMWaDE87oWYPh-irTkA",
@@ -159,15 +159,48 @@
    "banner": "https://yt3.googleusercontent.com/Dx8DcQtmxOLtv9p1_PG_gy5mnaMzttsXvwFGf8mAG3MIOGTlTPldBsdINN4VcsvRB8ivPi6yEA",
    "subs": 71,
    "subs_hidden": false,
-   "views": 40025,
-   "videos": 143,
+   "views": 40267,
+   "videos": 146,
    "sampled": 50,
-   "avg_views": 259,
+   "avg_views": 262,
    "uploads_30d": 50,
-   "views_30d_uploads": 12962,
+   "views_30d_uploads": 13110,
    "shorts": 50,
    "longs": 0,
    "latest": [
+    {
+     "id": "nssXbvWIOqA",
+     "title": "The psychology of people who hate being told what to do",
+     "published": "2026-12-31T01:00:27Z",
+     "thumb": "https://i.ytimg.com/vi/nssXbvWIOqA/maxresdefault.jpg",
+     "seconds": 70,
+     "short": true,
+     "views": 3,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "id": "Plsj1Ub53o8",
+     "title": "Why you feel like you've stopped changing",
+     "published": "2026-12-30T18:00:10Z",
+     "thumb": "https://i.ytimg.com/vi/Plsj1Ub53o8/maxresdefault.jpg",
+     "seconds": 75,
+     "short": true,
+     "views": 49,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "id": "yoHJFj2mC0M",
+     "title": "Why you feel let down by New Year's Eve",
+     "published": "2026-12-30T11:00:30Z",
+     "thumb": "https://i.ytimg.com/vi/yoHJFj2mC0M/maxresdefault.jpg",
+     "seconds": 74,
+     "short": true,
+     "views": 29,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "AsIWZjn5KIQ",
      "title": "Why New Year's resolutions fail by February",
@@ -175,7 +208,7 @@
      "thumb": "https://i.ytimg.com/vi/AsIWZjn5KIQ/maxresdefault.jpg",
      "seconds": 80,
      "short": true,
-     "views": 4,
+     "views": 12,
      "likes": 0,
      "comments": 0
     },
@@ -186,8 +219,8 @@
      "thumb": "https://i.ytimg.com/vi/ocTm5-jtXWA/maxresdefault.jpg",
      "seconds": 72,
      "short": true,
-     "views": 156,
-     "likes": 4,
+     "views": 322,
+     "likes": 9,
      "comments": 0
     },
     {
@@ -197,8 +230,8 @@
      "thumb": "https://i.ytimg.com/vi/d08jSMmfAcg/maxresdefault.jpg",
      "seconds": 79,
      "short": true,
-     "views": 24,
-     "likes": 1,
+     "views": 51,
+     "likes": 2,
      "comments": 0
     },
     {
@@ -208,7 +241,7 @@
      "thumb": "https://i.ytimg.com/vi/49L3zwm1510/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 32,
+     "views": 39,
      "likes": 2,
      "comments": 0
     },
@@ -219,41 +252,8 @@
      "thumb": "https://i.ytimg.com/vi/KFBq9ZfnL3M/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 21,
+     "views": 25,
      "likes": 1,
-     "comments": 0
-    },
-    {
-     "id": "e5mG5sbGB7Q",
-     "title": "Why winter makes you so tired",
-     "published": "2026-12-28T01:00:19Z",
-     "thumb": "https://i.ytimg.com/vi/e5mG5sbGB7Q/maxresdefault.jpg",
-     "seconds": 71,
-     "short": true,
-     "views": 68,
-     "likes": 0,
-     "comments": 0
-    },
-    {
-     "id": "XZmdq2HoHcQ",
-     "title": "They trust you more when you blush",
-     "published": "2026-12-27T18:00:23Z",
-     "thumb": "https://i.ytimg.com/vi/XZmdq2HoHcQ/maxresdefault.jpg",
-     "seconds": 75,
-     "short": true,
-     "views": 286,
-     "likes": 5,
-     "comments": 0
-    },
-    {
-     "id": "ERrdJ_qFvsg",
-     "title": "Why you feel like you can't just sit and do nothing",
-     "published": "2026-12-27T01:00:26Z",
-     "thumb": "https://i.ytimg.com/vi/ERrdJ_qFvsg/maxresdefault.jpg",
-     "seconds": 74,
-     "short": true,
-     "views": 179,
-     "likes": 4,
      "comments": 0
     }
    ],
@@ -296,8 +296,8 @@
   },
   "teo-priya-and-bash": {
    "channel_id": "UCwQz9NnT84VlnvphJcbad9w",
-   "title": "Teo, Priya & Bash",
-   "handle": "@TeoPriyaBash",
+   "title": "Teo, Priya & Bash.",
+   "handle": "@teopriyabash",
    "description": "Three flatmates. One kitchen. No good decisions.\nTeo over-explains, Priya says the quiet part out loud, and Bash has a cousin for every situation.\nNew animated comedy Shorts every week, about the stuff you've definitely done: answering the wrong number,\npretending you're sick, liking a 2019 photo at 2am.\nNot for kids. Mild swearing. Made by Axerio Automation.\n\n\n\nGoal - 9.7 Million subscribers till 18 Dec 2027.\n",
    "country": "IN",
    "started": "2026-12-10T06:20:59.932006Z",
@@ -305,15 +305,59 @@
    "banner": "https://yt3.googleusercontent.com/zojxHV7zn0aIPq2Iy442jHToVemwcK2ZGss3rexSdOsLmGoI1yCWb92rZaRK3cYTFzTZKXH8",
    "subs": 17,
    "subs_hidden": false,
-   "views": 24793,
-   "videos": 37,
-   "sampled": 37,
-   "avg_views": 742,
-   "uploads_30d": 37,
-   "views_30d_uploads": 27470,
-   "shorts": 35,
+   "views": 27881,
+   "videos": 41,
+   "sampled": 41,
+   "avg_views": 712,
+   "uploads_30d": 41,
+   "views_30d_uploads": 29193,
+   "shorts": 39,
    "longs": 2,
    "latest": [
+    {
+     "id": "lw2WR_fTLlg",
+     "title": "When the food knows the address",
+     "published": "2026-12-31T00:00:24Z",
+     "thumb": "https://i.ytimg.com/vi/lw2WR_fTLlg/maxresdefault.jpg",
+     "seconds": 37,
+     "short": true,
+     "views": 79,
+     "likes": 1,
+     "comments": 0
+    },
+    {
+     "id": "JvOqAD21pgM",
+     "title": "pov: you left her on read on purpose",
+     "published": "2026-12-30T21:00:29Z",
+     "thumb": "https://i.ytimg.com/vi/JvOqAD21pgM/maxresdefault.jpg",
+     "seconds": 37,
+     "short": true,
+     "views": 159,
+     "likes": 3,
+     "comments": 0
+    },
+    {
+     "id": "6uHXRWL--jk",
+     "title": "When you ask the delivery driver for a password",
+     "published": "2026-12-30T18:00:14Z",
+     "thumb": "https://i.ytimg.com/vi/6uHXRWL--jk/maxresdefault.jpg",
+     "seconds": 34,
+     "short": true,
+     "views": 494,
+     "likes": 2,
+     "comments": 0
+    },
+    {
+     "id": "5Ag_DG0jjmA",
+     "title": "Amazing under pressure",
+     "published": "2026-12-30T14:00:14Z",
+     "thumb": "https://i.ytimg.com/vi/5Ag_DG0jjmA/maxresdefault.jpg",
+     "seconds": 36,
+     "short": true,
+     "views": 196,
+     "likes": 3,
+     "comments": 1
+    },
     {
      "id": "uOzQX5oPmW0",
      "title": "Two Hours Tidying. One Sock Binned. 🧦",
@@ -321,8 +365,8 @@
      "thumb": "https://i.ytimg.com/vi/uOzQX5oPmW0/maxresdefault.jpg",
      "seconds": 37,
      "short": true,
-     "views": 56,
-     "likes": 0,
+     "views": 267,
+     "likes": 2,
      "comments": 0
     },
     {
@@ -332,8 +376,8 @@
      "thumb": "https://i.ytimg.com/vi/FQM9Mn5Bz70/maxresdefault.jpg",
      "seconds": 36,
      "short": true,
-     "views": 39,
-     "likes": 0,
+     "views": 98,
+     "likes": 1,
      "comments": 0
     },
     {
@@ -343,8 +387,8 @@
      "thumb": "https://i.ytimg.com/vi/FsIEmd4a-rk/maxresdefault.jpg",
      "seconds": 38,
      "short": true,
-     "views": 633,
-     "likes": 6,
+     "views": 926,
+     "likes": 8,
      "comments": 0
     },
     {
@@ -354,52 +398,8 @@
      "thumb": "https://i.ytimg.com/vi/VKpfdA-5sto/maxresdefault.jpg",
      "seconds": 173,
      "short": true,
-     "views": 181,
+     "views": 223,
      "likes": 1,
-     "comments": 0
-    },
-    {
-     "id": "fv1h4PVhSMQ",
-     "title": "Teo Chooses His Phone's Last Job",
-     "published": "2026-12-29T14:00:25Z",
-     "thumb": "https://i.ytimg.com/vi/fv1h4PVhSMQ/maxresdefault.jpg",
-     "seconds": 33,
-     "short": true,
-     "views": 1076,
-     "likes": 17,
-     "comments": 1
-    },
-    {
-     "id": "FjBCIF6OFnU",
-     "title": "Meal prep on Sunday, takeaway by Monday 🍛",
-     "published": "2026-12-29T00:00:22Z",
-     "thumb": "https://i.ytimg.com/vi/FjBCIF6OFnU/maxresdefault.jpg",
-     "seconds": 169,
-     "short": true,
-     "views": 132,
-     "likes": 3,
-     "comments": 0
-    },
-    {
-     "id": "vU1WzbexW7A",
-     "title": "He Rang Mum to Boil Rice. The Bag Was Right There",
-     "published": "2026-12-28T21:00:08Z",
-     "thumb": "https://i.ytimg.com/vi/vU1WzbexW7A/maxresdefault.jpg",
-     "seconds": 41,
-     "short": true,
-     "views": 426,
-     "likes": 5,
-     "comments": 0
-    },
-    {
-     "id": "iiiUmVxNoBk",
-     "title": "When \"haha\" means yes",
-     "published": "2026-12-28T18:00:04Z",
-     "thumb": "https://i.ytimg.com/vi/iiiUmVxNoBk/maxresdefault.jpg",
-     "seconds": 35,
-     "short": true,
-     "views": 749,
-     "likes": 3,
      "comments": 0
     }
    ],
@@ -411,7 +411,7 @@
      "thumb": "https://i.ytimg.com/vi/eJ0LKp2qfV0/maxresdefault.jpg",
      "seconds": 36,
      "short": true,
-     "views": 2014,
+     "views": 2015,
      "likes": 20,
      "comments": 0
     },
@@ -433,12 +433,12 @@
      "thumb": "https://i.ytimg.com/vi/zrNo4iIZyUI/maxresdefault.jpg",
      "seconds": 34,
      "short": true,
-     "views": 1751,
+     "views": 1752,
      "likes": 8,
      "comments": 0
     }
    ],
-   "best_views": 2014
+   "best_views": 2015
   }
  }
 }
