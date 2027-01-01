@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:30:47Z",
+ "updated": "2027-01-01T23:47:01Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -16,9 +16,9 @@
    "views": 70988,
    "videos": 98,
    "sampled": 98,
-   "avg_views": 734,
+   "avg_views": 736,
    "uploads_30d": 32,
-   "views_30d_uploads": 33104,
+   "views_30d_uploads": 33348,
    "shorts": 90,
    "longs": 8,
    "latest": [
@@ -29,7 +29,7 @@
      "thumb": "https://i.ytimg.com/vi/RueEow7p5nI/maxresdefault.jpg",
      "seconds": 64,
      "short": true,
-     "views": 890,
+     "views": 1132,
      "likes": 11,
      "comments": 0
     },
@@ -40,7 +40,7 @@
      "thumb": "https://i.ytimg.com/vi/flFUM-ZTVTY/maxresdefault.jpg",
      "seconds": 91,
      "short": true,
-     "views": 1151,
+     "views": 1150,
      "likes": 11,
      "comments": 0
     },
@@ -159,15 +159,26 @@
    "banner": "https://yt3.googleusercontent.com/Dx8DcQtmxOLtv9p1_PG_gy5mnaMzttsXvwFGf8mAG3MIOGTlTPldBsdINN4VcsvRB8ivPi6yEA",
    "subs": 77,
    "subs_hidden": false,
-   "views": 41746,
-   "videos": 148,
-   "sampled": 149,
-   "avg_views": 283,
-   "uploads_30d": 72,
-   "views_30d_uploads": 22160,
-   "shorts": 145,
+   "views": 42070,
+   "videos": 150,
+   "sampled": 150,
+   "avg_views": 281,
+   "uploads_30d": 73,
+   "views_30d_uploads": 22232,
+   "shorts": 146,
    "longs": 4,
    "latest": [
+    {
+     "id": "h1vScqLksUI",
+     "title": "Is it normal to feel dread the morning after drinking?",
+     "published": "2027-01-01T18:00:16Z",
+     "thumb": "https://i.ytimg.com/vi/h1vScqLksUI/maxresdefault.jpg",
+     "seconds": 81,
+     "short": true,
+     "views": 32,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "lVbhwowZ13w",
      "title": "The psychology of people who resolve to start, not stop",
@@ -175,7 +186,7 @@
      "thumb": "https://i.ytimg.com/vi/lVbhwowZ13w/maxresdefault.jpg",
      "seconds": 82,
      "short": true,
-     "views": 12,
+     "views": 30,
      "likes": 1,
      "comments": 0
     },
@@ -186,7 +197,7 @@
      "thumb": "https://i.ytimg.com/vi/WEw6LC-JChA/maxresdefault.jpg",
      "seconds": 81,
      "short": true,
-     "views": 25,
+     "views": 32,
      "likes": 0,
      "comments": 0
     },
@@ -208,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/nssXbvWIOqA/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 967,
+     "views": 962,
      "likes": 32,
      "comments": 1
     },
@@ -219,7 +230,7 @@
      "thumb": "https://i.ytimg.com/vi/Plsj1Ub53o8/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 131,
+     "views": 135,
      "likes": 1,
      "comments": 0
     },
@@ -230,7 +241,7 @@
      "thumb": "https://i.ytimg.com/vi/yoHJFj2mC0M/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 108,
+     "views": 109,
      "likes": 2,
      "comments": 0
     },
@@ -243,17 +254,6 @@
      "short": true,
      "views": 36,
      "likes": 0,
-     "comments": 0
-    },
-    {
-     "id": "ocTm5-jtXWA",
-     "title": "The psychology of people who get chills from music",
-     "published": "2026-12-29T18:00:03Z",
-     "thumb": "https://i.ytimg.com/vi/ocTm5-jtXWA/maxresdefault.jpg",
-     "seconds": 72,
-     "short": true,
-     "views": 659,
-     "likes": 16,
      "comments": 0
     }
    ],
@@ -276,7 +276,7 @@
      "thumb": "https://i.ytimg.com/vi/ZLuQIk8hNDM/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 1215,
+     "views": 1217,
      "likes": 32,
      "comments": 2
     },
@@ -306,14 +306,36 @@
    "subs": 17,
    "subs_hidden": false,
    "views": 32257,
-   "videos": 48,
-   "sampled": 48,
-   "avg_views": 674,
-   "uploads_30d": 48,
-   "views_30d_uploads": 32340,
-   "shorts": 45,
+   "videos": 50,
+   "sampled": 50,
+   "avg_views": 651,
+   "uploads_30d": 50,
+   "views_30d_uploads": 32551,
+   "shorts": 47,
    "longs": 3,
    "latest": [
+    {
+     "id": "cX7aqcuEFXU",
+     "title": "When your phone is on 1%",
+     "published": "2027-01-01T21:00:08Z",
+     "thumb": "https://i.ytimg.com/vi/cX7aqcuEFXU/maxresdefault.jpg",
+     "seconds": 40,
+     "short": true,
+     "views": 52,
+     "likes": 2,
+     "comments": 0
+    },
+    {
+     "id": "XUMjpqaVEN8",
+     "title": "When your boss can't read your haha",
+     "published": "2027-01-01T18:00:06Z",
+     "thumb": "https://i.ytimg.com/vi/XUMjpqaVEN8/maxresdefault.jpg",
+     "seconds": 35,
+     "short": true,
+     "views": 100,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "xh4cJGAk4eo",
      "title": "Sending a \"quick\" voice note",
@@ -321,7 +343,7 @@
      "thumb": "https://i.ytimg.com/vi/xh4cJGAk4eo/maxresdefault.jpg",
      "seconds": 33,
      "short": true,
-     "views": 48,
+     "views": 95,
      "likes": 1,
      "comments": 0
     },
@@ -332,7 +354,7 @@
      "thumb": "https://i.ytimg.com/vi/sfgT8-Eq4AI/maxresdefault.jpg",
      "seconds": 175,
      "short": true,
-     "views": 5,
+     "views": 9,
      "likes": 0,
      "comments": 0
     },
@@ -365,8 +387,8 @@
      "thumb": "https://i.ytimg.com/vi/_wRwViJTh3Q/maxresdefault.jpg",
      "seconds": 34,
      "short": true,
-     "views": 198,
-     "likes": 1,
+     "views": 221,
+     "likes": 2,
      "comments": 0
     },
     {
@@ -376,30 +398,8 @@
      "thumb": "https://i.ytimg.com/vi/-bW-D0WstVY/maxresdefault.jpg",
      "seconds": 41,
      "short": true,
-     "views": 180,
+     "views": 185,
      "likes": 2,
-     "comments": 0
-    },
-    {
-     "id": "Itqk9CZeJvM",
-     "title": "Mum Asked About Vegetables. He Said Ketchup.",
-     "published": "2026-12-31T14:00:04Z",
-     "thumb": "https://i.ytimg.com/vi/Itqk9CZeJvM/maxresdefault.jpg",
-     "seconds": 34,
-     "short": true,
-     "views": 884,
-     "likes": 5,
-     "comments": 1
-    },
-    {
-     "id": "lw2WR_fTLlg",
-     "title": "When the food knows the address",
-     "published": "2026-12-31T00:00:24Z",
-     "thumb": "https://i.ytimg.com/vi/lw2WR_fTLlg/maxresdefault.jpg",
-     "seconds": 37,
-     "short": true,
-     "views": 925,
-     "likes": 4,
      "comments": 0
     }
    ],
