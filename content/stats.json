@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:45:49Z",
+ "updated": "2027-01-01T05:50:51Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -18,7 +18,7 @@
    "sampled": 97,
    "avg_views": 732,
    "uploads_30d": 32,
-   "views_30d_uploads": 32472,
+   "views_30d_uploads": 32477,
    "shorts": 89,
    "longs": 8,
    "latest": [
@@ -29,7 +29,7 @@
      "thumb": "https://i.ytimg.com/vi/flFUM-ZTVTY/maxresdefault.jpg",
      "seconds": 91,
      "short": true,
-     "views": 1144,
+     "views": 1147,
      "likes": 12,
      "comments": 0
     },
@@ -160,14 +160,25 @@
    "subs": 77,
    "subs_hidden": false,
    "views": 41264,
-   "videos": 147,
-   "sampled": 147,
-   "avg_views": 285,
-   "uploads_30d": 71,
-   "views_30d_uploads": 22032,
-   "shorts": 143,
+   "videos": 148,
+   "sampled": 148,
+   "avg_views": 284,
+   "uploads_30d": 72,
+   "views_30d_uploads": 22196,
+   "shorts": 144,
    "longs": 4,
    "latest": [
+    {
+     "id": "WEw6LC-JChA",
+     "title": "They tracked every worry. Nine in ten never happened",
+     "published": "2027-01-01T01:00:22Z",
+     "thumb": "https://i.ytimg.com/vi/WEw6LC-JChA/maxresdefault.jpg",
+     "seconds": 81,
+     "short": true,
+     "views": 12,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "IOlg08q-54w",
      "title": "Why January 1st feels like a fresh start",
@@ -175,7 +186,7 @@
      "thumb": "https://i.ytimg.com/vi/IOlg08q-54w/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 65,
+     "views": 83,
      "likes": 3,
      "comments": 0
     },
@@ -186,7 +197,7 @@
      "thumb": "https://i.ytimg.com/vi/nssXbvWIOqA/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 849,
+     "views": 961,
      "likes": 32,
      "comments": 1
     },
@@ -197,7 +208,7 @@
      "thumb": "https://i.ytimg.com/vi/Plsj1Ub53o8/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 105,
+     "views": 109,
      "likes": 1,
      "comments": 0
     },
@@ -208,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/yoHJFj2mC0M/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 95,
+     "views": 102,
      "likes": 2,
      "comments": 0
     },
@@ -219,7 +230,7 @@
      "thumb": "https://i.ytimg.com/vi/AsIWZjn5KIQ/maxresdefault.jpg",
      "seconds": 80,
      "short": true,
-     "views": 29,
+     "views": 36,
      "likes": 0,
      "comments": 0
     },
@@ -242,17 +253,6 @@
      "seconds": 79,
      "short": true,
      "views": 53,
-     "likes": 2,
-     "comments": 0
-    },
-    {
-     "id": "49L3zwm1510",
-     "title": "Why your brain smells its way back to childhood",
-     "published": "2026-12-28T18:00:11Z",
-     "thumb": "https://i.ytimg.com/vi/49L3zwm1510/maxresdefault.jpg",
-     "seconds": 75,
-     "short": true,
-     "views": 39,
      "likes": 2,
      "comments": 0
     }
@@ -305,12 +305,12 @@
    "banner": "https://yt3.googleusercontent.com/zojxHV7zn0aIPq2Iy442jHToVemwcK2ZGss3rexSdOsLmGoI1yCWb92rZaRK3cYTFzTZKXH8",
    "subs": 17,
    "subs_hidden": false,
-   "views": 30301,
+   "views": 31736,
    "videos": 45,
    "sampled": 45,
-   "avg_views": 709,
+   "avg_views": 712,
    "uploads_30d": 45,
-   "views_30d_uploads": 31902,
+   "views_30d_uploads": 32024,
    "shorts": 43,
    "longs": 2,
    "latest": [
@@ -321,7 +321,7 @@
      "thumb": "https://i.ytimg.com/vi/1AYLjQNT6DA/maxresdefault.jpg",
      "seconds": 138,
      "short": true,
-     "views": 0,
+     "views": 4,
      "likes": 0,
      "comments": 0
     },
@@ -332,7 +332,7 @@
      "thumb": "https://i.ytimg.com/vi/_wRwViJTh3Q/maxresdefault.jpg",
      "seconds": 34,
      "short": true,
-     "views": 122,
+     "views": 181,
      "likes": 1,
      "comments": 0
     },
@@ -343,8 +343,8 @@
      "thumb": "https://i.ytimg.com/vi/-bW-D0WstVY/maxresdefault.jpg",
      "seconds": 41,
      "short": true,
-     "views": 121,
-     "likes": 1,
+     "views": 134,
+     "likes": 2,
      "comments": 0
     },
     {
@@ -376,7 +376,7 @@
      "thumb": "https://i.ytimg.com/vi/JvOqAD21pgM/maxresdefault.jpg",
      "seconds": 37,
      "short": true,
-     "views": 444,
+     "views": 448,
      "likes": 2,
      "comments": 0
     },
@@ -387,8 +387,8 @@
      "thumb": "https://i.ytimg.com/vi/6uHXRWL--jk/maxresdefault.jpg",
      "seconds": 34,
      "short": true,
-     "views": 826,
-     "likes": 7,
+     "views": 863,
+     "likes": 8,
      "comments": 0
     },
     {
@@ -398,7 +398,7 @@
      "thumb": "https://i.ytimg.com/vi/5Ag_DG0jjmA/maxresdefault.jpg",
      "seconds": 36,
      "short": true,
-     "views": 288,
+     "views": 292,
      "likes": 3,
      "comments": 1
     }
