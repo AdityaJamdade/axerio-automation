@@ -485,3 +485,4 @@ h1 em, h2 em { font: italic 400 1.08em/1 "Instrument Serif", Georgia, serif; let
 .pricebox { display: inline-flex; flex-direction: column; align-items: flex-end; }
 .bp__buy .pricebox { align-items: flex-start; }
 @media (max-width: 640px) { .pricebox { align-items: flex-start; } }
+.brand img.brand__logo { width: auto; height: 32px; border-radius: 0; box-shadow: none; }
