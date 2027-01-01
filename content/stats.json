@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:48:20Z",
+ "updated": "2027-01-01T05:50:51Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -13,15 +13,26 @@
    "banner": "https://yt3.googleusercontent.com/Tnc9qNEYbCS_S96ht11OTjRCYKLmX1M4SKt3ehYxWopIjUI0CXPZCYYcsEvxAUXkkU8UlZLEEw",
    "subs": 78,
    "subs_hidden": false,
-   "views": 68470,
-   "videos": 96,
-   "sampled": 50,
-   "avg_views": 925,
-   "uploads_30d": 33,
-   "views_30d_uploads": 31843,
-   "shorts": 47,
-   "longs": 3,
+   "views": 69811,
+   "videos": 97,
+   "sampled": 97,
+   "avg_views": 732,
+   "uploads_30d": 32,
+   "views_30d_uploads": 32477,
+   "shorts": 89,
+   "longs": 8,
    "latest": [
+    {
+     "id": "flFUM-ZTVTY",
+     "title": "31st Ki Raat, Sharma Ji Ke Yahan 🪔 | Mantra Number 22 #shorts",
+     "published": "2026-12-31T13:30:32Z",
+     "thumb": "https://i.ytimg.com/vi/flFUM-ZTVTY/maxresdefault.jpg",
+     "seconds": 91,
+     "short": true,
+     "views": 1147,
+     "likes": 12,
+     "comments": 0
+    },
     {
      "id": "bthGQVx3PHI",
      "title": "Family Awards 2026 🏆 | Best Bahaana Of The Year #shorts",
@@ -29,7 +40,7 @@
      "thumb": "https://i.ytimg.com/vi/bthGQVx3PHI/maxresdefault.jpg",
      "seconds": 96,
      "short": true,
-     "views": 0,
+     "views": 1,
      "likes": 0,
      "comments": 0
     },
@@ -40,7 +51,7 @@
      "thumb": "https://i.ytimg.com/vi/Gh5a0SgIT9s/maxresdefault.jpg",
      "seconds": 96,
      "short": true,
-     "views": 1298,
+     "views": 1303,
      "likes": 17,
      "comments": 0
     },
@@ -51,7 +62,7 @@
      "thumb": "https://i.ytimg.com/vi/Z0O0bRPSkvU/maxresdefault.jpg",
      "seconds": 80,
      "short": true,
-     "views": 1171,
+     "views": 1185,
      "likes": 8,
      "comments": 0
     },
@@ -62,7 +73,7 @@
      "thumb": "https://i.ytimg.com/vi/S8tmkzm6PNQ/maxresdefault.jpg",
      "seconds": 88,
      "short": true,
-     "views": 1228,
+     "views": 1229,
      "likes": 14,
      "comments": 0
     },
@@ -73,7 +84,7 @@
      "thumb": "https://i.ytimg.com/vi/wYNfcnI94r4/maxresdefault.jpg",
      "seconds": 95,
      "short": true,
-     "views": 1082,
+     "views": 1085,
      "likes": 24,
      "comments": 0
     },
@@ -84,7 +95,7 @@
      "thumb": "https://i.ytimg.com/vi/1HsvHYP00UU/maxresdefault.jpg",
      "seconds": 89,
      "short": true,
-     "views": 1281,
+     "views": 1282,
      "likes": 13,
      "comments": 0
     },
@@ -98,20 +109,20 @@
      "views": 1018,
      "likes": 12,
      "comments": 0
-    },
-    {
-     "id": "tWV_oAzwlFY",
-     "title": "Secret Santa, Budget Sau Rupaye 🎁 | Parchi Kiski Aayi? #shorts",
-     "published": "2026-12-24T13:30:12Z",
-     "thumb": "https://i.ytimg.com/vi/tWV_oAzwlFY/maxresdefault.jpg",
-     "seconds": 89,
-     "short": true,
-     "views": 1348,
-     "likes": 21,
-     "comments": 0
     }
    ],
    "top": [
+    {
+     "id": "-ELIQ1oyfw8",
+     "title": "Sofa Ke Neeche Ek Duniya Hai 🛋️ | Diwali Safai #shorts",
+     "published": "2026-11-10T14:30:26Z",
+     "thumb": "https://i.ytimg.com/vi/-ELIQ1oyfw8/maxresdefault.jpg",
+     "seconds": 23,
+     "short": true,
+     "views": 2021,
+     "likes": 12,
+     "comments": 0
+    },
     {
      "id": "mg2qgLWG5SU",
      "title": "Bachche Pakadne Wala Baba = Dopu 👻 #shorts",
@@ -119,7 +130,7 @@
      "thumb": "https://i.ytimg.com/vi/mg2qgLWG5SU/maxresdefault.jpg",
      "seconds": 17,
      "short": true,
-     "views": 1599,
+     "views": 1600,
      "likes": 14,
      "comments": 0
     },
@@ -133,20 +144,9 @@
      "views": 1541,
      "likes": 13,
      "comments": 0
-    },
-    {
-     "id": "-jczf3Ny1pE",
-     "title": "Monty Ka Kal Paper Hai 📚 | Kitaab Abhi Tak Seal-Pack #shorts",
-     "published": "2026-12-15T13:30:45Z",
-     "thumb": "https://i.ytimg.com/vi/-jczf3Ny1pE/maxresdefault.jpg",
-     "seconds": 70,
-     "short": true,
-     "views": 1516,
-     "likes": 15,
-     "comments": 0
     }
    ],
-   "best_views": 1599
+   "best_views": 2021
   },
   "turns-out-youre-fine": {
    "channel_id": "UCjxXXMWaDE87oWYPh-irTkA",
@@ -157,17 +157,39 @@
    "started": "2022-12-16T08:38:25.853753Z",
    "avatar": "https://yt3.ggpht.com/YLyCZpaqImpUqiok2AtbHBOs8i5QoR9SWKC0InCURlir0qFFcWBOJ-GgfAhT54F66W7JohUH4A=s800-c-k-c0x00ffffff-no-rj",
    "banner": "https://yt3.googleusercontent.com/Dx8DcQtmxOLtv9p1_PG_gy5mnaMzttsXvwFGf8mAG3MIOGTlTPldBsdINN4VcsvRB8ivPi6yEA",
-   "subs": 71,
+   "subs": 77,
    "subs_hidden": false,
-   "views": 40267,
-   "videos": 146,
-   "sampled": 50,
-   "avg_views": 262,
-   "uploads_30d": 50,
-   "views_30d_uploads": 13110,
-   "shorts": 50,
-   "longs": 0,
+   "views": 41264,
+   "videos": 148,
+   "sampled": 148,
+   "avg_views": 284,
+   "uploads_30d": 72,
+   "views_30d_uploads": 22196,
+   "shorts": 144,
+   "longs": 4,
    "latest": [
+    {
+     "id": "WEw6LC-JChA",
+     "title": "They tracked every worry. Nine in ten never happened",
+     "published": "2027-01-01T01:00:22Z",
+     "thumb": "https://i.ytimg.com/vi/WEw6LC-JChA/maxresdefault.jpg",
+     "seconds": 81,
+     "short": true,
+     "views": 12,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "id": "IOlg08q-54w",
+     "title": "Why January 1st feels like a fresh start",
+     "published": "2026-12-31T18:00:04Z",
+     "thumb": "https://i.ytimg.com/vi/IOlg08q-54w/maxresdefault.jpg",
+     "seconds": 73,
+     "short": true,
+     "views": 83,
+     "likes": 3,
+     "comments": 0
+    },
     {
      "id": "nssXbvWIOqA",
      "title": "The psychology of people who hate being told what to do",
@@ -175,9 +197,9 @@
      "thumb": "https://i.ytimg.com/vi/nssXbvWIOqA/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 3,
-     "likes": 0,
-     "comments": 0
+     "views": 961,
+     "likes": 32,
+     "comments": 1
     },
     {
      "id": "Plsj1Ub53o8",
@@ -186,8 +208,8 @@
      "thumb": "https://i.ytimg.com/vi/Plsj1Ub53o8/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 49,
-     "likes": 0,
+     "views": 109,
+     "likes": 1,
      "comments": 0
     },
     {
@@ -197,8 +219,8 @@
      "thumb": "https://i.ytimg.com/vi/yoHJFj2mC0M/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 29,
-     "likes": 0,
+     "views": 102,
+     "likes": 2,
      "comments": 0
     },
     {
@@ -208,7 +230,7 @@
      "thumb": "https://i.ytimg.com/vi/AsIWZjn5KIQ/maxresdefault.jpg",
      "seconds": 80,
      "short": true,
-     "views": 12,
+     "views": 36,
      "likes": 0,
      "comments": 0
     },
@@ -219,8 +241,8 @@
      "thumb": "https://i.ytimg.com/vi/ocTm5-jtXWA/maxresdefault.jpg",
      "seconds": 72,
      "short": true,
-     "views": 322,
-     "likes": 9,
+     "views": 659,
+     "likes": 16,
      "comments": 0
     },
     {
@@ -230,34 +252,23 @@
      "thumb": "https://i.ytimg.com/vi/d08jSMmfAcg/maxresdefault.jpg",
      "seconds": 79,
      "short": true,
-     "views": 51,
+     "views": 53,
      "likes": 2,
-     "comments": 0
-    },
-    {
-     "id": "49L3zwm1510",
-     "title": "Why your brain smells its way back to childhood",
-     "published": "2026-12-28T18:00:11Z",
-     "thumb": "https://i.ytimg.com/vi/49L3zwm1510/maxresdefault.jpg",
-     "seconds": 75,
-     "short": true,
-     "views": 39,
-     "likes": 2,
-     "comments": 0
-    },
-    {
-     "id": "KFBq9ZfnL3M",
-     "title": "Why your brain makes the holidays look better afterwards",
-     "published": "2026-12-28T11:00:06Z",
-     "thumb": "https://i.ytimg.com/vi/KFBq9ZfnL3M/maxresdefault.jpg",
-     "seconds": 74,
-     "short": true,
-     "views": 25,
-     "likes": 1,
      "comments": 0
     }
    ],
    "top": [
+    {
+     "id": "h8YlHP3Iy0I",
+     "title": "Nobody has ever heard the voice you hear",
+     "published": "2026-10-20T14:30:15Z",
+     "thumb": "https://i.ytimg.com/vi/h8YlHP3Iy0I/maxresdefault.jpg",
+     "seconds": 38,
+     "short": true,
+     "views": 1257,
+     "likes": null,
+     "comments": 0
+    },
     {
      "id": "ZLuQIk8hNDM",
      "title": "The psychology of people who stay quiet in groups",
@@ -270,50 +281,83 @@
      "comments": 2
     },
     {
-     "id": "NIQdR2ciIdA",
-     "title": "Is it normal to not hear a voice in your head?",
-     "published": "2026-12-13T01:00:37Z",
-     "thumb": "https://i.ytimg.com/vi/NIQdR2ciIdA/maxresdefault.jpg",
-     "seconds": 75,
+     "id": "QEwQPVHWeiI",
+     "title": "The first three minutes after waking are worse than an all nighter",
+     "published": "2026-11-02T14:30:20Z",
+     "thumb": "https://i.ytimg.com/vi/QEwQPVHWeiI/maxresdefault.jpg",
+     "seconds": 34,
      "short": true,
-     "views": 1060,
-     "likes": 13,
-     "comments": 0
-    },
-    {
-     "id": "PQxA2dh60Ts",
-     "title": "The stranger wants to talk more than you think",
-     "published": "2026-12-17T01:00:32Z",
-     "thumb": "https://i.ytimg.com/vi/PQxA2dh60Ts/maxresdefault.jpg",
-     "seconds": 78,
-     "short": true,
-     "views": 944,
-     "likes": 19,
+     "views": 1208,
+     "likes": null,
      "comments": 0
     }
    ],
-   "best_views": 1215
+   "best_views": 1257
   },
   "teo-priya-and-bash": {
    "channel_id": "UCwQz9NnT84VlnvphJcbad9w",
    "title": "Teo, Priya & Bash.",
    "handle": "@teopriyabash",
-   "description": "Three flatmates. One kitchen. No good decisions.\nTeo over-explains, Priya says the quiet part out loud, and Bash has a cousin for every situation.\nNew animated comedy Shorts every week, about the stuff you've definitely done: answering the wrong number,\npretending you're sick, liking a 2019 photo at 2am.\nNot for kids. Mild swearing. Made by Axerio Automation.\n\n\n\nGoal - 9.7 Million subscribers till 18 Dec 2027.\n",
+   "description": "Three flatmates. One kitchen. No good decisions.\nTeo over-explains, Priya says the quiet part out loud, and Bash has a cousin for every situation.\nNew animated comedy Shorts every week, about the stuff you've definitely done: answering the wrong number,\npretending you're sick, liking a 2019 photo at 2am.\nNot for kids. Mild swearing. Made by Axerio Automation.\n\n",
    "country": "IN",
    "started": "2026-12-10T06:20:59.932006Z",
    "avatar": "https://yt3.ggpht.com/mABAMsx9cEWM-311n1TRcuSN0d0vh3GN22RnuNBiiNlMr9Ov4iA9yP_jpp5X3mK3WUVGVcsCtVQ=s800-c-k-c0x00ffffff-no-rj",
    "banner": "https://yt3.googleusercontent.com/zojxHV7zn0aIPq2Iy442jHToVemwcK2ZGss3rexSdOsLmGoI1yCWb92rZaRK3cYTFzTZKXH8",
    "subs": 17,
    "subs_hidden": false,
-   "views": 27881,
-   "videos": 41,
-   "sampled": 41,
+   "views": 31736,
+   "videos": 45,
+   "sampled": 45,
    "avg_views": 712,
-   "uploads_30d": 41,
-   "views_30d_uploads": 29193,
-   "shorts": 39,
+   "uploads_30d": 45,
+   "views_30d_uploads": 32024,
+   "shorts": 43,
    "longs": 2,
    "latest": [
+    {
+     "id": "1AYLjQNT6DA",
+     "title": "When the neighbour knocks at 9pm 😶",
+     "published": "2027-01-01T00:00:29Z",
+     "thumb": "https://i.ytimg.com/vi/1AYLjQNT6DA/maxresdefault.jpg",
+     "seconds": 138,
+     "short": true,
+     "views": 4,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "id": "_wRwViJTh3Q",
+     "title": "Is a dog a landmark if it isn't there?",
+     "published": "2026-12-31T21:00:05Z",
+     "thumb": "https://i.ytimg.com/vi/_wRwViJTh3Q/maxresdefault.jpg",
+     "seconds": 34,
+     "short": true,
+     "views": 181,
+     "likes": 1,
+     "comments": 0
+    },
+    {
+     "id": "-bW-D0WstVY",
+     "title": "Are you SURE you're on mute?",
+     "published": "2026-12-31T18:00:00Z",
+     "thumb": "https://i.ytimg.com/vi/-bW-D0WstVY/maxresdefault.jpg",
+     "seconds": 41,
+     "short": true,
+     "views": 134,
+     "likes": 2,
+     "comments": 0
+    },
+    {
+     "id": "Itqk9CZeJvM",
+     "title": "Mum Asked About Vegetables. He Said Ketchup.",
+     "published": "2026-12-31T14:00:04Z",
+     "thumb": "https://i.ytimg.com/vi/Itqk9CZeJvM/maxresdefault.jpg",
+     "seconds": 34,
+     "short": true,
+     "views": 880,
+     "likes": 5,
+     "comments": 1
+    },
     {
      "id": "lw2WR_fTLlg",
      "title": "When the food knows the address",
@@ -321,8 +365,8 @@
      "thumb": "https://i.ytimg.com/vi/lw2WR_fTLlg/maxresdefault.jpg",
      "seconds": 37,
      "short": true,
-     "views": 79,
-     "likes": 1,
+     "views": 817,
+     "likes": 4,
      "comments": 0
     },
     {
@@ -332,8 +376,8 @@
      "thumb": "https://i.ytimg.com/vi/JvOqAD21pgM/maxresdefault.jpg",
      "seconds": 37,
      "short": true,
-     "views": 159,
-     "likes": 3,
+     "views": 448,
+     "likes": 2,
      "comments": 0
     },
     {
@@ -343,8 +387,8 @@
      "thumb": "https://i.ytimg.com/vi/6uHXRWL--jk/maxresdefault.jpg",
      "seconds": 34,
      "short": true,
-     "views": 494,
-     "likes": 2,
+     "views": 863,
+     "likes": 8,
      "comments": 0
     },
     {
@@ -354,53 +398,9 @@
      "thumb": "https://i.ytimg.com/vi/5Ag_DG0jjmA/maxresdefault.jpg",
      "seconds": 36,
      "short": true,
-     "views": 196,
+     "views": 292,
      "likes": 3,
      "comments": 1
-    },
-    {
-     "id": "uOzQX5oPmW0",
-     "title": "Two Hours Tidying. One Sock Binned. 🧦",
-     "published": "2026-12-30T00:00:30Z",
-     "thumb": "https://i.ytimg.com/vi/uOzQX5oPmW0/maxresdefault.jpg",
-     "seconds": 37,
-     "short": true,
-     "views": 267,
-     "likes": 2,
-     "comments": 0
-    },
-    {
-     "id": "FQM9Mn5Bz70",
-     "title": "Replying \"haha\" to a voice note you didn't listen to",
-     "published": "2026-12-29T21:00:14Z",
-     "thumb": "https://i.ytimg.com/vi/FQM9Mn5Bz70/maxresdefault.jpg",
-     "seconds": 36,
-     "short": true,
-     "views": 98,
-     "likes": 1,
-     "comments": 0
-    },
-    {
-     "id": "FsIEmd4a-rk",
-     "title": "When your friend \"won't spoil\" the finale 🤐",
-     "published": "2026-12-29T18:00:31Z",
-     "thumb": "https://i.ytimg.com/vi/FsIEmd4a-rk/maxresdefault.jpg",
-     "seconds": 38,
-     "short": true,
-     "views": 926,
-     "likes": 8,
-     "comments": 0
-    },
-    {
-     "id": "VKpfdA-5sto",
-     "title": "When your friend screenshotted the tickets",
-     "published": "2026-12-29T15:00:17Z",
-     "thumb": "https://i.ytimg.com/vi/VKpfdA-5sto/maxresdefault.jpg",
-     "seconds": 173,
-     "short": true,
-     "views": 223,
-     "likes": 1,
-     "comments": 0
     }
    ],
    "top": [
