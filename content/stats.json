@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:50:51Z",
+ "updated": "2027-01-01T08:29:21Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -13,12 +13,12 @@
    "banner": "https://yt3.googleusercontent.com/Tnc9qNEYbCS_S96ht11OTjRCYKLmX1M4SKt3ehYxWopIjUI0CXPZCYYcsEvxAUXkkU8UlZLEEw",
    "subs": 78,
    "subs_hidden": false,
-   "views": 69811,
+   "views": 70976,
    "videos": 97,
    "sampled": 97,
    "avg_views": 732,
    "uploads_30d": 32,
-   "views_30d_uploads": 32477,
+   "views_30d_uploads": 32482,
    "shorts": 89,
    "longs": 8,
    "latest": [
@@ -62,7 +62,7 @@
      "thumb": "https://i.ytimg.com/vi/Z0O0bRPSkvU/maxresdefault.jpg",
      "seconds": 80,
      "short": true,
-     "views": 1185,
+     "views": 1187,
      "likes": 8,
      "comments": 0
     },
@@ -95,7 +95,7 @@
      "thumb": "https://i.ytimg.com/vi/1HsvHYP00UU/maxresdefault.jpg",
      "seconds": 89,
      "short": true,
-     "views": 1282,
+     "views": 1283,
      "likes": 13,
      "comments": 0
     },
@@ -159,12 +159,12 @@
    "banner": "https://yt3.googleusercontent.com/Dx8DcQtmxOLtv9p1_PG_gy5mnaMzttsXvwFGf8mAG3MIOGTlTPldBsdINN4VcsvRB8ivPi6yEA",
    "subs": 77,
    "subs_hidden": false,
-   "views": 41264,
+   "views": 41746,
    "videos": 148,
    "sampled": 148,
    "avg_views": 284,
    "uploads_30d": 72,
-   "views_30d_uploads": 22196,
+   "views_30d_uploads": 22209,
    "shorts": 144,
    "longs": 4,
    "latest": [
@@ -175,7 +175,7 @@
      "thumb": "https://i.ytimg.com/vi/WEw6LC-JChA/maxresdefault.jpg",
      "seconds": 81,
      "short": true,
-     "views": 12,
+     "views": 14,
      "likes": 0,
      "comments": 0
     },
@@ -186,7 +186,7 @@
      "thumb": "https://i.ytimg.com/vi/IOlg08q-54w/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 83,
+     "views": 85,
      "likes": 3,
      "comments": 0
     },
@@ -197,7 +197,7 @@
      "thumb": "https://i.ytimg.com/vi/nssXbvWIOqA/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 961,
+     "views": 963,
      "likes": 32,
      "comments": 1
     },
@@ -208,7 +208,7 @@
      "thumb": "https://i.ytimg.com/vi/Plsj1Ub53o8/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 109,
+     "views": 112,
      "likes": 1,
      "comments": 0
     },
@@ -219,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/yoHJFj2mC0M/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 102,
+     "views": 104,
      "likes": 2,
      "comments": 0
     },
@@ -306,14 +306,25 @@
    "subs": 17,
    "subs_hidden": false,
    "views": 31736,
-   "videos": 45,
-   "sampled": 45,
-   "avg_views": 712,
-   "uploads_30d": 45,
-   "views_30d_uploads": 32024,
+   "videos": 46,
+   "sampled": 46,
+   "avg_views": 700,
+   "uploads_30d": 46,
+   "views_30d_uploads": 32189,
    "shorts": 43,
-   "longs": 2,
+   "longs": 3,
    "latest": [
+    {
+     "id": "NZpVpjoxXIY",
+     "title": "When you saved a contact as \"DO NOT ANSWER\"",
+     "published": "2027-01-01T08:00:16Z",
+     "thumb": "https://i.ytimg.com/vi/NZpVpjoxXIY/maxresdefault.jpg",
+     "seconds": 239,
+     "short": false,
+     "views": 1,
+     "likes": 0,
+     "comments": 1
+    },
     {
      "id": "1AYLjQNT6DA",
      "title": "When the neighbour knocks at 9pm 😶",
@@ -332,7 +343,7 @@
      "thumb": "https://i.ytimg.com/vi/_wRwViJTh3Q/maxresdefault.jpg",
      "seconds": 34,
      "short": true,
-     "views": 181,
+     "views": 182,
      "likes": 1,
      "comments": 0
     },
@@ -343,7 +354,7 @@
      "thumb": "https://i.ytimg.com/vi/-bW-D0WstVY/maxresdefault.jpg",
      "seconds": 41,
      "short": true,
-     "views": 134,
+     "views": 158,
      "likes": 2,
      "comments": 0
     },
@@ -354,7 +365,7 @@
      "thumb": "https://i.ytimg.com/vi/Itqk9CZeJvM/maxresdefault.jpg",
      "seconds": 34,
      "short": true,
-     "views": 880,
+     "views": 881,
      "likes": 5,
      "comments": 1
     },
@@ -365,7 +376,7 @@
      "thumb": "https://i.ytimg.com/vi/lw2WR_fTLlg/maxresdefault.jpg",
      "seconds": 37,
      "short": true,
-     "views": 817,
+     "views": 877,
      "likes": 4,
      "comments": 0
     },
@@ -376,7 +387,7 @@
      "thumb": "https://i.ytimg.com/vi/JvOqAD21pgM/maxresdefault.jpg",
      "seconds": 37,
      "short": true,
-     "views": 448,
+     "views": 449,
      "likes": 2,
      "comments": 0
     },
@@ -387,20 +398,9 @@
      "thumb": "https://i.ytimg.com/vi/6uHXRWL--jk/maxresdefault.jpg",
      "seconds": 34,
      "short": true,
-     "views": 863,
+     "views": 935,
      "likes": 8,
      "comments": 0
-    },
-    {
-     "id": "5Ag_DG0jjmA",
-     "title": "Amazing under pressure",
-     "published": "2026-12-30T14:00:14Z",
-     "thumb": "https://i.ytimg.com/vi/5Ag_DG0jjmA/maxresdefault.jpg",
-     "seconds": 36,
-     "short": true,
-     "views": 292,
-     "likes": 3,
-     "comments": 1
     }
    ],
    "top": [
