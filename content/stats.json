@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:29:21Z",
+ "updated": "2027-01-01T17:30:47Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -11,17 +11,28 @@
    "started": "2026-09-23T06:55:36.237298Z",
    "avatar": "https://yt3.ggpht.com/7LRNuMlbgB5_MpMxVQrkra8pU92B20jOeuhPmPXaSbhiPymoDoMATJmTION2_phTBbEepoGeup4=s800-c-k-c0x00ffffff-no-rj",
    "banner": "https://yt3.googleusercontent.com/Tnc9qNEYbCS_S96ht11OTjRCYKLmX1M4SKt3ehYxWopIjUI0CXPZCYYcsEvxAUXkkU8UlZLEEw",
-   "subs": 78,
+   "subs": 79,
    "subs_hidden": false,
-   "views": 70976,
-   "videos": 97,
-   "sampled": 97,
-   "avg_views": 732,
+   "views": 70988,
+   "videos": 98,
+   "sampled": 98,
+   "avg_views": 734,
    "uploads_30d": 32,
-   "views_30d_uploads": 32482,
-   "shorts": 89,
+   "views_30d_uploads": 33104,
+   "shorts": 90,
    "longs": 8,
    "latest": [
+    {
+     "id": "RueEow7p5nI",
+     "title": "Behan Ka Birthday 🎂 | Bhai Bhool Gaya #shorts",
+     "published": "2027-01-01T13:15:30Z",
+     "thumb": "https://i.ytimg.com/vi/RueEow7p5nI/maxresdefault.jpg",
+     "seconds": 64,
+     "short": true,
+     "views": 890,
+     "likes": 11,
+     "comments": 0
+    },
     {
      "id": "flFUM-ZTVTY",
      "title": "31st Ki Raat, Sharma Ji Ke Yahan 🪔 | Mantra Number 22 #shorts",
@@ -29,8 +40,8 @@
      "thumb": "https://i.ytimg.com/vi/flFUM-ZTVTY/maxresdefault.jpg",
      "seconds": 91,
      "short": true,
-     "views": 1147,
-     "likes": 12,
+     "views": 1151,
+     "likes": 11,
      "comments": 0
     },
     {
@@ -62,7 +73,7 @@
      "thumb": "https://i.ytimg.com/vi/Z0O0bRPSkvU/maxresdefault.jpg",
      "seconds": 80,
      "short": true,
-     "views": 1187,
+     "views": 1191,
      "likes": 8,
      "comments": 0
     },
@@ -98,17 +109,6 @@
      "views": 1283,
      "likes": 13,
      "comments": 0
-    },
-    {
-     "id": "mGa79pZVafM",
-     "title": "Dadi Aur Santa Claus 🎅 | Santa Hai Ki Chor? #shorts",
-     "published": "2026-12-25T13:30:02Z",
-     "thumb": "https://i.ytimg.com/vi/mGa79pZVafM/maxresdefault.jpg",
-     "seconds": 83,
-     "short": true,
-     "views": 1018,
-     "likes": 12,
-     "comments": 0
     }
    ],
    "top": [
@@ -141,7 +141,7 @@
      "thumb": "https://i.ytimg.com/vi/K2fzLl0Q7iM/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 1541,
+     "views": 1542,
      "likes": 13,
      "comments": 0
     }
@@ -161,13 +161,24 @@
    "subs_hidden": false,
    "views": 41746,
    "videos": 148,
-   "sampled": 148,
-   "avg_views": 284,
+   "sampled": 149,
+   "avg_views": 283,
    "uploads_30d": 72,
-   "views_30d_uploads": 22209,
-   "shorts": 144,
+   "views_30d_uploads": 22160,
+   "shorts": 145,
    "longs": 4,
    "latest": [
+    {
+     "id": "lVbhwowZ13w",
+     "title": "The psychology of people who resolve to start, not stop",
+     "published": "2027-01-01T14:00:16Z",
+     "thumb": "https://i.ytimg.com/vi/lVbhwowZ13w/maxresdefault.jpg",
+     "seconds": 82,
+     "short": true,
+     "views": 12,
+     "likes": 1,
+     "comments": 0
+    },
     {
      "id": "WEw6LC-JChA",
      "title": "They tracked every worry. Nine in ten never happened",
@@ -175,7 +186,7 @@
      "thumb": "https://i.ytimg.com/vi/WEw6LC-JChA/maxresdefault.jpg",
      "seconds": 81,
      "short": true,
-     "views": 14,
+     "views": 25,
      "likes": 0,
      "comments": 0
     },
@@ -186,7 +197,7 @@
      "thumb": "https://i.ytimg.com/vi/IOlg08q-54w/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 85,
+     "views": 98,
      "likes": 3,
      "comments": 0
     },
@@ -197,7 +208,7 @@
      "thumb": "https://i.ytimg.com/vi/nssXbvWIOqA/maxresdefault.jpg",
      "seconds": 70,
      "short": true,
-     "views": 963,
+     "views": 967,
      "likes": 32,
      "comments": 1
     },
@@ -208,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/Plsj1Ub53o8/maxresdefault.jpg",
      "seconds": 75,
      "short": true,
-     "views": 112,
+     "views": 131,
      "likes": 1,
      "comments": 0
     },
@@ -219,7 +230,7 @@
      "thumb": "https://i.ytimg.com/vi/yoHJFj2mC0M/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 104,
+     "views": 108,
      "likes": 2,
      "comments": 0
     },
@@ -243,17 +254,6 @@
      "short": true,
      "views": 659,
      "likes": 16,
-     "comments": 0
-    },
-    {
-     "id": "d08jSMmfAcg",
-     "title": "Why you feel like your phone buzzed when it didn't",
-     "published": "2026-12-29T01:00:24Z",
-     "thumb": "https://i.ytimg.com/vi/d08jSMmfAcg/maxresdefault.jpg",
-     "seconds": 79,
-     "short": true,
-     "views": 53,
-     "likes": 2,
      "comments": 0
     }
    ],
@@ -305,15 +305,37 @@
    "banner": "https://yt3.googleusercontent.com/zojxHV7zn0aIPq2Iy442jHToVemwcK2ZGss3rexSdOsLmGoI1yCWb92rZaRK3cYTFzTZKXH8",
    "subs": 17,
    "subs_hidden": false,
-   "views": 31736,
-   "videos": 46,
-   "sampled": 46,
-   "avg_views": 700,
-   "uploads_30d": 46,
-   "views_30d_uploads": 32189,
-   "shorts": 43,
+   "views": 32257,
+   "videos": 48,
+   "sampled": 48,
+   "avg_views": 674,
+   "uploads_30d": 48,
+   "views_30d_uploads": 32340,
+   "shorts": 45,
    "longs": 3,
    "latest": [
+    {
+     "id": "xh4cJGAk4eo",
+     "title": "Sending a \"quick\" voice note",
+     "published": "2027-01-01T14:00:18Z",
+     "thumb": "https://i.ytimg.com/vi/xh4cJGAk4eo/maxresdefault.jpg",
+     "seconds": 33,
+     "short": true,
+     "views": 48,
+     "likes": 1,
+     "comments": 0
+    },
+    {
+     "id": "sfgT8-Eq4AI",
+     "title": "When \"DO NOT ANSWER\" rings 14 times",
+     "published": "2027-01-01T11:00:29Z",
+     "thumb": "https://i.ytimg.com/vi/sfgT8-Eq4AI/maxresdefault.jpg",
+     "seconds": 175,
+     "short": true,
+     "views": 5,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "NZpVpjoxXIY",
      "title": "When you saved a contact as \"DO NOT ANSWER\"",
@@ -343,7 +365,7 @@
      "thumb": "https://i.ytimg.com/vi/_wRwViJTh3Q/maxresdefault.jpg",
      "seconds": 34,
      "short": true,
-     "views": 182,
+     "views": 198,
      "likes": 1,
      "comments": 0
     },
@@ -354,7 +376,7 @@
      "thumb": "https://i.ytimg.com/vi/-bW-D0WstVY/maxresdefault.jpg",
      "seconds": 41,
      "short": true,
-     "views": 158,
+     "views": 180,
      "likes": 2,
      "comments": 0
     },
@@ -365,7 +387,7 @@
      "thumb": "https://i.ytimg.com/vi/Itqk9CZeJvM/maxresdefault.jpg",
      "seconds": 34,
      "short": true,
-     "views": 881,
+     "views": 884,
      "likes": 5,
      "comments": 1
     },
@@ -376,30 +398,8 @@
      "thumb": "https://i.ytimg.com/vi/lw2WR_fTLlg/maxresdefault.jpg",
      "seconds": 37,
      "short": true,
-     "views": 877,
+     "views": 925,
      "likes": 4,
-     "comments": 0
-    },
-    {
-     "id": "JvOqAD21pgM",
-     "title": "pov: you left her on read on purpose",
-     "published": "2026-12-30T21:00:29Z",
-     "thumb": "https://i.ytimg.com/vi/JvOqAD21pgM/maxresdefault.jpg",
-     "seconds": 37,
-     "short": true,
-     "views": 449,
-     "likes": 2,
-     "comments": 0
-    },
-    {
-     "id": "6uHXRWL--jk",
-     "title": "When you ask the delivery driver for a password",
-     "published": "2026-12-30T18:00:14Z",
-     "thumb": "https://i.ytimg.com/vi/6uHXRWL--jk/maxresdefault.jpg",
-     "seconds": 34,
-     "short": true,
-     "views": 935,
-     "likes": 8,
      "comments": 0
     }
    ],
