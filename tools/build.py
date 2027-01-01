@@ -351,15 +351,17 @@ def channel_card(a):
 def home_body():
     tots = "".join(f'<div><b>{num(v, k, "*")}</b><span>{e(lab)}</span></div>' for k, lab, v in totals())
     cards = "".join(channel_card(a) for a in ACCOUNTS)
+    runs = "".join(f'<a class="hero__chip" style="{accent(a)}" href="/{e(a["id"])}/">{e(a["name"])}</a>' for a in ACCOUNTS)
     return f"""
 <section class="hero">
   <div class="hero__fx" aria-hidden="true"><div class="hero__blob"></div><div class="hero__dots"></div><div class="hero__streaks"></div></div>
-  <div class="wrap">
+  <div class="wrap hero__in">
     {updated_line("hero__upd")}
-    <h1 class="hero__h">Three channels, <em>every number public.</em></h1>
-    <p class="hero__p">We run YouTube channels on AI pipelines and show you their real numbers. Like what a channel is doing? Buy its blueprint and run the same system yourself.</p>
+    <h1 class="hero__h">Automation systems, <em>built in public.</em></h1>
+    <p class="hero__p">We build AI pipelines that make content, run them on real channels, and show you the real numbers. Like what one is doing? Get its blueprint and run the same system yourself.</p>
     <div class="btns">{button("See the channels", "#channels")}{button("How blueprints work", "#how", "ghost")}</div>
-    <div class="tots">{tots}</div>
+    <div class="tots hero__tots">{tots}</div>
+    <p class="hero__run"><span>Running on</span>{runs}</p>
   </div>
 </section>
 <section class="sec" id="channels">
