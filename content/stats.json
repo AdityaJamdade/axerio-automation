@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:47:01Z",
+ "updated": "2027-01-02T06:35:20Z",
  "source": "api",
  "channels": {
   "maine-kar-diya": {
@@ -13,12 +13,12 @@
    "banner": "https://yt3.googleusercontent.com/Tnc9qNEYbCS_S96ht11OTjRCYKLmX1M4SKt3ehYxWopIjUI0CXPZCYYcsEvxAUXkkU8UlZLEEw",
    "subs": 79,
    "subs_hidden": false,
-   "views": 70988,
+   "views": 72149,
    "videos": 98,
    "sampled": 98,
    "avg_views": 736,
    "uploads_30d": 32,
-   "views_30d_uploads": 33348,
+   "views_30d_uploads": 33352,
    "shorts": 90,
    "longs": 8,
    "latest": [
@@ -73,7 +73,7 @@
      "thumb": "https://i.ytimg.com/vi/Z0O0bRPSkvU/maxresdefault.jpg",
      "seconds": 80,
      "short": true,
-     "views": 1191,
+     "views": 1192,
      "likes": 8,
      "comments": 0
     },
@@ -141,7 +141,7 @@
      "thumb": "https://i.ytimg.com/vi/K2fzLl0Q7iM/maxresdefault.jpg",
      "seconds": 74,
      "short": true,
-     "views": 1542,
+     "views": 1545,
      "likes": 13,
      "comments": 0
     }
@@ -160,14 +160,25 @@
    "subs": 77,
    "subs_hidden": false,
    "views": 42070,
-   "videos": 150,
-   "sampled": 150,
-   "avg_views": 281,
+   "videos": 151,
+   "sampled": 151,
+   "avg_views": 280,
    "uploads_30d": 73,
-   "views_30d_uploads": 22232,
-   "shorts": 146,
+   "views_30d_uploads": 22252,
+   "shorts": 147,
    "longs": 4,
    "latest": [
+    {
+     "id": "WT1j1yYMRWU",
+     "title": "Why picturing success is linked to getting less of it",
+     "published": "2027-01-02T01:00:10Z",
+     "thumb": "https://i.ytimg.com/vi/WT1j1yYMRWU/maxresdefault.jpg",
+     "seconds": 83,
+     "short": true,
+     "views": 5,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "h1vScqLksUI",
      "title": "Is it normal to feel dread the morning after drinking?",
@@ -175,7 +186,7 @@
      "thumb": "https://i.ytimg.com/vi/h1vScqLksUI/maxresdefault.jpg",
      "seconds": 81,
      "short": true,
-     "views": 32,
+     "views": 55,
      "likes": 0,
      "comments": 0
     },
@@ -186,7 +197,7 @@
      "thumb": "https://i.ytimg.com/vi/lVbhwowZ13w/maxresdefault.jpg",
      "seconds": 82,
      "short": true,
-     "views": 30,
+     "views": 47,
      "likes": 1,
      "comments": 0
     },
@@ -197,8 +208,8 @@
      "thumb": "https://i.ytimg.com/vi/WEw6LC-JChA/maxresdefault.jpg",
      "seconds": 81,
      "short": true,
-     "views": 32,
-     "likes": 0,
+     "views": 39,
+     "likes": 1,
      "comments": 0
     },
     {
@@ -208,7 +219,7 @@
      "thumb": "https://i.ytimg.com/vi/IOlg08q-54w/maxresdefault.jpg",
      "seconds": 73,
      "short": true,
-     "views": 98,
+     "views": 101,
      "likes": 3,
      "comments": 0
     },
@@ -243,17 +254,6 @@
      "short": true,
      "views": 109,
      "likes": 2,
-     "comments": 0
-    },
-    {
-     "id": "AsIWZjn5KIQ",
-     "title": "Why New Year's resolutions fail by February",
-     "published": "2026-12-30T01:00:30Z",
-     "thumb": "https://i.ytimg.com/vi/AsIWZjn5KIQ/maxresdefault.jpg",
-     "seconds": 80,
-     "short": true,
-     "views": 36,
-     "likes": 0,
      "comments": 0
     }
    ],
@@ -303,17 +303,28 @@
    "started": "2026-12-10T06:20:59.932006Z",
    "avatar": "https://yt3.ggpht.com/mABAMsx9cEWM-311n1TRcuSN0d0vh3GN22RnuNBiiNlMr9Ov4iA9yP_jpp5X3mK3WUVGVcsCtVQ=s800-c-k-c0x00ffffff-no-rj",
    "banner": "https://yt3.googleusercontent.com/zojxHV7zn0aIPq2Iy442jHToVemwcK2ZGss3rexSdOsLmGoI1yCWb92rZaRK3cYTFzTZKXH8",
-   "subs": 17,
+   "subs": 18,
    "subs_hidden": false,
-   "views": 32257,
-   "videos": 50,
-   "sampled": 50,
-   "avg_views": 651,
-   "uploads_30d": 50,
-   "views_30d_uploads": 32551,
-   "shorts": 47,
+   "views": 32500,
+   "videos": 51,
+   "sampled": 51,
+   "avg_views": 642,
+   "uploads_30d": 51,
+   "views_30d_uploads": 32727,
+   "shorts": 48,
    "longs": 3,
    "latest": [
+    {
+     "id": "r8aLcjF19jI",
+     "title": "Meal prep on Sunday, takeaway by Monday",
+     "published": "2027-01-02T00:00:17Z",
+     "thumb": "https://i.ytimg.com/vi/r8aLcjF19jI/maxresdefault.jpg",
+     "seconds": 169,
+     "short": true,
+     "views": 5,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "cX7aqcuEFXU",
      "title": "When your phone is on 1%",
@@ -321,8 +332,8 @@
      "thumb": "https://i.ytimg.com/vi/cX7aqcuEFXU/maxresdefault.jpg",
      "seconds": 40,
      "short": true,
-     "views": 52,
-     "likes": 2,
+     "views": 89,
+     "likes": 0,
      "comments": 0
     },
     {
@@ -354,7 +365,7 @@
      "thumb": "https://i.ytimg.com/vi/sfgT8-Eq4AI/maxresdefault.jpg",
      "seconds": 175,
      "short": true,
-     "views": 9,
+     "views": 10,
      "likes": 0,
      "comments": 0
     },
@@ -387,19 +398,8 @@
      "thumb": "https://i.ytimg.com/vi/_wRwViJTh3Q/maxresdefault.jpg",
      "seconds": 34,
      "short": true,
-     "views": 221,
-     "likes": 2,
-     "comments": 0
-    },
-    {
-     "id": "-bW-D0WstVY",
-     "title": "Are you SURE you're on mute?",
-     "published": "2026-12-31T18:00:00Z",
-     "thumb": "https://i.ytimg.com/vi/-bW-D0WstVY/maxresdefault.jpg",
-     "seconds": 41,
-     "short": true,
-     "views": 185,
-     "likes": 2,
+     "views": 226,
+     "likes": 1,
      "comments": 0
     }
    ],
